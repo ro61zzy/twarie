@@ -9,6 +9,7 @@ export default function RootLayout() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="index" options={{ title: 'Twarie' }} />
+        <Stack.Screen name="practice" options={{ title: 'Practice' }} />
       </Stack>
     </ThemeProvider>
   );

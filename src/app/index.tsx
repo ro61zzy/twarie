@@ -1,3 +1,4 @@
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -10,6 +11,7 @@ import { useCurrentWord } from '@/features/lessons/use-current-word';
 import { speak } from '@/services/speech';
 
 export default function TodayScreen() {
+  const router = useRouter();
   const lesson = useCurrentWord();
   const [showMeaning, setShowMeaning] = useState(false);
 
@@ -47,6 +49,7 @@ export default function TodayScreen() {
 
         <Button title="Listen" onPress={() => speak(word.word, 'fr-FR')} />
         <Button title="Next word" onPress={showNext} primary />
+        <Button title="Practice" onPress={() => router.push('/practice')} />
       </SafeAreaView>
     </ThemedView>
   );
