@@ -1,0 +1,5 @@
+[
+  { "id": "bonjour", "word": "bonjour", "meaning": "hello", "example": "Bonjour, ça va ?", "translation": "Hello, how are you?" },
+  { "id": "merci", "word": "merci", "meaning": "thank you", "example": "Merci beaucoup !", "translation": "Thank you very much!" },
+  { "id": "eau", "word": "l'eau", "meaning": "water", "example": "Je bois de l'eau.", "translation": "I drink water." }
+]

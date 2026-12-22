@@ -1,98 +1,64 @@
-import * as Device from 'expo-device';
-import { Platform, StyleSheet } from 'react-native';
+import { useState } from 'react';
+import { Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { AnimatedIcon } from '@/components/animated-icon';
-import { HintRow } from '@/components/hint-row';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
-import { WebBadge } from '@/components/web-badge';
-import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
+import { Spacing } from '@/constants/theme';
+import words from '@/content/fr/words.json';
 
-function getDevMenuHint() {
-  if (Platform.OS === 'web') {
-    return <ThemedText type="small">use browser devtools</ThemedText>;
+export default function TodayScreen() {
+  const [index, setIndex] = useState(0);
+  const [showMeaning, setShowMeaning] = useState(false);
+  const word = words[index];
+
+  function next() {
+    setIndex((index + 1) % words.length);
+    setShowMeaning(false);
   }
-  if (Device.isDevice) {
-    return (
-      <ThemedText type="small">
-        shake device or press <ThemedText type="code">m</ThemedText> in terminal
-      </ThemedText>
-    );
-  }
-  const shortcut = Platform.OS === 'android' ? 'cmd+m (or ctrl+m)' : 'cmd+d';
-  return (
-    <ThemedText type="small">
-      press <ThemedText type="code">{shortcut}</ThemedText>
-    </ThemedText>
-  );
-}
 
-export default function HomeScreen() {
   return (
-    <ThemedView style={styles.container}>
-      <SafeAreaView style={styles.safeArea}>
-        <ThemedView style={styles.heroSection}>
-          <AnimatedIcon />
-          <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
-          </ThemedText>
-        </ThemedView>
-
-        <ThemedText type="code" style={styles.code}>
-          get started
+    <ThemedView style={styles.screen}>
+      <SafeAreaView style={styles.content}>
+        <ThemedText themeColor="textSecondary">
+          Word {index + 1} of {words.length}
         </ThemedText>
 
-        <ThemedView type="backgroundElement" style={styles.stepContainer}>
-          <HintRow
-            title="Try editing"
-            hint={<ThemedText type="code">src/app/index.tsx</ThemedText>}
-          />
-          <HintRow title="Dev tools" hint={getDevMenuHint()} />
-          <HintRow
-            title="Fresh start"
-            hint={<ThemedText type="code">npm run reset-project</ThemedText>}
-          />
-        </ThemedView>
+        <Pressable accessibilityRole="button" onPress={() => setShowMeaning(!showMeaning)}>
+          <ThemedView type="backgroundElement" style={styles.card}>
+            <ThemedText type="title">{word.word}</ThemedText>
+            <ThemedText>{word.example}</ThemedText>
+            {showMeaning ? (
+              <>
+                <ThemedText type="subtitle">{word.meaning}</ThemedText>
+                <ThemedText themeColor="textSecondary">{word.translation}</ThemedText>
+              </>
+            ) : (
+              <ThemedText themeColor="textSecondary">Tap to see the meaning</ThemedText>
+            )}
+          </ThemedView>
+        </Pressable>
 
-        {Platform.OS === 'web' && <WebBadge />}
+        <Pressable accessibilityRole="button" onPress={next}>
+          <ThemedView type="backgroundSelected" style={styles.button}>
+            <ThemedText>Next word</ThemedText>
+          </ThemedView>
+        </Pressable>
       </SafeAreaView>
     </ThemedView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  screen: { flex: 1, alignItems: 'center' },
+  content: {
     flex: 1,
+    width: '100%',
+    maxWidth: 480,
     justifyContent: 'center',
-    flexDirection: 'row',
-  },
-  safeArea: {
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    alignItems: 'center',
+    padding: Spacing.four,
     gap: Spacing.three,
-    paddingBottom: BottomTabInset + Spacing.three,
-    maxWidth: MaxContentWidth,
   },
-  heroSection: {
-    alignItems: 'center',
-    justifyContent: 'center',
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    gap: Spacing.four,
-  },
-  title: {
-    textAlign: 'center',
-  },
-  code: {
-    textTransform: 'uppercase',
-  },
-  stepContainer: {
-    gap: Spacing.three,
-    alignSelf: 'stretch',
-    paddingHorizontal: Spacing.three,
-    paddingVertical: Spacing.four,
-    borderRadius: Spacing.four,
-  },
+  card: { padding: Spacing.four, borderRadius: Spacing.three, gap: Spacing.three },
+  button: { padding: Spacing.three, borderRadius: Spacing.three, alignItems: 'center' },
 });
