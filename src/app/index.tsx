@@ -5,16 +5,20 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
-import words from '@/content/fr/words.json';
+import { useCurrentWord } from '@/features/lessons/use-current-word';
 import { speak } from '@/services/speech';
 
 export default function TodayScreen() {
-  const [index, setIndex] = useState(0);
+  const lesson = useCurrentWord();
   const [showMeaning, setShowMeaning] = useState(false);
-  const word = words[index];
 
-  function next() {
-    setIndex((index + 1) % words.length);
+  // Blank for a moment while the saved word loads.
+  if (!lesson) return <ThemedView style={styles.screen} />;
+
+  const { word, position, total, next } = lesson;
+
+  function showNext() {
+    next();
     setShowMeaning(false);
   }
 
@@ -22,7 +26,7 @@ export default function TodayScreen() {
     <ThemedView style={styles.screen}>
       <SafeAreaView style={styles.content}>
         <ThemedText themeColor="textSecondary">
-          Word {index + 1} of {words.length}
+          Word {position} of {total}
         </ThemedText>
 
         <Pressable accessibilityRole="button" onPress={() => setShowMeaning(!showMeaning)}>
@@ -46,7 +50,7 @@ export default function TodayScreen() {
           </ThemedView>
         </Pressable>
 
-        <Pressable accessibilityRole="button" onPress={next}>
+        <Pressable accessibilityRole="button" onPress={showNext}>
           <ThemedView type="backgroundSelected" style={styles.button}>
             <ThemedText>Next word</ThemedText>
           </ThemedView>
