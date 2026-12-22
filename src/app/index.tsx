@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { Button } from '@/components/button';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
@@ -44,17 +45,8 @@ export default function TodayScreen() {
           </ThemedView>
         </Pressable>
 
-        <Pressable accessibilityRole="button" onPress={() => speak(word.word, 'fr-FR')}>
-          <ThemedView type="backgroundElement" style={styles.button}>
-            <ThemedText>Listen</ThemedText>
-          </ThemedView>
-        </Pressable>
-
-        <Pressable accessibilityRole="button" onPress={showNext}>
-          <ThemedView type="backgroundSelected" style={styles.button}>
-            <ThemedText>Next word</ThemedText>
-          </ThemedView>
-        </Pressable>
+        <Button title="Listen" onPress={() => speak(word.word, 'fr-FR')} />
+        <Button title="Next word" onPress={showNext} primary />
       </SafeAreaView>
     </ThemedView>
   );
@@ -71,5 +63,4 @@ const styles = StyleSheet.create({
     gap: Spacing.three,
   },
   card: { padding: Spacing.four, borderRadius: Spacing.three, gap: Spacing.three },
-  button: { padding: Spacing.three, borderRadius: Spacing.three, alignItems: 'center' },
 });
