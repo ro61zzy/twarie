@@ -6,6 +6,7 @@ import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
 import words from '@/content/fr/words.json';
+import { speak } from '@/services/speech';
 
 export default function TodayScreen() {
   const [index, setIndex] = useState(0);
@@ -36,6 +37,12 @@ export default function TodayScreen() {
             ) : (
               <ThemedText themeColor="textSecondary">Tap to see the meaning</ThemedText>
             )}
+          </ThemedView>
+        </Pressable>
+
+        <Pressable accessibilityRole="button" onPress={() => speak(word.word, 'fr-FR')}>
+          <ThemedView type="backgroundElement" style={styles.button}>
+            <ThemedText>Listen</ThemedText>
           </ThemedView>
         </Pressable>
 
