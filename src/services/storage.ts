@@ -12,6 +12,17 @@ export async function load(key: string) {
   }
 }
 
+/** Like `load`, for data saved as JSON. Returns `fallback` if there is none or it is damaged. */
+export async function loadJson<Data>(key: string, fallback: Data): Promise<Data> {
+  const saved = await load(key);
+  if (!saved) return fallback;
+  try {
+    return JSON.parse(saved);
+  } catch {
+    return fallback;
+  }
+}
+
 export async function save(key: string, value: string) {
   try {
     await AsyncStorage.setItem(key, value);
