@@ -42,7 +42,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "expo lint",
-    "test": "jest"
+    "test": "jest",
+    "import-words": "node scripts/import-words.mjs"
   },
   "private": true,
   "jest": {
