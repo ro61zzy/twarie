@@ -1,5 +1,1702 @@
 [
-  { "id": "bonjour", "word": "bonjour", "meaning": "hello", "example": "Bonjour, ça va ?", "translation": "Hello, how are you?" },
-  { "id": "merci", "word": "merci", "meaning": "thank you", "example": "Merci beaucoup !", "translation": "Thank you very much!" },
-  { "id": "eau", "word": "l'eau", "meaning": "water", "example": "Je bois de l'eau.", "translation": "I drink water." }
+  {
+    "id": "bonjour",
+    "word": "bonjour",
+    "meaning": "hello",
+    "example": "Bonjour tout le monde !",
+    "translation": "Hello everyone!",
+    "source": {
+      "example": {
+        "id": 466762,
+        "author": "mamat"
+      },
+      "translation": {
+        "id": 854117,
+        "author": "piksea"
+      }
+    }
+  },
+  {
+    "id": "merci",
+    "word": "merci",
+    "meaning": "thank you",
+    "example": "Je vais bien, merci.",
+    "translation": "I'm fine, thank you.",
+    "source": {
+      "example": {
+        "id": 180276,
+        "author": "wilouf"
+      },
+      "translation": {
+        "id": 65115,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "oui",
+    "word": "oui",
+    "meaning": "yes",
+    "example": "Oui, s'il vous plaît.",
+    "translation": "Yes, please.",
+    "source": {
+      "example": {
+        "id": 815577,
+        "author": "GeeZ"
+      },
+      "translation": {
+        "id": 687874,
+        "author": "lukaszpp"
+      }
+    }
+  },
+  {
+    "id": "non",
+    "word": "non",
+    "meaning": "no",
+    "example": "Non, pas du tout !",
+    "translation": "No, not at all.",
+    "source": {
+      "example": {
+        "id": 1850643,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 880484,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "au-revoir",
+    "word": "au revoir",
+    "meaning": "goodbye",
+    "example": "Au revoir, mon ami.",
+    "translation": "Goodbye, my friend.",
+    "source": {
+      "example": {
+        "id": 12581225,
+        "author": "Adelpa"
+      },
+      "translation": {
+        "id": 12581694,
+        "author": "Adelpa"
+      }
+    }
+  },
+  {
+    "id": "s-il-vous-plait",
+    "word": "s'il vous plaît",
+    "meaning": "please",
+    "example": "Attention, s'il vous plaît!",
+    "translation": "Attention, please!",
+    "source": {
+      "example": {
+        "id": 1968084,
+        "author": "nimfeo"
+      },
+      "translation": {
+        "id": 1879660,
+        "author": "Asma"
+      }
+    }
+  },
+  {
+    "id": "pardon",
+    "word": "pardon",
+    "meaning": "sorry, excuse me",
+    "example": "Pardon, qui es-tu ?",
+    "translation": "Pardon, who are you?",
+    "source": {
+      "example": {
+        "id": 6711709,
+        "author": "felix63"
+      },
+      "translation": {
+        "id": 6716553,
+        "author": "Eccles17"
+      }
+    }
+  },
+  {
+    "id": "bien",
+    "word": "bien",
+    "meaning": "well",
+    "example": "Je vais bien maintenant.",
+    "translation": "I'm fine now.",
+    "source": {
+      "example": {
+        "id": 9328,
+        "author": "qdii"
+      },
+      "translation": {
+        "id": 2247991,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "ca-va",
+    "word": "ça va",
+    "meaning": "I'm fine, how are you?",
+    "example": "Bonjour, comment ça va ?",
+    "translation": "Hello, how are you?",
+    "source": {
+      "example": {
+        "id": 340455,
+        "author": "tinacalysto"
+      },
+      "translation": {
+        "id": 138868,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "et",
+    "word": "et",
+    "meaning": "and",
+    "example": "Oui et non.",
+    "translation": "Yes and no.",
+    "source": {
+      "example": {
+        "id": 1330532,
+        "author": "Scott"
+      },
+      "translation": {
+        "id": 51133,
+        "author": "shanghainese"
+      }
+    }
+  },
+  {
+    "id": "je",
+    "word": "je",
+    "meaning": "I",
+    "example": "Je suis avec vous.",
+    "translation": "I'm with you.",
+    "source": {
+      "example": {
+        "id": 2881656,
+        "author": "Popolon"
+      },
+      "translation": {
+        "id": 607750,
+        "author": "Samer"
+      }
+    }
+  },
+  {
+    "id": "tu",
+    "word": "tu",
+    "meaning": "you (to a friend)",
+    "example": "Tu ne comprends pas.",
+    "translation": "You don't understand.",
+    "source": {
+      "example": {
+        "id": 478060,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 18073,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "il",
+    "word": "il",
+    "meaning": "he, it",
+    "example": "Il est très grand.",
+    "translation": "He's very tall.",
+    "source": {
+      "example": {
+        "id": 119921,
+        "author": "KENTRIL"
+      },
+      "translation": {
+        "id": 8478723,
+        "author": "CH"
+      }
+    }
+  },
+  {
+    "id": "elle",
+    "word": "elle",
+    "meaning": "she, it",
+    "example": "Elle aime le café.",
+    "translation": "She likes coffee.",
+    "source": {
+      "example": {
+        "id": 916672,
+        "author": "Scott"
+      },
+      "translation": {
+        "id": 5829461,
+        "author": "mailohilohi"
+      }
+    }
+  },
+  {
+    "id": "nous",
+    "word": "nous",
+    "meaning": "we",
+    "example": "Es-tu avec nous ?",
+    "translation": "Are you with us?",
+    "source": {
+      "example": {
+        "id": 7886948,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 2649054,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "etre",
+    "word": "être",
+    "meaning": "to be",
+    "example": "Tu es mon ami.",
+    "translation": "You're my friend.",
+    "source": {
+      "example": {
+        "id": 584681,
+        "author": "Shishir"
+      },
+      "translation": {
+        "id": 1895595,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "avoir",
+    "word": "avoir",
+    "meaning": "to have",
+    "example": "J'ai cinq amis.",
+    "translation": "I have five friends.",
+    "source": {
+      "example": {
+        "id": 4475506,
+        "author": "mouche"
+      },
+      "translation": {
+        "id": 4475464,
+        "author": "BuzulkusuPenguin"
+      }
+    }
+  },
+  {
+    "id": "un-une",
+    "word": "un, une",
+    "meaning": "a, an",
+    "example": "C'est une table.",
+    "translation": "This is a table.",
+    "source": {
+      "example": {
+        "id": 181306,
+        "author": "felix63"
+      },
+      "translation": {
+        "id": 2504151,
+        "author": "_undertoad"
+      }
+    }
+  },
+  {
+    "id": "le-la-les",
+    "word": "le, la, les",
+    "meaning": "the",
+    "example": "J'ai la clé.",
+    "translation": "I have the key.",
+    "source": {
+      "example": {
+        "id": 6863774,
+        "author": "GB3"
+      },
+      "translation": {
+        "id": 2360391,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "de",
+    "word": "de",
+    "meaning": "of, from",
+    "example": "Un peu de café ?",
+    "translation": "A bit of coffee?",
+    "source": {
+      "example": {
+        "id": 367237,
+        "author": "le_petit_ane_gris"
+      },
+      "translation": {
+        "id": 9668378,
+        "author": "DJ_Saidez"
+      }
+    }
+  },
+  {
+    "id": "vous",
+    "word": "vous",
+    "meaning": "you (polite, or several people)",
+    "example": "C'est pour vous.",
+    "translation": "It's for you.",
+    "source": {
+      "example": {
+        "id": 458258,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 2168709,
+        "author": "Hybrid"
+      }
+    }
+  },
+  {
+    "id": "ils-elles",
+    "word": "ils, elles",
+    "meaning": "they",
+    "example": "Ils ont du pain.",
+    "translation": "They have bread.",
+    "source": {
+      "example": {
+        "id": 4789631,
+        "author": "mervert1"
+      },
+      "translation": {
+        "id": 4751763,
+        "author": "Barra"
+      }
+    }
+  },
+  {
+    "id": "ne-pas",
+    "word": "ne … pas",
+    "meaning": "not",
+    "example": "Je ne peux pas.",
+    "translation": "I can't.",
+    "source": {
+      "example": {
+        "id": 779887,
+        "author": "Shishir"
+      },
+      "translation": {
+        "id": 779886,
+        "author": "Shishir"
+      }
+    }
+  },
+  {
+    "id": "qui",
+    "word": "qui",
+    "meaning": "who",
+    "example": "C'est pour qui ?",
+    "translation": "Who is this for?",
+    "source": {
+      "example": {
+        "id": 7356057,
+        "author": "Micsmithel"
+      },
+      "translation": {
+        "id": 4495276,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "quoi",
+    "word": "quoi",
+    "meaning": "what",
+    "example": "C'est quoi, ça ?",
+    "translation": "What's this?",
+    "source": {
+      "example": {
+        "id": 564437,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 413821,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "un-homme",
+    "word": "un homme",
+    "meaning": "a man",
+    "example": "Je suis un homme.",
+    "translation": "I'm a man.",
+    "source": {
+      "example": {
+        "id": 127479,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 580774,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "une-femme",
+    "word": "une femme",
+    "meaning": "a woman",
+    "example": "Je suis une femme.",
+    "translation": "I'm a woman.",
+    "source": {
+      "example": {
+        "id": 740215,
+        "author": "Pharamp"
+      },
+      "translation": {
+        "id": 1122514,
+        "author": "Shishir"
+      }
+    }
+  },
+  {
+    "id": "un-enfant",
+    "word": "un enfant",
+    "meaning": "a child",
+    "example": "J'ai un enfant.",
+    "translation": "I have one child.",
+    "source": {
+      "example": {
+        "id": 5367325,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 4500152,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "un-ami",
+    "word": "un ami",
+    "meaning": "a friend",
+    "example": "C'est mon ami.",
+    "translation": "This is my friend.",
+    "source": {
+      "example": {
+        "id": 1210649,
+        "author": "rene1596"
+      },
+      "translation": {
+        "id": 675960,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-famille",
+    "word": "une famille",
+    "meaning": "a family",
+    "example": "J'ai une famille.",
+    "translation": "I have a family.",
+    "source": {
+      "example": {
+        "id": 7920,
+        "author": "Pharamp"
+      },
+      "translation": {
+        "id": 249879,
+        "author": "adjusting"
+      }
+    }
+  },
+  {
+    "id": "l-eau",
+    "word": "l'eau",
+    "meaning": "water",
+    "example": "Voici de l'eau.",
+    "translation": "Here is some water.",
+    "source": {
+      "example": {
+        "id": 3657884,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 2975853,
+        "author": "KiwiCreme"
+      }
+    }
+  },
+  {
+    "id": "le-pain",
+    "word": "le pain",
+    "meaning": "bread",
+    "example": "Je mange du pain.",
+    "translation": "I'm eating bread.",
+    "source": {
+      "example": {
+        "id": 2723492,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 2723491,
+        "author": "Thanuir"
+      }
+    }
+  },
+  {
+    "id": "le-cafe",
+    "word": "le café",
+    "meaning": "coffee",
+    "example": "J'aime le café.",
+    "translation": "I like coffee.",
+    "source": {
+      "example": {
+        "id": 916677,
+        "author": "Scott"
+      },
+      "translation": {
+        "id": 3524072,
+        "author": "robbieheslop"
+      }
+    }
+  },
+  {
+    "id": "manger",
+    "word": "manger",
+    "meaning": "to eat",
+    "example": "Que voulez-vous manger ?",
+    "translation": "What do you want to eat?",
+    "source": {
+      "example": {
+        "id": 439274,
+        "author": "chtof"
+      },
+      "translation": {
+        "id": 372015,
+        "author": "saeb"
+      }
+    }
+  },
+  {
+    "id": "boire",
+    "word": "boire",
+    "meaning": "to drink",
+    "example": "Que voulez-vous boire ?",
+    "translation": "What do you want to drink?",
+    "source": {
+      "example": {
+        "id": 529824,
+        "author": "zmoo"
+      },
+      "translation": {
+        "id": 400184,
+        "author": "sysko"
+      }
+    }
+  },
+  {
+    "id": "aller",
+    "word": "aller",
+    "meaning": "to go",
+    "example": "Je vais avec elle.",
+    "translation": "I'm going with her.",
+    "source": {
+      "example": {
+        "id": 6178244,
+        "author": "Micsmithel"
+      },
+      "translation": {
+        "id": 3903799,
+        "author": "CH"
+      }
+    }
+  },
+  {
+    "id": "faire",
+    "word": "faire",
+    "meaning": "to do, to make",
+    "example": "Tu fais quoi demain ?",
+    "translation": "What are you doing tomorrow?",
+    "source": {
+      "example": {
+        "id": 607387,
+        "author": "qdii"
+      },
+      "translation": {
+        "id": 1012692,
+        "author": "DanaDescalza"
+      }
+    }
+  },
+  {
+    "id": "vouloir",
+    "word": "vouloir",
+    "meaning": "to want",
+    "example": "Que veux-tu faire ?",
+    "translation": "What do you want to do?",
+    "source": {
+      "example": {
+        "id": 373997,
+        "author": "zmoo"
+      },
+      "translation": {
+        "id": 24759,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "pouvoir",
+    "word": "pouvoir",
+    "meaning": "can, to be able to",
+    "example": "Je peux le faire.",
+    "translation": "I can do it.",
+    "source": {
+      "example": {
+        "id": 998651,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 254742,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "parler",
+    "word": "parler",
+    "meaning": "to speak",
+    "example": "Je dois vous parler.",
+    "translation": "I need to speak to you.",
+    "source": {
+      "example": {
+        "id": 1941759,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 2387737,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "ou",
+    "word": "où",
+    "meaning": "where",
+    "example": "D'où es-tu ?",
+    "translation": "Where are you from?",
+    "source": {
+      "example": {
+        "id": 2156351,
+        "author": "GLOBULE38"
+      },
+      "translation": {
+        "id": 370703,
+        "author": "saeb"
+      }
+    }
+  },
+  {
+    "id": "quand",
+    "word": "quand",
+    "meaning": "when",
+    "example": "Quand y vas-tu ?",
+    "translation": "When are you going?",
+    "source": {
+      "example": {
+        "id": 4601826,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 1886666,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "comment",
+    "word": "comment",
+    "meaning": "how",
+    "example": "Comment tu sais ça ?",
+    "translation": "How do you know this?",
+    "source": {
+      "example": {
+        "id": 1437019,
+        "author": "martin9"
+      },
+      "translation": {
+        "id": 1641807,
+        "author": "Amastan"
+      }
+    }
+  },
+  {
+    "id": "pourquoi",
+    "word": "pourquoi",
+    "meaning": "why",
+    "example": "Pourquoi es-tu ici ?",
+    "translation": "Why are you here?",
+    "source": {
+      "example": {
+        "id": 1110003,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 1481997,
+        "author": "yethay"
+      }
+    }
+  },
+  {
+    "id": "combien",
+    "word": "combien",
+    "meaning": "how much, how many",
+    "example": "Combien vous dois-je ?",
+    "translation": "How much do I owe you?",
+    "source": {
+      "example": {
+        "id": 784571,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 257062,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "deux",
+    "word": "deux",
+    "meaning": "two",
+    "example": "Nous avons deux fils.",
+    "translation": "We have two sons.",
+    "source": {
+      "example": {
+        "id": 1160010,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 2929975,
+        "author": "Gulo_Luscus"
+      }
+    }
+  },
+  {
+    "id": "trois",
+    "word": "trois",
+    "meaning": "three",
+    "example": "Elle a trois enfants.",
+    "translation": "She has three children.",
+    "source": {
+      "example": {
+        "id": 2200498,
+        "author": "nimfeo"
+      },
+      "translation": {
+        "id": 2200499,
+        "author": "CH"
+      }
+    }
+  },
+  {
+    "id": "quatre",
+    "word": "quatre",
+    "meaning": "four",
+    "example": "J'ai quatre enfants.",
+    "translation": "I have four children.",
+    "source": {
+      "example": {
+        "id": 9159685,
+        "author": "Julien_PDC"
+      },
+      "translation": {
+        "id": 4091700,
+        "author": "ArOoj_143"
+      }
+    }
+  },
+  {
+    "id": "cinq",
+    "word": "cinq",
+    "meaning": "five",
+    "example": "Il est cinq heures.",
+    "translation": "It's five o'clock.",
+    "source": {
+      "example": {
+        "id": 13557,
+        "author": "sysko"
+      },
+      "translation": {
+        "id": 1371779,
+        "author": "Anon"
+      }
+    }
+  },
+  {
+    "id": "dix",
+    "word": "dix",
+    "meaning": "ten",
+    "example": "Donne-moi dix minutes.",
+    "translation": "Give me ten minutes.",
+    "source": {
+      "example": {
+        "id": 7695735,
+        "author": "Maxence"
+      },
+      "translation": {
+        "id": 2250344,
+        "author": "hayastan"
+      }
+    }
+  },
+  {
+    "id": "grand",
+    "word": "grand",
+    "meaning": "big, tall",
+    "example": "Mon père est grand.",
+    "translation": "My father is tall.",
+    "source": {
+      "example": {
+        "id": 373994,
+        "author": "zmoo"
+      },
+      "translation": {
+        "id": 319319,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "petit",
+    "word": "petit",
+    "meaning": "small",
+    "example": "Le monde est petit.",
+    "translation": "The world is small.",
+    "source": {
+      "example": {
+        "id": 435907,
+        "author": "gall"
+      },
+      "translation": {
+        "id": 1467703,
+        "author": "GPHemsley"
+      }
+    }
+  },
+  {
+    "id": "bon",
+    "word": "bon",
+    "meaning": "good",
+    "example": "C'est très bon.",
+    "translation": "This is very good.",
+    "source": {
+      "example": {
+        "id": 12884,
+        "author": "sysko"
+      },
+      "translation": {
+        "id": 55871,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "mauvais",
+    "word": "mauvais",
+    "meaning": "bad",
+    "example": "Il fait mauvais temps.",
+    "translation": "The weather is bad.",
+    "source": {
+      "example": {
+        "id": 3256290,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 2701432,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "nouveau",
+    "word": "nouveau",
+    "meaning": "new",
+    "example": "Je suis nouveau ici.",
+    "translation": "I'm new here.",
+    "source": {
+      "example": {
+        "id": 806485,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 1654228,
+        "author": "Spamster"
+      }
+    }
+  },
+  {
+    "id": "aujourd-hui",
+    "word": "aujourd'hui",
+    "meaning": "today",
+    "example": "Aujourd'hui, il pleut.",
+    "translation": "Today, it's raining.",
+    "source": {
+      "example": {
+        "id": 1171380,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 5965506,
+        "author": "thomsmells"
+      }
+    }
+  },
+  {
+    "id": "demain",
+    "word": "demain",
+    "meaning": "tomorrow",
+    "example": "Je peux venir demain.",
+    "translation": "I can come tomorrow.",
+    "source": {
+      "example": {
+        "id": 421763,
+        "author": "sysko"
+      },
+      "translation": {
+        "id": 421381,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "hier",
+    "word": "hier",
+    "meaning": "yesterday",
+    "example": "J'étais ici hier.",
+    "translation": "I was here yesterday.",
+    "source": {
+      "example": {
+        "id": 4595029,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 5938350,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "maintenant",
+    "word": "maintenant",
+    "meaning": "now",
+    "example": "Où es-tu maintenant ?",
+    "translation": "Where are you now?",
+    "source": {
+      "example": {
+        "id": 3501619,
+        "author": "maydoo"
+      },
+      "translation": {
+        "id": 679375,
+        "author": "Najeebullah_anh"
+      }
+    }
+  },
+  {
+    "id": "toujours",
+    "word": "toujours",
+    "meaning": "always",
+    "example": "Elle dit toujours non.",
+    "translation": "She always says no.",
+    "source": {
+      "example": {
+        "id": 3647460,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 1633481,
+        "author": "GeeZ"
+      }
+    }
+  },
+  {
+    "id": "une-maison",
+    "word": "une maison",
+    "meaning": "a house",
+    "example": "Je vois une maison.",
+    "translation": "I see a house.",
+    "source": {
+      "example": {
+        "id": 1004870,
+        "author": "ellasevia"
+      },
+      "translation": {
+        "id": 871785,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-porte",
+    "word": "une porte",
+    "meaning": "a door",
+    "example": "Je ferme la porte ?",
+    "translation": "Should I close the door?",
+    "source": {
+      "example": {
+        "id": 461147,
+        "author": "jeanne"
+      },
+      "translation": {
+        "id": 1886851,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-chambre",
+    "word": "une chambre",
+    "meaning": "a bedroom",
+    "example": "Où est ta chambre ?",
+    "translation": "Where is your room?",
+    "source": {
+      "example": {
+        "id": 372133,
+        "author": "nimfeo"
+      },
+      "translation": {
+        "id": 70408,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-table",
+    "word": "une table",
+    "meaning": "a table",
+    "example": "Cette table est propre.",
+    "translation": "This table is clean.",
+    "source": {
+      "example": {
+        "id": 431568,
+        "author": "chtof"
+      },
+      "translation": {
+        "id": 431039,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "une-cle",
+    "word": "une clé",
+    "meaning": "a key",
+    "example": "Où est ma clé ?",
+    "translation": "Where is my key?",
+    "source": {
+      "example": {
+        "id": 6171720,
+        "author": "felix63"
+      },
+      "translation": {
+        "id": 6736484,
+        "author": "Eccles17"
+      }
+    }
+  },
+  {
+    "id": "aimer",
+    "word": "aimer",
+    "meaning": "to like, to love",
+    "example": "Je t'aime aussi.",
+    "translation": "I love you too.",
+    "source": {
+      "example": {
+        "id": 629358,
+        "author": "satosi"
+      },
+      "translation": {
+        "id": 2688199,
+        "author": "Joseph"
+      }
+    }
+  },
+  {
+    "id": "voir",
+    "word": "voir",
+    "meaning": "to see",
+    "example": "Je veux te voir.",
+    "translation": "I want to see you.",
+    "source": {
+      "example": {
+        "id": 6614,
+        "author": "sysko"
+      },
+      "translation": {
+        "id": 257078,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "savoir",
+    "word": "savoir",
+    "meaning": "to know (a fact)",
+    "example": "Je ne sais pas.",
+    "translation": "I don't know.",
+    "source": {
+      "example": {
+        "id": 3100,
+        "author": "Sprachprofi"
+      },
+      "translation": {
+        "id": 349064,
+        "author": "fatih"
+      }
+    }
+  },
+  {
+    "id": "comprendre",
+    "word": "comprendre",
+    "meaning": "to understand",
+    "example": "Je ne comprends pas.",
+    "translation": "I don't understand.",
+    "source": {
+      "example": {
+        "id": 3528,
+        "author": "le_petit_ane_gris"
+      },
+      "translation": {
+        "id": 376611,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "venir",
+    "word": "venir",
+    "meaning": "to come",
+    "example": "Tu viens avec moi ?",
+    "translation": "Are you coming with me?",
+    "source": {
+      "example": {
+        "id": 486843,
+        "author": "qdii"
+      },
+      "translation": {
+        "id": 773589,
+        "author": "windra"
+      }
+    }
+  },
+  {
+    "id": "ici",
+    "word": "ici",
+    "meaning": "here",
+    "example": "Je suis d'ici.",
+    "translation": "I'm from here.",
+    "source": {
+      "example": {
+        "id": 8332333,
+        "author": "theachaean"
+      },
+      "translation": {
+        "id": 5852648,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "avec",
+    "word": "avec",
+    "meaning": "with",
+    "example": "Il est avec elle.",
+    "translation": "He's with her.",
+    "source": {
+      "example": {
+        "id": 8796054,
+        "author": "Julien_PDC"
+      },
+      "translation": {
+        "id": 8477620,
+        "author": "CH"
+      }
+    }
+  },
+  {
+    "id": "sans",
+    "word": "sans",
+    "meaning": "without",
+    "example": "Allez-y sans moi.",
+    "translation": "Go without me.",
+    "source": {
+      "example": {
+        "id": 11702404,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 6130916,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "dans",
+    "word": "dans",
+    "meaning": "in",
+    "example": "Reste dans la maison.",
+    "translation": "Stay in the house.",
+    "source": {
+      "example": {
+        "id": 5573138,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 2648458,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "sur",
+    "word": "sur",
+    "meaning": "on",
+    "example": "Je compte sur toi.",
+    "translation": "I'm counting on you.",
+    "source": {
+      "example": {
+        "id": 457740,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 64314,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-mere",
+    "word": "une mère",
+    "meaning": "a mother",
+    "example": "C'est ma mère.",
+    "translation": "This is my mother.",
+    "source": {
+      "example": {
+        "id": 544849,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 413771,
+        "author": "Scott"
+      }
+    }
+  },
+  {
+    "id": "un-pere",
+    "word": "un père",
+    "meaning": "a father",
+    "example": "Où est ton père ?",
+    "translation": "Where is your father?",
+    "source": {
+      "example": {
+        "id": 355825,
+        "author": "yorickvidal"
+      },
+      "translation": {
+        "id": 467672,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-soeur",
+    "word": "une sœur",
+    "meaning": "a sister",
+    "example": "J'ai une sœur.",
+    "translation": "I have a sister.",
+    "source": {
+      "example": {
+        "id": 1447098,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 1447094,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "un-frere",
+    "word": "un frère",
+    "meaning": "a brother",
+    "example": "J'ai un frère.",
+    "translation": "I have a brother.",
+    "source": {
+      "example": {
+        "id": 6600,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 2358668,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "un-nom",
+    "word": "un nom",
+    "meaning": "a name",
+    "example": "Quel est ton nom ?",
+    "translation": "What's your name?",
+    "source": {
+      "example": {
+        "id": 1097924,
+        "author": "nimfeo"
+      },
+      "translation": {
+        "id": 408293,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "un-jour",
+    "word": "un jour",
+    "meaning": "a day",
+    "example": "Quel jour sommes-nous ?",
+    "translation": "What day is it?",
+    "source": {
+      "example": {
+        "id": 6669760,
+        "author": "felix63"
+      },
+      "translation": {
+        "id": 2797570,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-nuit",
+    "word": "une nuit",
+    "meaning": "a night",
+    "example": "Bonne nuit à tous !",
+    "translation": "Good night, everyone!",
+    "source": {
+      "example": {
+        "id": 1226174,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 1082672,
+        "author": "MUIRIEL"
+      }
+    }
+  },
+  {
+    "id": "le-matin",
+    "word": "le matin",
+    "meaning": "the morning",
+    "example": "Je travaille le matin.",
+    "translation": "I work in the morning.",
+    "source": {
+      "example": {
+        "id": 464072,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 455783,
+        "author": "lukaszpp"
+      }
+    }
+  },
+  {
+    "id": "le-soir",
+    "word": "le soir",
+    "meaning": "the evening",
+    "example": "Je viens ce soir.",
+    "translation": "I'm coming tonight.",
+    "source": {
+      "example": {
+        "id": 5986342,
+        "author": "christian63"
+      },
+      "translation": {
+        "id": 11031286,
+        "author": "sundown"
+      }
+    }
+  },
+  {
+    "id": "une-semaine",
+    "word": "une semaine",
+    "meaning": "a week",
+    "example": "Passe une bonne semaine !",
+    "translation": "Have a good week!",
+    "source": {
+      "example": {
+        "id": 4220426,
+        "author": "Alexs"
+      },
+      "translation": {
+        "id": 4220036,
+        "author": "BEASY8"
+      }
+    }
+  },
+  {
+    "id": "le-travail",
+    "word": "le travail",
+    "meaning": "work",
+    "example": "J'aime mon travail.",
+    "translation": "I like my job.",
+    "source": {
+      "example": {
+        "id": 1199442,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 2377458,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "une-ecole",
+    "word": "une école",
+    "meaning": "a school",
+    "example": "C'est mon école.",
+    "translation": "This is my school.",
+    "source": {
+      "example": {
+        "id": 470434,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 1255406,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "une-ville",
+    "word": "une ville",
+    "meaning": "a city, a town",
+    "example": "J'aime ta ville.",
+    "translation": "I love your city.",
+    "source": {
+      "example": {
+        "id": 2131115,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 2131113,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "une-rue",
+    "word": "une rue",
+    "meaning": "a street",
+    "example": "J'aime cette rue.",
+    "translation": "I like this street.",
+    "source": {
+      "example": {
+        "id": 13805719,
+        "author": "Adelpa"
+      },
+      "translation": {
+        "id": 13735679,
+        "author": "sundown"
+      }
+    }
+  },
+  {
+    "id": "un-pays",
+    "word": "un pays",
+    "meaning": "a country",
+    "example": "Ton pays est beau.",
+    "translation": "Your country is beautiful.",
+    "source": {
+      "example": {
+        "id": 12160472,
+        "author": "LdjuherTaqvaylit"
+      },
+      "translation": {
+        "id": 13885773,
+        "author": "tieguy"
+      }
+    }
+  },
+  {
+    "id": "beau",
+    "word": "beau",
+    "meaning": "beautiful, handsome",
+    "example": "Tu es très beau.",
+    "translation": "You look very handsome.",
+    "source": {
+      "example": {
+        "id": 1113916,
+        "author": "Scott"
+      },
+      "translation": {
+        "id": 3163266,
+        "author": "Hybrid"
+      }
+    }
+  },
+  {
+    "id": "heureux",
+    "word": "heureux",
+    "meaning": "happy",
+    "example": "Je suis si heureux.",
+    "translation": "I'm so happy.",
+    "source": {
+      "example": {
+        "id": 135171,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 321673,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "fatigue",
+    "word": "fatigué",
+    "meaning": "tired",
+    "example": "Non, je suis fatigué.",
+    "translation": "No, I'm tired.",
+    "source": {
+      "example": {
+        "id": 377270,
+        "author": "Pharamp"
+      },
+      "translation": {
+        "id": 66779,
+        "author": "mamat"
+      }
+    }
+  },
+  {
+    "id": "facile",
+    "word": "facile",
+    "meaning": "easy",
+    "example": "C'est très facile.",
+    "translation": "This is very easy.",
+    "source": {
+      "example": {
+        "id": 417450,
+        "author": "Scott"
+      },
+      "translation": {
+        "id": 1988417,
+        "author": "CM"
+      }
+    }
+  },
+  {
+    "id": "difficile",
+    "word": "difficile",
+    "meaning": "difficult",
+    "example": "La vie est difficile.",
+    "translation": "Life is difficult.",
+    "source": {
+      "example": {
+        "id": 1337652,
+        "author": "fs"
+      },
+      "translation": {
+        "id": 2603171,
+        "author": "AlanF_US"
+      }
+    }
+  },
+  {
+    "id": "tres",
+    "word": "très",
+    "meaning": "very",
+    "example": "Je vais très bien.",
+    "translation": "I'm doing very well.",
+    "source": {
+      "example": {
+        "id": 459452,
+        "author": "sacredceltic"
+      },
+      "translation": {
+        "id": 4771733,
+        "author": "erinspice"
+      }
+    }
+  },
+  {
+    "id": "beaucoup",
+    "word": "beaucoup",
+    "meaning": "a lot",
+    "example": "Merci beaucoup pour tout.",
+    "translation": "Thank you very much for everything.",
+    "source": {
+      "example": {
+        "id": 1370613,
+        "author": "Danquebec"
+      },
+      "translation": {
+        "id": 65805,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "un-peu",
+    "word": "un peu",
+    "meaning": "a little",
+    "example": "Ça aide un peu.",
+    "translation": "That helps a bit.",
+    "source": {
+      "example": {
+        "id": 5289395,
+        "author": "Aiji"
+      },
+      "translation": {
+        "id": 5158733,
+        "author": "CK"
+      }
+    }
+  },
+  {
+    "id": "mais",
+    "word": "mais",
+    "meaning": "but",
+    "example": "Mais qui êtes-vous ?",
+    "translation": "But who are you?",
+    "source": {
+      "example": {
+        "id": 9557079,
+        "author": "Micsmithel"
+      },
+      "translation": {
+        "id": 11009437,
+        "author": "tjwhale"
+      }
+    }
+  },
+  {
+    "id": "parce-que",
+    "word": "parce que",
+    "meaning": "because",
+    "example": "Parce que je t'aime.",
+    "translation": "Because I love you.",
+    "source": {
+      "example": {
+        "id": 7644285,
+        "author": "tras"
+      },
+      "translation": {
+        "id": 7586801,
+        "author": "Borkonall"
+      }
+    }
+  }
 ]
