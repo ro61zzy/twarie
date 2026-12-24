@@ -1,0 +1,53 @@
+{
+  "draft": true,
+  "title": "Say hello",
+  "setting": "You are on the plane from Nairobi to Paris. You sit down and greet the woman next to you. Hours later, you land and say goodbye.",
+  "scene": {
+    "1": "Hello, madam.",
+    "2": "Hello! Are you well?",
+    "3": "Yes, very well, thank you. And you?",
+    "4": "I'm fine, thanks.",
+    "5": "Goodbye! Have a nice day!",
+    "6": "Thank you, goodbye!"
+  },
+  "phrases": {
+    "bonjour": {
+      "meaning": "Hello",
+      "note": "Say it first, to everyone: shop staff, bus drivers, neighbours. Starting a question without it can sound rude in France."
+    },
+    "vous-allez-bien": {
+      "meaning": "Are you well?",
+      "note": "Polite. Use it with people you don't know."
+    },
+    "ca-va": {
+      "meaning": "How's it going?",
+      "note": "Relaxed. Use it with friends. The answer can be the same words: \"Ça va.\""
+    },
+    "tres-bien-merci": { "meaning": "Very well, thank you." },
+    "et-vous": {
+      "meaning": "And you?",
+      "note": "With a friend, say \"Et toi ?\" instead."
+    },
+    "au-revoir": { "meaning": "Goodbye" },
+    "bonne-journee": {
+      "meaning": "Have a nice day!",
+      "note": "Say it when you leave, not when you arrive."
+    }
+  },
+  "pattern": {
+    "title": "Ask with your voice",
+    "explanation": "In everyday French, you can turn a sentence into a question just by raising your voice at the end. The words stay the same.",
+    "examples": {
+      "1": "I'm fine.",
+      "2": "How's it going?",
+      "3": "You are well.",
+      "4": "Are you well?"
+    }
+  },
+  "practice": {
+    "3": "Yes, very well, thank you.",
+    "4": "Are you well?",
+    "5": "Very well, thank you. And you?"
+  },
+  "mission": "Say \"bonjour\" to three people today, then \"bonne journée\" when you leave them. If nobody near you speaks French, say it to a mirror or teach it to a friend."
+}

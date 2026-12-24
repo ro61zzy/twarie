@@ -1,0 +1,36 @@
+{
+  "id": "greetings",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Bonjour, madame." },
+    { "id": "2", "speaker": "Claire", "text": "Bonjour ! Vous allez bien ?" },
+    { "id": "3", "speaker": "Wanjiku", "text": "Oui, très bien, merci. Et vous ?" },
+    { "id": "4", "speaker": "Claire", "text": "Ça va, merci." },
+    { "id": "5", "speaker": "Claire", "text": "Au revoir ! Bonne journée !" },
+    { "id": "6", "speaker": "Wanjiku", "text": "Merci, au revoir !" }
+  ],
+  "phrases": [
+    { "id": "bonjour", "text": "Bonjour" },
+    { "id": "vous-allez-bien", "text": "Vous allez bien ?" },
+    { "id": "ca-va", "text": "Ça va ?" },
+    { "id": "tres-bien-merci", "text": "Très bien, merci." },
+    { "id": "et-vous", "text": "Et vous ?" },
+    { "id": "au-revoir", "text": "Au revoir" },
+    { "id": "bonne-journee", "text": "Bonne journée !" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ça va." },
+    { "id": "2", "text": "Ça va ?" },
+    { "id": "3", "text": "Vous allez bien." },
+    { "id": "4", "text": "Vous allez bien ?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "bonne-journee", "options": ["bonjour", "bonne-journee", "au-revoir"] },
+    { "id": "2", "type": "listen", "phrase": "et-vous", "options": ["et-vous", "ca-va", "tres-bien-merci"] },
+    { "id": "3", "type": "order", "words": ["Oui,", "très", "bien,", "merci."] },
+    { "id": "4", "type": "fill", "text": "Vous ___ bien ?", "answer": "allez", "options": ["merci", "allez", "bonjour"] },
+    { "id": "5", "type": "fill", "text": "Très bien, merci. Et ___ ?", "answer": "vous", "options": ["vous", "bien", "oui"] },
+    { "id": "6", "type": "say", "phrase": "vous-allez-bien" }
+  ],
+  "words": ["bonjour", "merci", "oui", "au-revoir", "bien", "ca-va", "et"]
+}
