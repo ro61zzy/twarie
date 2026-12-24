@@ -5,6 +5,19 @@ Words and sentences, one folder per language, named by its ISO 639-1 code (Frenc
 - `words.json` is built by a script. Edit `scripts/word-lists` instead: see `scripts/README.md`.
 - Do not add content with an unknown license or one that forbids commercial use.
 
+## Lessons
+
+Each lesson has a folder in `<language>/lessons`:
+
+- `lesson.json` holds only the language being taught: the scene, phrases, pattern and practice.
+- `en.json`, `sw.json` and so on explain it, one file per language the learner may already speak.
+
+To explain a lesson in another language, copy an existing explanation, translate the text and keep
+the ids. Then add it to `courses.ts` and run `npm test`, which lists anything missing or left over.
+The format is described in `src/features/lessons/lesson.ts`.
+
+Keep `"draft": true` until a fluent speaker has checked the file. Lessons must be original text.
+
 ## Credits
 
 Example sentences and their translations come from [Tatoeba](https://tatoeba.org) and are used
