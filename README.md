@@ -7,7 +7,7 @@ No email, no subscription, no tracking.
 ## What it does
 
 **Now**
-- Shows a few French words each day. Tap a card to reveal the meaning.
+- Shows a few words each day. Tap a card to reveal the meaning.
 - Plays each word out loud using your device's built-in speech.
 - Remembers where you are, on your device.
 
