@@ -22,6 +22,7 @@ function Screens() {
   return (
     <Stack>
       <Stack.Screen name="index" options={{ title: 'Twarie' }} />
+      <Stack.Screen name="languages" options={{ title: 'Twarie' }} />
       <Stack.Screen name="practice" options={{ title: text('practice') }} />
     </Stack>
   );

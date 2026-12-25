@@ -1,4 +1,4 @@
-import { useRouter } from 'expo-router';
+import { Redirect, useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -8,17 +8,21 @@ import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
 import { useDailyWords } from '@/features/lessons/use-daily-words';
+import { useLanguages } from '@/features/languages/languages-provider';
 import { useText } from '@/features/languages/use-text';
 import { speak } from '@/services/speech';
 
 export default function TodayScreen() {
   const router = useRouter();
   const text = useText();
+  const { languages } = useLanguages();
   const lesson = useDailyWords();
   const [showMeaning, setShowMeaning] = useState(false);
 
+  if (languages === null) return <Redirect href="/languages" />;
+
   // Blank for a moment while your progress loads.
-  if (!lesson) return <ThemedView style={styles.screen} />;
+  if (!languages || !lesson) return <ThemedView style={styles.screen} />;
 
   const { word, position, total, markSeen, next } = lesson;
 
@@ -71,6 +75,7 @@ export default function TodayScreen() {
         <Button title={text('listen')} onPress={() => speak(word.word, 'fr-FR')} />
         <Button title={text('nextWord')} onPress={showNext} primary />
         <Button title={text('practice')} onPress={() => router.push('/practice')} />
+        <Button title={text('languages')} onPress={() => router.push('/languages')} />
       </SafeAreaView>
     </ThemedView>
   );

@@ -16,6 +16,9 @@ To explain a lesson in another language, copy an existing explanation, translate
 the ids. Then add it to `courses.ts` and run `npm test`, which lists anything missing or left over.
 The format is described in `src/features/lessons/lesson.ts`.
 
+For a language the app doesn't have yet, also translate the buttons: copy `app-text/en.json`, add it
+to `app-text/index.ts`, and add the language's own name to `language-names.ts`.
+
 Keep `"draft": true` until a fluent speaker has checked the file. Lessons must be original text.
 
 ## Credits
