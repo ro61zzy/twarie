@@ -8,6 +8,7 @@ import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
 import words from '@/content/fr/words.json';
+import { useText } from '@/features/languages/use-text';
 import type { SeenWords } from '@/features/lessons/daily-words';
 import { useSeenWords } from '@/features/lessons/use-seen-words';
 import { getDueWords, type Reviews } from '@/features/review/schedule';
@@ -34,6 +35,7 @@ type PracticeRoundProps = {
 
 function PracticeRound({ seen, reviews, record }: PracticeRoundProps) {
   const router = useRouter();
+  const text = useText();
   // Picked once at the start, so the list doesn't shrink while you answer.
   const [dueWords] = useState(() => {
     const seenWords = words.filter((word) => seen[word.id]);
@@ -49,14 +51,14 @@ function PracticeRound({ seen, reviews, record }: PracticeRoundProps) {
       <ThemedView style={styles.screen}>
         <SafeAreaView style={styles.content}>
           <ThemedView type="backgroundElement" style={styles.card}>
-            <ThemedText type="subtitle">{nothingDue ? 'All caught up!' : 'Done!'}</ThemedText>
+            <ThemedText type="subtitle">{text(nothingDue ? 'allCaughtUp' : 'done')}</ThemedText>
             <ThemedText>
               {nothingDue
-                ? 'No words to practise right now. Learn a new word, or check again tomorrow.'
-                : `You knew ${knownCount} of ${dueWords.length}. Words you forgot come back tomorrow.`}
+                ? text('nothingToPractise')
+                : text('practiceResult', { known: knownCount, total: dueWords.length })}
             </ThemedText>
           </ThemedView>
-          <Button title="Back to words" onPress={() => router.dismissTo('/')} primary />
+          <Button title={text('backToWords')} onPress={() => router.dismissTo('/')} primary />
         </SafeAreaView>
       </ThemedView>
     );
@@ -75,7 +77,7 @@ function PracticeRound({ seen, reviews, record }: PracticeRoundProps) {
     <ThemedView style={styles.screen}>
       <SafeAreaView style={styles.content}>
         <ThemedText themeColor="textSecondary">
-          {index + 1} of {dueWords.length}
+          {text('practicePosition', { position: index + 1, total: dueWords.length })}
         </ThemedText>
 
         <ThemedView type="backgroundElement" style={styles.card}>
@@ -86,18 +88,18 @@ function PracticeRound({ seen, reviews, record }: PracticeRoundProps) {
               <ThemedText>{word.example}</ThemedText>
             </>
           ) : (
-            <ThemedText themeColor="textSecondary">Try to remember it in French</ThemedText>
+            <ThemedText themeColor="textSecondary">{text('tryToRemember')}</ThemedText>
           )}
         </ThemedView>
 
         {showAnswer ? (
           <>
-            <Button title="Listen" onPress={() => speak(word.word, 'fr-FR')} />
-            <Button title="I forgot" onPress={() => answer(false)} />
-            <Button title="I knew it" onPress={() => answer(true)} primary />
+            <Button title={text('listen')} onPress={() => speak(word.word, 'fr-FR')} />
+            <Button title={text('iForgot')} onPress={() => answer(false)} />
+            <Button title={text('iKnewIt')} onPress={() => answer(true)} primary />
           </>
         ) : (
-          <Button title="Show answer" onPress={() => setShowAnswer(true)} primary />
+          <Button title={text('showAnswer')} onPress={() => setShowAnswer(true)} primary />
         )}
       </SafeAreaView>
     </ThemedView>

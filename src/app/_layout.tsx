@@ -1,5 +1,7 @@
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 
+import { LanguagesProvider } from '@/features/languages/languages-provider';
+import { useText } from '@/features/languages/use-text';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export default function RootLayout() {
@@ -7,10 +9,20 @@ export default function RootLayout() {
 
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="index" options={{ title: 'Twarie' }} />
-        <Stack.Screen name="practice" options={{ title: 'Practice' }} />
-      </Stack>
+      <LanguagesProvider>
+        <Screens />
+      </LanguagesProvider>
     </ThemeProvider>
+  );
+}
+
+function Screens() {
+  const text = useText();
+
+  return (
+    <Stack>
+      <Stack.Screen name="index" options={{ title: 'Twarie' }} />
+      <Stack.Screen name="practice" options={{ title: text('practice') }} />
+    </Stack>
   );
 }

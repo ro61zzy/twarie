@@ -8,10 +8,12 @@ import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
 import { useDailyWords } from '@/features/lessons/use-daily-words';
+import { useText } from '@/features/languages/use-text';
 import { speak } from '@/services/speech';
 
 export default function TodayScreen() {
   const router = useRouter();
+  const text = useText();
   const lesson = useDailyWords();
   const [showMeaning, setShowMeaning] = useState(false);
 
@@ -24,9 +26,9 @@ export default function TodayScreen() {
     return (
       <ThemedView style={styles.screen}>
         <SafeAreaView style={styles.content}>
-          <ThemedText type="subtitle">No new words left</ThemedText>
-          <ThemedText>You have seen them all. Keep practising so they stick.</ThemedText>
-          <Button title="Practice" onPress={() => router.push('/practice')} primary />
+          <ThemedText type="subtitle">{text('noNewWords')}</ThemedText>
+          <ThemedText>{text('seenAllWords')}</ThemedText>
+          <Button title={text('practice')} onPress={() => router.push('/practice')} primary />
         </SafeAreaView>
       </ThemedView>
     );
@@ -48,7 +50,7 @@ export default function TodayScreen() {
     <ThemedView style={styles.screen}>
       <SafeAreaView style={styles.content}>
         <ThemedText themeColor="textSecondary">
-          New word {position} of {total}
+          {text('newWord', { position, total })}
         </ThemedText>
 
         <Pressable accessibilityRole="button" onPress={toggleMeaning}>
@@ -61,14 +63,14 @@ export default function TodayScreen() {
                 <ThemedText themeColor="textSecondary">{word.translation}</ThemedText>
               </>
             ) : (
-              <ThemedText themeColor="textSecondary">Tap to see the meaning</ThemedText>
+              <ThemedText themeColor="textSecondary">{text('tapForMeaning')}</ThemedText>
             )}
           </ThemedView>
         </Pressable>
 
-        <Button title="Listen" onPress={() => speak(word.word, 'fr-FR')} />
-        <Button title="Next word" onPress={showNext} primary />
-        <Button title="Practice" onPress={() => router.push('/practice')} />
+        <Button title={text('listen')} onPress={() => speak(word.word, 'fr-FR')} />
+        <Button title={text('nextWord')} onPress={showNext} primary />
+        <Button title={text('practice')} onPress={() => router.push('/practice')} />
       </SafeAreaView>
     </ThemedView>
   );
