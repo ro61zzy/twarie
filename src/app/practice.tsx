@@ -58,7 +58,7 @@ function PracticeRound({ seen, reviews, record }: PracticeRoundProps) {
                 : text('practiceResult', { known: knownCount, total: dueWords.length })}
             </ThemedText>
           </ThemedView>
-          <Button title={text('backToWords')} onPress={() => router.dismissTo('/')} primary />
+          <Button title={text('backToJourney')} onPress={() => router.dismissTo('/')} primary />
         </SafeAreaView>
       </ThemedView>
     );

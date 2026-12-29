@@ -20,5 +20,21 @@
   "practiceResult": "You knew {known} of {total}. Words you forgot come back tomorrow.",
   "allCaughtUp": "All caught up!",
   "nothingToPractise": "No words to practise right now. Learn a new word, or check again tomorrow.",
-  "backToWords": "Back to words"
+  "backToJourney": "Back to your journey",
+  "todaysWords": "Today's words",
+  "wordsSeen": "{seen} of {total} seen",
+  "learnWords": "Learn today's words",
+  "comingSoon": "Coming soon",
+  "lessonsFinished": "{finished} of {total} lessons finished",
+  "draftLesson": "Draft: a fluent speaker has not checked this lesson yet.",
+  "lessonPosition": "Part {position} of {total}",
+  "scene": "The scene",
+  "playScene": "Play the scene",
+  "tapToHear": "Tap a line to hear it.",
+  "showTranslation": "Show translation",
+  "hideTranslation": "Hide translation",
+  "keyPhrases": "Key phrases",
+  "yourMission": "Your mission",
+  "continue": "Continue",
+  "finishLesson": "Finish lesson"
 }
