@@ -1,95 +1,82 @@
 import { Redirect, useRouter } from 'expo-router';
-import { useState } from 'react';
-import { Pressable, StyleSheet } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { Fragment } from 'react';
 
 import { Button } from '@/components/button';
+import { Card } from '@/components/card';
+import { Screen } from '@/components/screen';
 import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { Spacing } from '@/constants/theme';
-import { useDailyWords } from '@/features/lessons/use-daily-words';
+import { courses } from '@/content/courses';
 import { useLanguages } from '@/features/languages/languages-provider';
 import { useText } from '@/features/languages/use-text';
-import { speak } from '@/services/speech';
+import { getJourney } from '@/features/lessons/journey';
+import { useDailyWords } from '@/features/lessons/use-daily-words';
+import { useFinishedLessons } from '@/features/lessons/use-finished-lessons';
 
-export default function TodayScreen() {
-  const router = useRouter();
-  const text = useText();
+export default function HomeScreen() {
   const { languages } = useLanguages();
-  const lesson = useDailyWords();
-  const [showMeaning, setShowMeaning] = useState(false);
 
   if (languages === null) return <Redirect href="/languages" />;
+  // Blank for a moment while your languages load.
+  if (!languages) return <Screen />;
 
-  // Blank for a moment while your progress loads.
-  if (!languages || !lesson) return <ThemedView style={styles.screen} />;
-
-  const { word, position, total, markSeen, next } = lesson;
-
-  if (!word) {
-    return (
-      <ThemedView style={styles.screen}>
-        <SafeAreaView style={styles.content}>
-          <ThemedText type="subtitle">{text('noNewWords')}</ThemedText>
-          <ThemedText>{text('seenAllWords')}</ThemedText>
-          <Button title={text('practice')} onPress={() => router.push('/practice')} primary />
-        </SafeAreaView>
-      </ThemedView>
-    );
-  }
-
-  const wordId = word.id;
-
-  function toggleMeaning() {
-    markSeen(wordId);
-    setShowMeaning(!showMeaning);
-  }
-
-  function showNext() {
-    next();
-    setShowMeaning(false);
-  }
-
-  return (
-    <ThemedView style={styles.screen}>
-      <SafeAreaView style={styles.content}>
-        <ThemedText themeColor="textSecondary">
-          {text('newWord', { position, total })}
-        </ThemedText>
-
-        <Pressable accessibilityRole="button" onPress={toggleMeaning}>
-          <ThemedView type="backgroundElement" style={styles.card}>
-            <ThemedText type="title">{word.word}</ThemedText>
-            <ThemedText>{word.example}</ThemedText>
-            {showMeaning ? (
-              <>
-                <ThemedText type="subtitle">{word.meaning}</ThemedText>
-                <ThemedText themeColor="textSecondary">{word.translation}</ThemedText>
-              </>
-            ) : (
-              <ThemedText themeColor="textSecondary">{text('tapForMeaning')}</ThemedText>
-            )}
-          </ThemedView>
-        </Pressable>
-
-        <Button title={text('listen')} onPress={() => speak(word.word, 'fr-FR')} />
-        <Button title={text('nextWord')} onPress={showNext} primary />
-        <Button title={text('practice')} onPress={() => router.push('/practice')} />
-        <Button title={text('languages')} onPress={() => router.push('/languages')} />
-      </SafeAreaView>
-    </ThemedView>
-  );
+  return <Journey speaks={languages.speaks} learns={languages.learns} />;
 }
 
-const styles = StyleSheet.create({
-  screen: { flex: 1, alignItems: 'center' },
-  content: {
-    flex: 1,
-    width: '100%',
-    maxWidth: 480,
-    justifyContent: 'center',
-    padding: Spacing.four,
-    gap: Spacing.three,
-  },
-  card: { padding: Spacing.four, borderRadius: Spacing.three, gap: Spacing.three },
-});
+function Journey({ speaks, learns }: { speaks: string; learns: string }) {
+  const router = useRouter();
+  const text = useText();
+  const dailyWords = useDailyWords();
+  const finishedLessons = useFinishedLessons(learns);
+
+  if (!dailyWords || !finishedLessons) return <Screen />;
+
+  const { todaysWords, seenCount } = dailyWords;
+
+  return (
+    <Screen>
+      <Card>
+        <ThemedText type="smallBold">{text('todaysWords')}</ThemedText>
+        <ThemedText>
+          {todaysWords.map(({ word }) => word).join(' · ') || text('noNewWords')}
+        </ThemedText>
+        {todaysWords.length > 0 && (
+          <ThemedText type="small" themeColor="textSecondary">
+            {text('wordsSeen', { seen: seenCount, total: todaysWords.length })}
+          </ThemedText>
+        )}
+        <Button title={text('learnWords')} onPress={() => router.push('/words')} primary />
+        <Button title={text('practice')} onPress={() => router.push('/practice')} primary />
+      </Card>
+
+      {getJourney(courses[learns], speaks, finishedLessons.finished).map((chapter) => (
+        <Fragment key={chapter.id}>
+          {chapter.stageTitle && <ThemedText type="subtitle">{chapter.stageTitle}</ThemedText>}
+          <Card>
+            <ThemedText type="smallBold">
+              {chapter.number}. {chapter.title}
+            </ThemedText>
+            <ThemedText type="small">{chapter.summary}</ThemedText>
+            <ThemedText type="small" themeColor="textSecondary">
+              {chapter.lessons.length === 0
+                ? text('comingSoon')
+                : text('lessonsFinished', {
+                    finished: chapter.finishedCount,
+                    total: chapter.lessons.length,
+                  })}
+            </ThemedText>
+            {chapter.lessons.map((lesson) => (
+              <Button
+                key={lesson.id}
+                title={lesson.finished ? `✓ ${lesson.title}` : lesson.title}
+                onPress={() => router.push({ pathname: '/lesson/[id]', params: { id: lesson.id } })}
+                primary
+              />
+            ))}
+          </Card>
+        </Fragment>
+      ))}
+
+      <Button title={text('languages')} onPress={() => router.push('/languages')} />
+    </Screen>
+  );
+}

@@ -39,5 +39,13 @@ export function useDailyWords() {
     save(STORAGE_KEY, nextId);
   }
 
-  return { word, position: index + 1, total: todaysWords.length, markSeen, next };
+  return {
+    todaysWords,
+    seenCount: todaysWords.filter(({ id }) => seen[id]).length,
+    word,
+    position: index + 1,
+    total: todaysWords.length,
+    markSeen,
+    next,
+  };
 }
