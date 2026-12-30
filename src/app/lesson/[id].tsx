@@ -4,8 +4,7 @@ import { useEffect, useState } from 'react';
 import { Button } from '@/components/button';
 import { Screen } from '@/components/screen';
 import { ThemedText } from '@/components/themed-text';
-import { courses } from '@/content/courses';
-import { useLanguages } from '@/features/languages/languages-provider';
+import { useCourse } from '@/features/languages/use-course';
 import { useText } from '@/features/languages/use-text';
 import {
   MissionPart,
@@ -21,22 +20,21 @@ const PARTS = [ScenePart, PhrasesPart, PatternPart, MissionPart];
 
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { languages } = useLanguages();
+  const chosen = useCourse();
 
   // Blank for a moment while your languages load.
-  if (languages === undefined) return <Screen />;
+  if (chosen === undefined) return <Screen />;
 
-  const course = languages && courses[languages.learns];
-  const entry = course?.lessons.find(({ lesson }) => lesson.id === id);
-  const explanation = languages && entry?.explanations[languages.speaks];
-  if (!course || !entry || !explanation) return <Redirect href="/" />;
+  const entry = chosen?.course.lessons.find(({ lesson }) => lesson.id === id);
+  const explanation = chosen && entry?.explanations[chosen.speaks];
+  if (!chosen || !entry || !explanation) return <Redirect href="/" />;
 
   return (
     <LessonSteps
       lesson={entry.lesson}
       explanation={explanation}
-      voice={course.voice}
-      language={languages.learns}
+      voice={chosen.course.voice}
+      language={chosen.learns}
     />
   );
 }

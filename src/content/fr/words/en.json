@@ -1,0 +1,802 @@
+{
+  "bonjour": {
+    "meaning": "hello",
+    "translation": "Hello everyone!",
+    "source": {
+      "id": 854117,
+      "author": "piksea"
+    }
+  },
+  "merci": {
+    "meaning": "thank you",
+    "translation": "I'm fine, thank you.",
+    "source": {
+      "id": 65115,
+      "author": "CM"
+    }
+  },
+  "oui": {
+    "meaning": "yes",
+    "translation": "Yes, please.",
+    "source": {
+      "id": 687874,
+      "author": "lukaszpp"
+    }
+  },
+  "non": {
+    "meaning": "no",
+    "translation": "No, not at all.",
+    "source": {
+      "id": 880484,
+      "author": "CK"
+    }
+  },
+  "au-revoir": {
+    "meaning": "goodbye",
+    "translation": "Goodbye, my friend.",
+    "source": {
+      "id": 12581694,
+      "author": "Adelpa"
+    }
+  },
+  "s-il-vous-plait": {
+    "meaning": "please",
+    "translation": "Attention, please!",
+    "source": {
+      "id": 1879660,
+      "author": "Asma"
+    }
+  },
+  "pardon": {
+    "meaning": "sorry, excuse me",
+    "translation": "Pardon, who are you?",
+    "source": {
+      "id": 6716553,
+      "author": "Eccles17"
+    }
+  },
+  "bien": {
+    "meaning": "well",
+    "translation": "I'm fine now.",
+    "source": {
+      "id": 2247991,
+      "author": "CK"
+    }
+  },
+  "ca-va": {
+    "meaning": "I'm fine, how are you?",
+    "translation": "Hello, how are you?",
+    "source": {
+      "id": 138868,
+      "author": "CK"
+    }
+  },
+  "et": {
+    "meaning": "and",
+    "translation": "Yes and no.",
+    "source": {
+      "id": 51133,
+      "author": "shanghainese"
+    }
+  },
+  "je": {
+    "meaning": "I",
+    "translation": "I'm with you.",
+    "source": {
+      "id": 607750,
+      "author": "Samer"
+    }
+  },
+  "tu": {
+    "meaning": "you (to a friend)",
+    "translation": "You don't understand.",
+    "source": {
+      "id": 18073,
+      "author": "CK"
+    }
+  },
+  "il": {
+    "meaning": "he, it",
+    "translation": "He's very tall.",
+    "source": {
+      "id": 8478723,
+      "author": "CH"
+    }
+  },
+  "elle": {
+    "meaning": "she, it",
+    "translation": "She likes coffee.",
+    "source": {
+      "id": 5829461,
+      "author": "mailohilohi"
+    }
+  },
+  "nous": {
+    "meaning": "we",
+    "translation": "Are you with us?",
+    "source": {
+      "id": 2649054,
+      "author": "CK"
+    }
+  },
+  "etre": {
+    "meaning": "to be",
+    "translation": "You're my friend.",
+    "source": {
+      "id": 1895595,
+      "author": "CK"
+    }
+  },
+  "avoir": {
+    "meaning": "to have",
+    "translation": "I have five friends.",
+    "source": {
+      "id": 4475464,
+      "author": "BuzulkusuPenguin"
+    }
+  },
+  "un-une": {
+    "meaning": "a, an",
+    "translation": "This is a table.",
+    "source": {
+      "id": 2504151,
+      "author": "_undertoad"
+    }
+  },
+  "le-la-les": {
+    "meaning": "the",
+    "translation": "I have the key.",
+    "source": {
+      "id": 2360391,
+      "author": "CK"
+    }
+  },
+  "de": {
+    "meaning": "of, from",
+    "translation": "A bit of coffee?",
+    "source": {
+      "id": 9668378,
+      "author": "DJ_Saidez"
+    }
+  },
+  "vous": {
+    "meaning": "you (polite, or several people)",
+    "translation": "It's for you.",
+    "source": {
+      "id": 2168709,
+      "author": "Hybrid"
+    }
+  },
+  "ils-elles": {
+    "meaning": "they",
+    "translation": "They have bread.",
+    "source": {
+      "id": 4751763,
+      "author": "Barra"
+    }
+  },
+  "ne-pas": {
+    "meaning": "not",
+    "translation": "I can't.",
+    "source": {
+      "id": 779886,
+      "author": "Shishir"
+    }
+  },
+  "qui": {
+    "meaning": "who",
+    "translation": "Who is this for?",
+    "source": {
+      "id": 4495276,
+      "author": "CK"
+    }
+  },
+  "quoi": {
+    "meaning": "what",
+    "translation": "What's this?",
+    "source": {
+      "id": 413821,
+      "author": "CK"
+    }
+  },
+  "un-homme": {
+    "meaning": "a man",
+    "translation": "I'm a man.",
+    "source": {
+      "id": 580774,
+      "author": "CM"
+    }
+  },
+  "une-femme": {
+    "meaning": "a woman",
+    "translation": "I'm a woman.",
+    "source": {
+      "id": 1122514,
+      "author": "Shishir"
+    }
+  },
+  "un-enfant": {
+    "meaning": "a child",
+    "translation": "I have one child.",
+    "source": {
+      "id": 4500152,
+      "author": "CK"
+    }
+  },
+  "un-ami": {
+    "meaning": "a friend",
+    "translation": "This is my friend.",
+    "source": {
+      "id": 675960,
+      "author": "CK"
+    }
+  },
+  "une-famille": {
+    "meaning": "a family",
+    "translation": "I have a family.",
+    "source": {
+      "id": 249879,
+      "author": "adjusting"
+    }
+  },
+  "l-eau": {
+    "meaning": "water",
+    "translation": "Here is some water.",
+    "source": {
+      "id": 2975853,
+      "author": "KiwiCreme"
+    }
+  },
+  "le-pain": {
+    "meaning": "bread",
+    "translation": "I'm eating bread.",
+    "source": {
+      "id": 2723491,
+      "author": "Thanuir"
+    }
+  },
+  "le-cafe": {
+    "meaning": "coffee",
+    "translation": "I like coffee.",
+    "source": {
+      "id": 3524072,
+      "author": "robbieheslop"
+    }
+  },
+  "manger": {
+    "meaning": "to eat",
+    "translation": "What do you want to eat?",
+    "source": {
+      "id": 372015,
+      "author": "saeb"
+    }
+  },
+  "boire": {
+    "meaning": "to drink",
+    "translation": "What do you want to drink?",
+    "source": {
+      "id": 400184,
+      "author": "sysko"
+    }
+  },
+  "aller": {
+    "meaning": "to go",
+    "translation": "I'm going with her.",
+    "source": {
+      "id": 3903799,
+      "author": "CH"
+    }
+  },
+  "faire": {
+    "meaning": "to do, to make",
+    "translation": "What are you doing tomorrow?",
+    "source": {
+      "id": 1012692,
+      "author": "DanaDescalza"
+    }
+  },
+  "vouloir": {
+    "meaning": "to want",
+    "translation": "What do you want to do?",
+    "source": {
+      "id": 24759,
+      "author": "CK"
+    }
+  },
+  "pouvoir": {
+    "meaning": "can, to be able to",
+    "translation": "I can do it.",
+    "source": {
+      "id": 254742,
+      "author": "CK"
+    }
+  },
+  "parler": {
+    "meaning": "to speak",
+    "translation": "I need to speak to you.",
+    "source": {
+      "id": 2387737,
+      "author": "CK"
+    }
+  },
+  "ou": {
+    "meaning": "where",
+    "translation": "Where are you from?",
+    "source": {
+      "id": 370703,
+      "author": "saeb"
+    }
+  },
+  "quand": {
+    "meaning": "when",
+    "translation": "When are you going?",
+    "source": {
+      "id": 1886666,
+      "author": "CK"
+    }
+  },
+  "comment": {
+    "meaning": "how",
+    "translation": "How do you know this?",
+    "source": {
+      "id": 1641807,
+      "author": "Amastan"
+    }
+  },
+  "pourquoi": {
+    "meaning": "why",
+    "translation": "Why are you here?",
+    "source": {
+      "id": 1481997,
+      "author": "yethay"
+    }
+  },
+  "combien": {
+    "meaning": "how much, how many",
+    "translation": "How much do I owe you?",
+    "source": {
+      "id": 257062,
+      "author": "CK"
+    }
+  },
+  "deux": {
+    "meaning": "two",
+    "translation": "We have two sons.",
+    "source": {
+      "id": 2929975,
+      "author": "Gulo_Luscus"
+    }
+  },
+  "trois": {
+    "meaning": "three",
+    "translation": "She has three children.",
+    "source": {
+      "id": 2200499,
+      "author": "CH"
+    }
+  },
+  "quatre": {
+    "meaning": "four",
+    "translation": "I have four children.",
+    "source": {
+      "id": 4091700,
+      "author": "ArOoj_143"
+    }
+  },
+  "cinq": {
+    "meaning": "five",
+    "translation": "It's five o'clock.",
+    "source": {
+      "id": 1371779,
+      "author": "Anon"
+    }
+  },
+  "dix": {
+    "meaning": "ten",
+    "translation": "Give me ten minutes.",
+    "source": {
+      "id": 2250344,
+      "author": "hayastan"
+    }
+  },
+  "grand": {
+    "meaning": "big, tall",
+    "translation": "My father is tall.",
+    "source": {
+      "id": 319319,
+      "author": "CK"
+    }
+  },
+  "petit": {
+    "meaning": "small",
+    "translation": "The world is small.",
+    "source": {
+      "id": 1467703,
+      "author": "GPHemsley"
+    }
+  },
+  "bon": {
+    "meaning": "good",
+    "translation": "This is very good.",
+    "source": {
+      "id": 55871,
+      "author": "CK"
+    }
+  },
+  "mauvais": {
+    "meaning": "bad",
+    "translation": "The weather is bad.",
+    "source": {
+      "id": 2701432,
+      "author": "CM"
+    }
+  },
+  "nouveau": {
+    "meaning": "new",
+    "translation": "I'm new here.",
+    "source": {
+      "id": 1654228,
+      "author": "Spamster"
+    }
+  },
+  "aujourd-hui": {
+    "meaning": "today",
+    "translation": "Today, it's raining.",
+    "source": {
+      "id": 5965506,
+      "author": "thomsmells"
+    }
+  },
+  "demain": {
+    "meaning": "tomorrow",
+    "translation": "I can come tomorrow.",
+    "source": {
+      "id": 421381,
+      "author": "CM"
+    }
+  },
+  "hier": {
+    "meaning": "yesterday",
+    "translation": "I was here yesterday.",
+    "source": {
+      "id": 5938350,
+      "author": "CK"
+    }
+  },
+  "maintenant": {
+    "meaning": "now",
+    "translation": "Where are you now?",
+    "source": {
+      "id": 679375,
+      "author": "Najeebullah_anh"
+    }
+  },
+  "toujours": {
+    "meaning": "always",
+    "translation": "She always says no.",
+    "source": {
+      "id": 1633481,
+      "author": "GeeZ"
+    }
+  },
+  "une-maison": {
+    "meaning": "a house",
+    "translation": "I see a house.",
+    "source": {
+      "id": 871785,
+      "author": "CK"
+    }
+  },
+  "une-porte": {
+    "meaning": "a door",
+    "translation": "Should I close the door?",
+    "source": {
+      "id": 1886851,
+      "author": "CK"
+    }
+  },
+  "une-chambre": {
+    "meaning": "a bedroom",
+    "translation": "Where is your room?",
+    "source": {
+      "id": 70408,
+      "author": "CK"
+    }
+  },
+  "une-table": {
+    "meaning": "a table",
+    "translation": "This table is clean.",
+    "source": {
+      "id": 431039,
+      "author": "CM"
+    }
+  },
+  "une-cle": {
+    "meaning": "a key",
+    "translation": "Where is my key?",
+    "source": {
+      "id": 6736484,
+      "author": "Eccles17"
+    }
+  },
+  "aimer": {
+    "meaning": "to like, to love",
+    "translation": "I love you too.",
+    "source": {
+      "id": 2688199,
+      "author": "Joseph"
+    }
+  },
+  "voir": {
+    "meaning": "to see",
+    "translation": "I want to see you.",
+    "source": {
+      "id": 257078,
+      "author": "CK"
+    }
+  },
+  "savoir": {
+    "meaning": "to know (a fact)",
+    "translation": "I don't know.",
+    "source": {
+      "id": 349064,
+      "author": "fatih"
+    }
+  },
+  "comprendre": {
+    "meaning": "to understand",
+    "translation": "I don't understand.",
+    "source": {
+      "id": 376611,
+      "author": "CK"
+    }
+  },
+  "venir": {
+    "meaning": "to come",
+    "translation": "Are you coming with me?",
+    "source": {
+      "id": 773589,
+      "author": "windra"
+    }
+  },
+  "ici": {
+    "meaning": "here",
+    "translation": "I'm from here.",
+    "source": {
+      "id": 5852648,
+      "author": "CK"
+    }
+  },
+  "avec": {
+    "meaning": "with",
+    "translation": "He's with her.",
+    "source": {
+      "id": 8477620,
+      "author": "CH"
+    }
+  },
+  "sans": {
+    "meaning": "without",
+    "translation": "Go without me.",
+    "source": {
+      "id": 6130916,
+      "author": "CK"
+    }
+  },
+  "dans": {
+    "meaning": "in",
+    "translation": "Stay in the house.",
+    "source": {
+      "id": 2648458,
+      "author": "CK"
+    }
+  },
+  "sur": {
+    "meaning": "on",
+    "translation": "I'm counting on you.",
+    "source": {
+      "id": 64314,
+      "author": "CK"
+    }
+  },
+  "une-mere": {
+    "meaning": "a mother",
+    "translation": "This is my mother.",
+    "source": {
+      "id": 413771,
+      "author": "Scott"
+    }
+  },
+  "un-pere": {
+    "meaning": "a father",
+    "translation": "Where is your father?",
+    "source": {
+      "id": 467672,
+      "author": "CK"
+    }
+  },
+  "une-soeur": {
+    "meaning": "a sister",
+    "translation": "I have a sister.",
+    "source": {
+      "id": 1447094,
+      "author": "CM"
+    }
+  },
+  "un-frere": {
+    "meaning": "a brother",
+    "translation": "I have a brother.",
+    "source": {
+      "id": 2358668,
+      "author": "CK"
+    }
+  },
+  "un-nom": {
+    "meaning": "a name",
+    "translation": "What's your name?",
+    "source": {
+      "id": 408293,
+      "author": "CK"
+    }
+  },
+  "un-jour": {
+    "meaning": "a day",
+    "translation": "What day is it?",
+    "source": {
+      "id": 2797570,
+      "author": "CK"
+    }
+  },
+  "une-nuit": {
+    "meaning": "a night",
+    "translation": "Good night, everyone!",
+    "source": {
+      "id": 1082672,
+      "author": "MUIRIEL"
+    }
+  },
+  "le-matin": {
+    "meaning": "the morning",
+    "translation": "I work in the morning.",
+    "source": {
+      "id": 455783,
+      "author": "lukaszpp"
+    }
+  },
+  "le-soir": {
+    "meaning": "the evening",
+    "translation": "I'm coming tonight.",
+    "source": {
+      "id": 11031286,
+      "author": "sundown"
+    }
+  },
+  "une-semaine": {
+    "meaning": "a week",
+    "translation": "Have a good week!",
+    "source": {
+      "id": 4220036,
+      "author": "BEASY8"
+    }
+  },
+  "le-travail": {
+    "meaning": "work",
+    "translation": "I like my job.",
+    "source": {
+      "id": 2377458,
+      "author": "CK"
+    }
+  },
+  "une-ecole": {
+    "meaning": "a school",
+    "translation": "This is my school.",
+    "source": {
+      "id": 1255406,
+      "author": "CM"
+    }
+  },
+  "une-ville": {
+    "meaning": "a city, a town",
+    "translation": "I love your city.",
+    "source": {
+      "id": 2131113,
+      "author": "CM"
+    }
+  },
+  "une-rue": {
+    "meaning": "a street",
+    "translation": "I like this street.",
+    "source": {
+      "id": 13735679,
+      "author": "sundown"
+    }
+  },
+  "un-pays": {
+    "meaning": "a country",
+    "translation": "Your country is beautiful.",
+    "source": {
+      "id": 13885773,
+      "author": "tieguy"
+    }
+  },
+  "beau": {
+    "meaning": "beautiful, handsome",
+    "translation": "You look very handsome.",
+    "source": {
+      "id": 3163266,
+      "author": "Hybrid"
+    }
+  },
+  "heureux": {
+    "meaning": "happy",
+    "translation": "I'm so happy.",
+    "source": {
+      "id": 321673,
+      "author": "CK"
+    }
+  },
+  "fatigue": {
+    "meaning": "tired",
+    "translation": "No, I'm tired.",
+    "source": {
+      "id": 66779,
+      "author": "mamat"
+    }
+  },
+  "facile": {
+    "meaning": "easy",
+    "translation": "This is very easy.",
+    "source": {
+      "id": 1988417,
+      "author": "CM"
+    }
+  },
+  "difficile": {
+    "meaning": "difficult",
+    "translation": "Life is difficult.",
+    "source": {
+      "id": 2603171,
+      "author": "AlanF_US"
+    }
+  },
+  "tres": {
+    "meaning": "very",
+    "translation": "I'm doing very well.",
+    "source": {
+      "id": 4771733,
+      "author": "erinspice"
+    }
+  },
+  "beaucoup": {
+    "meaning": "a lot",
+    "translation": "Thank you very much for everything.",
+    "source": {
+      "id": 65805,
+      "author": "CK"
+    }
+  },
+  "un-peu": {
+    "meaning": "a little",
+    "translation": "That helps a bit.",
+    "source": {
+      "id": 5158733,
+      "author": "CK"
+    }
+  },
+  "mais": {
+    "meaning": "but",
+    "translation": "But who are you?",
+    "source": {
+      "id": 11009437,
+      "author": "tjwhale"
+    }
+  },
+  "parce-que": {
+    "meaning": "because",
+    "translation": "Because I love you.",
+    "source": {
+      "id": 7586801,
+      "author": "Borkonall"
+    }
+  }
+}

@@ -7,22 +7,30 @@ import { Button } from '@/components/button';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
-import { useLanguages } from '@/features/languages/languages-provider';
+import { useCourse, type ChosenCourse } from '@/features/languages/use-course';
 import { useText } from '@/features/languages/use-text';
 import { useDailyWords } from '@/features/lessons/use-daily-words';
+import { explainWords } from '@/features/lessons/words';
 import { speak } from '@/services/speech';
 
 export default function WordsScreen() {
+  const chosen = useCourse();
+
+  if (chosen === null) return <Redirect href="/languages" />;
+  // Blank for a moment while your languages load.
+  if (!chosen) return <ThemedView style={styles.screen} />;
+
+  return <DailyWords {...chosen} />;
+}
+
+function DailyWords({ speaks, learns, course }: ChosenCourse) {
   const router = useRouter();
   const text = useText();
-  const { languages } = useLanguages();
-  const lesson = useDailyWords();
+  const lesson = useDailyWords(learns, explainWords(course.words, course.wordTexts[speaks]));
   const [showMeaning, setShowMeaning] = useState(false);
 
-  if (languages === null) return <Redirect href="/languages" />;
-
   // Blank for a moment while your progress loads.
-  if (!languages || !lesson) return <ThemedView style={styles.screen} />;
+  if (!lesson) return <ThemedView style={styles.screen} />;
 
   const { word, position, total, markSeen, next } = lesson;
 
@@ -72,7 +80,7 @@ export default function WordsScreen() {
           </ThemedView>
         </Pressable>
 
-        <Button title={text('listen')} onPress={() => speak(word.word, 'fr-FR')} />
+        <Button title={text('listen')} onPress={() => speak(word.word, course.voice)} />
         <Button title={text('nextWord')} onPress={showNext} primary />
         <Button title={text('practice')} onPress={() => router.push('/practice')} />
       </SafeAreaView>

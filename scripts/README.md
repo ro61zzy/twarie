@@ -1,6 +1,6 @@
 # Word import
 
-Builds `src/content/<language>/words.json` from a word list and real example sentences from
+Builds the files in `src/content/<language>/words` from a word list and real example sentences from
 [Tatoeba](https://tatoeba.org). Needs macOS or Linux (it uses `bzcat`).
 
 1. Write `scripts/word-lists/<language>.json`, in the order the words should be taught:

@@ -1,4 +1,4 @@
-// Builds src/content/<language>/words.json from a hand-checked word list plus example
+// Builds the files in src/content/<language>/words from a hand-checked word list plus example
 // sentences from Tatoeba. See scripts/README.md for how to use it.
 
 import { spawn } from 'node:child_process';
@@ -140,18 +140,30 @@ const words = entries.map(({ word, meaning, example }) => {
     id: toId(word),
     word,
     meaning,
-    example: sentence.text,
-    translation: translation.text,
-    source: {
-      example: { id: sentenceId, author: sentence.author },
-      translation: { id: translationId, author: translation.author },
-    },
+    example: { text: sentence.text, source: { id: sentenceId, author: sentence.author } },
+    translation: { text: translation.text, source: { id: translationId, author: translation.author } },
   };
 });
 
 const ids = new Set(words.map(({ id }) => id));
 if (ids.size !== words.length) throw new Error('Two words have the same id.');
 
-await mkdir(`src/content/${language}`, { recursive: true });
-await writeFile(`src/content/${language}/words.json`, `${JSON.stringify(words, null, 2)}\n`);
-console.log(`Wrote ${words.length} words to src/content/${language}/words.json`);
+// The language being taught and its English explanation go in separate files, so that
+// explanations in other languages can sit next to the English one.
+const taught = words.map(({ id, word, example }) => ({
+  id,
+  word,
+  example: example.text,
+  source: example.source,
+}));
+const explained = words.map(({ id, meaning, translation }) => [
+  id,
+  { meaning, translation: translation.text, source: translation.source },
+]);
+
+const folder = `src/content/${language}/words`;
+const toJson = (data) => `${JSON.stringify(data, null, 2)}\n`;
+await mkdir(folder, { recursive: true });
+await writeFile(`${folder}/words.json`, toJson(taught));
+await writeFile(`${folder}/en.json`, toJson(Object.fromEntries(explained)));
+console.log(`Wrote ${words.length} words to ${folder}`);

@@ -4,7 +4,24 @@ import { courses } from './courses';
 
 // Checks every lesson in the app, so a mistake in a JSON file shows up here and not on a phone.
 describe.each(Object.entries(courses))('%s course', (_language, course) => {
-  const { chapters, chapterTexts, lessons, wordIds } = course;
+  const { chapters, chapterTexts, lessons, words, wordTexts } = course;
+  const wordIds = words.map(({ id }) => id);
+
+  it('gives every word its own id, and only explains words it has', () => {
+    expect(new Set(wordIds).size).toBe(wordIds.length);
+    for (const texts of Object.values(wordTexts)) {
+      expect(Object.keys(texts).filter((id) => !wordIds.includes(id))).toEqual([]);
+    }
+  });
+
+  it("explains each lesson's words in every language the lesson is explained in", () => {
+    const missing = lessons.flatMap(({ lesson, explanations }) =>
+      Object.keys(explanations).flatMap((code) =>
+        lesson.words.filter((id) => !wordTexts[code]?.[id]).map((id) => `${id} (${code})`),
+      ),
+    );
+    expect(missing).toEqual([]);
+  });
 
   it('puts every lesson in exactly one chapter', () => {
     const inChapters = chapters.flatMap((chapter) => chapter.lessons);

@@ -1,24 +1,23 @@
 import { useEffect, useState } from 'react';
 
-import words from '@/content/fr/words.json';
 import { useToday } from '@/hooks/use-today';
 import { load, save } from '@/services/storage';
 
 import { getTodaysWords } from './daily-words';
 import { useSeenWords } from './use-seen-words';
-
-const STORAGE_KEY = 'lessons/fr/current-word';
+import type { explainWords } from './words';
 
 /** Today's new words, and which one you are on. Returns null until your progress has loaded. */
-export function useDailyWords() {
+export function useDailyWords(language: string, words: ReturnType<typeof explainWords>) {
+  const storageKey = `lessons/${language}/current-word`;
   const today = useToday();
-  const seenWords = useSeenWords();
+  const seenWords = useSeenWords(language);
   // undefined means the saved word has not been read from the device yet.
   const [currentId, setCurrentId] = useState<string | null>();
 
   useEffect(() => {
-    load(STORAGE_KEY).then(setCurrentId);
-  }, []);
+    load(storageKey).then(setCurrentId);
+  }, [storageKey]);
 
   if (!seenWords || currentId === undefined) return null;
 
@@ -36,7 +35,7 @@ export function useDailyWords() {
     markSeen(word.id);
     const nextId = todaysWords[(index + 1) % todaysWords.length].id;
     setCurrentId(nextId);
-    save(STORAGE_KEY, nextId);
+    save(storageKey, nextId);
   }
 
   return {

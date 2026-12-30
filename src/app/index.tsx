@@ -5,27 +5,28 @@ import { Button } from '@/components/button';
 import { Card } from '@/components/card';
 import { Screen } from '@/components/screen';
 import { ThemedText } from '@/components/themed-text';
-import { courses } from '@/content/courses';
-import { useLanguages } from '@/features/languages/languages-provider';
+import { useCourse, type ChosenCourse } from '@/features/languages/use-course';
 import { useText } from '@/features/languages/use-text';
 import { getJourney } from '@/features/lessons/journey';
 import { useDailyWords } from '@/features/lessons/use-daily-words';
 import { useFinishedLessons } from '@/features/lessons/use-finished-lessons';
+import { explainWords } from '@/features/lessons/words';
 
 export default function HomeScreen() {
-  const { languages } = useLanguages();
+  const chosen = useCourse();
 
-  if (languages === null) return <Redirect href="/languages" />;
+  if (chosen === null) return <Redirect href="/languages" />;
   // Blank for a moment while your languages load.
-  if (!languages) return <Screen />;
+  if (!chosen) return <Screen />;
 
-  return <Journey speaks={languages.speaks} learns={languages.learns} />;
+  // The key starts fresh when you change languages.
+  return <Journey key={`${chosen.speaks}-${chosen.learns}`} {...chosen} />;
 }
 
-function Journey({ speaks, learns }: { speaks: string; learns: string }) {
+function Journey({ speaks, learns, course }: ChosenCourse) {
   const router = useRouter();
   const text = useText();
-  const dailyWords = useDailyWords();
+  const dailyWords = useDailyWords(learns, explainWords(course.words, course.wordTexts[speaks]));
   const finishedLessons = useFinishedLessons(learns);
 
   if (!dailyWords || !finishedLessons) return <Screen />;
@@ -48,7 +49,7 @@ function Journey({ speaks, learns }: { speaks: string; learns: string }) {
         <Button title={text('practice')} onPress={() => router.push('/practice')} primary />
       </Card>
 
-      {getJourney(courses[learns], speaks, finishedLessons.finished).map((chapter) => (
+      {getJourney(course, speaks, finishedLessons.finished).map((chapter) => (
         <Fragment key={chapter.id}>
           {chapter.stageTitle && <ThemedText type="subtitle">{chapter.stageTitle}</ThemedText>}
           <Card>

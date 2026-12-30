@@ -1,0 +1,902 @@
+[
+  {
+    "id": "bonjour",
+    "word": "bonjour",
+    "example": "Bonjour tout le monde !",
+    "source": {
+      "id": 466762,
+      "author": "mamat"
+    }
+  },
+  {
+    "id": "merci",
+    "word": "merci",
+    "example": "Je vais bien, merci.",
+    "source": {
+      "id": 180276,
+      "author": "wilouf"
+    }
+  },
+  {
+    "id": "oui",
+    "word": "oui",
+    "example": "Oui, s'il vous plaît.",
+    "source": {
+      "id": 815577,
+      "author": "GeeZ"
+    }
+  },
+  {
+    "id": "non",
+    "word": "non",
+    "example": "Non, pas du tout !",
+    "source": {
+      "id": 1850643,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "au-revoir",
+    "word": "au revoir",
+    "example": "Au revoir, mon ami.",
+    "source": {
+      "id": 12581225,
+      "author": "Adelpa"
+    }
+  },
+  {
+    "id": "s-il-vous-plait",
+    "word": "s'il vous plaît",
+    "example": "Attention, s'il vous plaît!",
+    "source": {
+      "id": 1968084,
+      "author": "nimfeo"
+    }
+  },
+  {
+    "id": "pardon",
+    "word": "pardon",
+    "example": "Pardon, qui es-tu ?",
+    "source": {
+      "id": 6711709,
+      "author": "felix63"
+    }
+  },
+  {
+    "id": "bien",
+    "word": "bien",
+    "example": "Je vais bien maintenant.",
+    "source": {
+      "id": 9328,
+      "author": "qdii"
+    }
+  },
+  {
+    "id": "ca-va",
+    "word": "ça va",
+    "example": "Bonjour, comment ça va ?",
+    "source": {
+      "id": 340455,
+      "author": "tinacalysto"
+    }
+  },
+  {
+    "id": "et",
+    "word": "et",
+    "example": "Oui et non.",
+    "source": {
+      "id": 1330532,
+      "author": "Scott"
+    }
+  },
+  {
+    "id": "je",
+    "word": "je",
+    "example": "Je suis avec vous.",
+    "source": {
+      "id": 2881656,
+      "author": "Popolon"
+    }
+  },
+  {
+    "id": "tu",
+    "word": "tu",
+    "example": "Tu ne comprends pas.",
+    "source": {
+      "id": 478060,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "il",
+    "word": "il",
+    "example": "Il est très grand.",
+    "source": {
+      "id": 119921,
+      "author": "KENTRIL"
+    }
+  },
+  {
+    "id": "elle",
+    "word": "elle",
+    "example": "Elle aime le café.",
+    "source": {
+      "id": 916672,
+      "author": "Scott"
+    }
+  },
+  {
+    "id": "nous",
+    "word": "nous",
+    "example": "Es-tu avec nous ?",
+    "source": {
+      "id": 7886948,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "etre",
+    "word": "être",
+    "example": "Tu es mon ami.",
+    "source": {
+      "id": 584681,
+      "author": "Shishir"
+    }
+  },
+  {
+    "id": "avoir",
+    "word": "avoir",
+    "example": "J'ai cinq amis.",
+    "source": {
+      "id": 4475506,
+      "author": "mouche"
+    }
+  },
+  {
+    "id": "un-une",
+    "word": "un, une",
+    "example": "C'est une table.",
+    "source": {
+      "id": 181306,
+      "author": "felix63"
+    }
+  },
+  {
+    "id": "le-la-les",
+    "word": "le, la, les",
+    "example": "J'ai la clé.",
+    "source": {
+      "id": 6863774,
+      "author": "GB3"
+    }
+  },
+  {
+    "id": "de",
+    "word": "de",
+    "example": "Un peu de café ?",
+    "source": {
+      "id": 367237,
+      "author": "le_petit_ane_gris"
+    }
+  },
+  {
+    "id": "vous",
+    "word": "vous",
+    "example": "C'est pour vous.",
+    "source": {
+      "id": 458258,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "ils-elles",
+    "word": "ils, elles",
+    "example": "Ils ont du pain.",
+    "source": {
+      "id": 4789631,
+      "author": "mervert1"
+    }
+  },
+  {
+    "id": "ne-pas",
+    "word": "ne … pas",
+    "example": "Je ne peux pas.",
+    "source": {
+      "id": 779887,
+      "author": "Shishir"
+    }
+  },
+  {
+    "id": "qui",
+    "word": "qui",
+    "example": "C'est pour qui ?",
+    "source": {
+      "id": 7356057,
+      "author": "Micsmithel"
+    }
+  },
+  {
+    "id": "quoi",
+    "word": "quoi",
+    "example": "C'est quoi, ça ?",
+    "source": {
+      "id": 564437,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "un-homme",
+    "word": "un homme",
+    "example": "Je suis un homme.",
+    "source": {
+      "id": 127479,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "une-femme",
+    "word": "une femme",
+    "example": "Je suis une femme.",
+    "source": {
+      "id": 740215,
+      "author": "Pharamp"
+    }
+  },
+  {
+    "id": "un-enfant",
+    "word": "un enfant",
+    "example": "J'ai un enfant.",
+    "source": {
+      "id": 5367325,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "un-ami",
+    "word": "un ami",
+    "example": "C'est mon ami.",
+    "source": {
+      "id": 1210649,
+      "author": "rene1596"
+    }
+  },
+  {
+    "id": "une-famille",
+    "word": "une famille",
+    "example": "J'ai une famille.",
+    "source": {
+      "id": 7920,
+      "author": "Pharamp"
+    }
+  },
+  {
+    "id": "l-eau",
+    "word": "l'eau",
+    "example": "Voici de l'eau.",
+    "source": {
+      "id": 3657884,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "le-pain",
+    "word": "le pain",
+    "example": "Je mange du pain.",
+    "source": {
+      "id": 2723492,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "le-cafe",
+    "word": "le café",
+    "example": "J'aime le café.",
+    "source": {
+      "id": 916677,
+      "author": "Scott"
+    }
+  },
+  {
+    "id": "manger",
+    "word": "manger",
+    "example": "Que voulez-vous manger ?",
+    "source": {
+      "id": 439274,
+      "author": "chtof"
+    }
+  },
+  {
+    "id": "boire",
+    "word": "boire",
+    "example": "Que voulez-vous boire ?",
+    "source": {
+      "id": 529824,
+      "author": "zmoo"
+    }
+  },
+  {
+    "id": "aller",
+    "word": "aller",
+    "example": "Je vais avec elle.",
+    "source": {
+      "id": 6178244,
+      "author": "Micsmithel"
+    }
+  },
+  {
+    "id": "faire",
+    "word": "faire",
+    "example": "Tu fais quoi demain ?",
+    "source": {
+      "id": 607387,
+      "author": "qdii"
+    }
+  },
+  {
+    "id": "vouloir",
+    "word": "vouloir",
+    "example": "Que veux-tu faire ?",
+    "source": {
+      "id": 373997,
+      "author": "zmoo"
+    }
+  },
+  {
+    "id": "pouvoir",
+    "word": "pouvoir",
+    "example": "Je peux le faire.",
+    "source": {
+      "id": 998651,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "parler",
+    "word": "parler",
+    "example": "Je dois vous parler.",
+    "source": {
+      "id": 1941759,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "ou",
+    "word": "où",
+    "example": "D'où es-tu ?",
+    "source": {
+      "id": 2156351,
+      "author": "GLOBULE38"
+    }
+  },
+  {
+    "id": "quand",
+    "word": "quand",
+    "example": "Quand y vas-tu ?",
+    "source": {
+      "id": 4601826,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "comment",
+    "word": "comment",
+    "example": "Comment tu sais ça ?",
+    "source": {
+      "id": 1437019,
+      "author": "martin9"
+    }
+  },
+  {
+    "id": "pourquoi",
+    "word": "pourquoi",
+    "example": "Pourquoi es-tu ici ?",
+    "source": {
+      "id": 1110003,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "combien",
+    "word": "combien",
+    "example": "Combien vous dois-je ?",
+    "source": {
+      "id": 784571,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "deux",
+    "word": "deux",
+    "example": "Nous avons deux fils.",
+    "source": {
+      "id": 1160010,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "trois",
+    "word": "trois",
+    "example": "Elle a trois enfants.",
+    "source": {
+      "id": 2200498,
+      "author": "nimfeo"
+    }
+  },
+  {
+    "id": "quatre",
+    "word": "quatre",
+    "example": "J'ai quatre enfants.",
+    "source": {
+      "id": 9159685,
+      "author": "Julien_PDC"
+    }
+  },
+  {
+    "id": "cinq",
+    "word": "cinq",
+    "example": "Il est cinq heures.",
+    "source": {
+      "id": 13557,
+      "author": "sysko"
+    }
+  },
+  {
+    "id": "dix",
+    "word": "dix",
+    "example": "Donne-moi dix minutes.",
+    "source": {
+      "id": 7695735,
+      "author": "Maxence"
+    }
+  },
+  {
+    "id": "grand",
+    "word": "grand",
+    "example": "Mon père est grand.",
+    "source": {
+      "id": 373994,
+      "author": "zmoo"
+    }
+  },
+  {
+    "id": "petit",
+    "word": "petit",
+    "example": "Le monde est petit.",
+    "source": {
+      "id": 435907,
+      "author": "gall"
+    }
+  },
+  {
+    "id": "bon",
+    "word": "bon",
+    "example": "C'est très bon.",
+    "source": {
+      "id": 12884,
+      "author": "sysko"
+    }
+  },
+  {
+    "id": "mauvais",
+    "word": "mauvais",
+    "example": "Il fait mauvais temps.",
+    "source": {
+      "id": 3256290,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "nouveau",
+    "word": "nouveau",
+    "example": "Je suis nouveau ici.",
+    "source": {
+      "id": 806485,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "aujourd-hui",
+    "word": "aujourd'hui",
+    "example": "Aujourd'hui, il pleut.",
+    "source": {
+      "id": 1171380,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "demain",
+    "word": "demain",
+    "example": "Je peux venir demain.",
+    "source": {
+      "id": 421763,
+      "author": "sysko"
+    }
+  },
+  {
+    "id": "hier",
+    "word": "hier",
+    "example": "J'étais ici hier.",
+    "source": {
+      "id": 4595029,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "maintenant",
+    "word": "maintenant",
+    "example": "Où es-tu maintenant ?",
+    "source": {
+      "id": 3501619,
+      "author": "maydoo"
+    }
+  },
+  {
+    "id": "toujours",
+    "word": "toujours",
+    "example": "Elle dit toujours non.",
+    "source": {
+      "id": 3647460,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "une-maison",
+    "word": "une maison",
+    "example": "Je vois une maison.",
+    "source": {
+      "id": 1004870,
+      "author": "ellasevia"
+    }
+  },
+  {
+    "id": "une-porte",
+    "word": "une porte",
+    "example": "Je ferme la porte ?",
+    "source": {
+      "id": 461147,
+      "author": "jeanne"
+    }
+  },
+  {
+    "id": "une-chambre",
+    "word": "une chambre",
+    "example": "Où est ta chambre ?",
+    "source": {
+      "id": 372133,
+      "author": "nimfeo"
+    }
+  },
+  {
+    "id": "une-table",
+    "word": "une table",
+    "example": "Cette table est propre.",
+    "source": {
+      "id": 431568,
+      "author": "chtof"
+    }
+  },
+  {
+    "id": "une-cle",
+    "word": "une clé",
+    "example": "Où est ma clé ?",
+    "source": {
+      "id": 6171720,
+      "author": "felix63"
+    }
+  },
+  {
+    "id": "aimer",
+    "word": "aimer",
+    "example": "Je t'aime aussi.",
+    "source": {
+      "id": 629358,
+      "author": "satosi"
+    }
+  },
+  {
+    "id": "voir",
+    "word": "voir",
+    "example": "Je veux te voir.",
+    "source": {
+      "id": 6614,
+      "author": "sysko"
+    }
+  },
+  {
+    "id": "savoir",
+    "word": "savoir",
+    "example": "Je ne sais pas.",
+    "source": {
+      "id": 3100,
+      "author": "Sprachprofi"
+    }
+  },
+  {
+    "id": "comprendre",
+    "word": "comprendre",
+    "example": "Je ne comprends pas.",
+    "source": {
+      "id": 3528,
+      "author": "le_petit_ane_gris"
+    }
+  },
+  {
+    "id": "venir",
+    "word": "venir",
+    "example": "Tu viens avec moi ?",
+    "source": {
+      "id": 486843,
+      "author": "qdii"
+    }
+  },
+  {
+    "id": "ici",
+    "word": "ici",
+    "example": "Je suis d'ici.",
+    "source": {
+      "id": 8332333,
+      "author": "theachaean"
+    }
+  },
+  {
+    "id": "avec",
+    "word": "avec",
+    "example": "Il est avec elle.",
+    "source": {
+      "id": 8796054,
+      "author": "Julien_PDC"
+    }
+  },
+  {
+    "id": "sans",
+    "word": "sans",
+    "example": "Allez-y sans moi.",
+    "source": {
+      "id": 11702404,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "dans",
+    "word": "dans",
+    "example": "Reste dans la maison.",
+    "source": {
+      "id": 5573138,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "sur",
+    "word": "sur",
+    "example": "Je compte sur toi.",
+    "source": {
+      "id": 457740,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "une-mere",
+    "word": "une mère",
+    "example": "C'est ma mère.",
+    "source": {
+      "id": 544849,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "un-pere",
+    "word": "un père",
+    "example": "Où est ton père ?",
+    "source": {
+      "id": 355825,
+      "author": "yorickvidal"
+    }
+  },
+  {
+    "id": "une-soeur",
+    "word": "une sœur",
+    "example": "J'ai une sœur.",
+    "source": {
+      "id": 1447098,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "un-frere",
+    "word": "un frère",
+    "example": "J'ai un frère.",
+    "source": {
+      "id": 6600,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "un-nom",
+    "word": "un nom",
+    "example": "Quel est ton nom ?",
+    "source": {
+      "id": 1097924,
+      "author": "nimfeo"
+    }
+  },
+  {
+    "id": "un-jour",
+    "word": "un jour",
+    "example": "Quel jour sommes-nous ?",
+    "source": {
+      "id": 6669760,
+      "author": "felix63"
+    }
+  },
+  {
+    "id": "une-nuit",
+    "word": "une nuit",
+    "example": "Bonne nuit à tous !",
+    "source": {
+      "id": 1226174,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "le-matin",
+    "word": "le matin",
+    "example": "Je travaille le matin.",
+    "source": {
+      "id": 464072,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "le-soir",
+    "word": "le soir",
+    "example": "Je viens ce soir.",
+    "source": {
+      "id": 5986342,
+      "author": "christian63"
+    }
+  },
+  {
+    "id": "une-semaine",
+    "word": "une semaine",
+    "example": "Passe une bonne semaine !",
+    "source": {
+      "id": 4220426,
+      "author": "Alexs"
+    }
+  },
+  {
+    "id": "le-travail",
+    "word": "le travail",
+    "example": "J'aime mon travail.",
+    "source": {
+      "id": 1199442,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "une-ecole",
+    "word": "une école",
+    "example": "C'est mon école.",
+    "source": {
+      "id": 470434,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "une-ville",
+    "word": "une ville",
+    "example": "J'aime ta ville.",
+    "source": {
+      "id": 2131115,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "une-rue",
+    "word": "une rue",
+    "example": "J'aime cette rue.",
+    "source": {
+      "id": 13805719,
+      "author": "Adelpa"
+    }
+  },
+  {
+    "id": "un-pays",
+    "word": "un pays",
+    "example": "Ton pays est beau.",
+    "source": {
+      "id": 12160472,
+      "author": "LdjuherTaqvaylit"
+    }
+  },
+  {
+    "id": "beau",
+    "word": "beau",
+    "example": "Tu es très beau.",
+    "source": {
+      "id": 1113916,
+      "author": "Scott"
+    }
+  },
+  {
+    "id": "heureux",
+    "word": "heureux",
+    "example": "Je suis si heureux.",
+    "source": {
+      "id": 135171,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "fatigue",
+    "word": "fatigué",
+    "example": "Non, je suis fatigué.",
+    "source": {
+      "id": 377270,
+      "author": "Pharamp"
+    }
+  },
+  {
+    "id": "facile",
+    "word": "facile",
+    "example": "C'est très facile.",
+    "source": {
+      "id": 417450,
+      "author": "Scott"
+    }
+  },
+  {
+    "id": "difficile",
+    "word": "difficile",
+    "example": "La vie est difficile.",
+    "source": {
+      "id": 1337652,
+      "author": "fs"
+    }
+  },
+  {
+    "id": "tres",
+    "word": "très",
+    "example": "Je vais très bien.",
+    "source": {
+      "id": 459452,
+      "author": "sacredceltic"
+    }
+  },
+  {
+    "id": "beaucoup",
+    "word": "beaucoup",
+    "example": "Merci beaucoup pour tout.",
+    "source": {
+      "id": 1370613,
+      "author": "Danquebec"
+    }
+  },
+  {
+    "id": "un-peu",
+    "word": "un peu",
+    "example": "Ça aide un peu.",
+    "source": {
+      "id": 5289395,
+      "author": "Aiji"
+    }
+  },
+  {
+    "id": "mais",
+    "word": "mais",
+    "example": "Mais qui êtes-vous ?",
+    "source": {
+      "id": 9557079,
+      "author": "Micsmithel"
+    }
+  },
+  {
+    "id": "parce-que",
+    "word": "parce que",
+    "example": "Parce que je t'aime.",
+    "source": {
+      "id": 7644285,
+      "author": "tras"
+    }
+  }
+]

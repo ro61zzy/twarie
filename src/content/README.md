@@ -2,7 +2,8 @@
 
 Words and sentences, one folder per language, named by its ISO 639-1 code (French is `fr`).
 
-- `words.json` is built by a script. Edit `scripts/word-lists` instead: see `scripts/README.md`.
+- The files in `words` are built by a script. Edit `scripts/word-lists` instead: see `scripts/README.md`.
+  `words.json` has the words, and `en.json` what they mean. Other languages go next to `en.json`.
 - Do not add content with an unknown license or one that forbids commercial use.
 
 ## Lessons
