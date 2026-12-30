@@ -36,5 +36,14 @@
   "keyPhrases": "Key phrases",
   "yourMission": "Your mission",
   "continue": "Continue",
-  "finishLesson": "Finish lesson"
+  "finishLesson": "Finish lesson",
+  "practiceHint": "Try as often as you like, or skip ahead.",
+  "listenAndChoose": "Listen, then choose the meaning",
+  "fillTheGap": "Fill the gap",
+  "putInOrder": "Put the words in order",
+  "sayItAloud": "Listen, then say it aloud",
+  "iSaidIt": "I said it",
+  "right": "Right!",
+  "tryAgain": "Not quite. Try again.",
+  "undo": "Undo"
 }

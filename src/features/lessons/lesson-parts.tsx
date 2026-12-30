@@ -6,6 +6,7 @@ import { ThemedText } from '@/components/themed-text';
 import { useText } from '@/features/languages/use-text';
 import { speak } from '@/services/speech';
 
+import { ExerciseCard } from './exercise-cards';
 import type { Explanation, Lesson } from './lesson';
 import { SpokenLine } from './spoken-line';
 
@@ -76,6 +77,20 @@ export function PatternPart({ lesson, explanation, voice }: LessonPartProps) {
         <SpokenLine key={example.id} text={example.text} voice={voice}>
           <ThemedText themeColor="textSecondary">{examples[example.id]}</ThemedText>
         </SpokenLine>
+      ))}
+    </>
+  );
+}
+
+export function PracticePart(props: LessonPartProps) {
+  const text = useText();
+
+  return (
+    <>
+      <ThemedText type="subtitle">{text('practice')}</ThemedText>
+      <ThemedText themeColor="textSecondary">{text('practiceHint')}</ThemedText>
+      {props.lesson.practice.map((exercise) => (
+        <ExerciseCard key={exercise.id} exercise={exercise} {...props} />
       ))}
     </>
   );

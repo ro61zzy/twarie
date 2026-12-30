@@ -10,13 +10,15 @@ import {
   MissionPart,
   PatternPart,
   PhrasesPart,
+  PracticePart,
   ScenePart,
   type LessonPartProps,
 } from '@/features/lessons/lesson-parts';
 import { useFinishedLessons } from '@/features/lessons/use-finished-lessons';
+import { useSeenWords } from '@/features/lessons/use-seen-words';
 import { stopSpeaking } from '@/services/speech';
 
-const PARTS = [ScenePart, PhrasesPart, PatternPart, MissionPart];
+const PARTS = [ScenePart, PhrasesPart, PatternPart, PracticePart, MissionPart];
 
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -43,6 +45,7 @@ function LessonSteps({ language, ...part }: LessonPartProps & { language: string
   const router = useRouter();
   const text = useText();
   const finishedLessons = useFinishedLessons(language);
+  const seenWords = useSeenWords(language);
   const [position, setPosition] = useState(0);
 
   const { lesson, explanation } = part;
@@ -57,6 +60,8 @@ function LessonSteps({ language, ...part }: LessonPartProps & { language: string
   }, [position]);
 
   async function finish() {
+    // Seen words come back in Practice on their own schedule.
+    await seenWords?.markSeen(...lesson.words);
     await finishedLessons?.finish(lesson.id);
     router.dismissTo('/');
   }
