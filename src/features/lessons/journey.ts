@@ -1,4 +1,5 @@
 import type { Explanation, Lesson } from './lesson';
+import type { Word, WordTexts } from './words';
 
 /** A step in the journey. `stage` groups chapters, and `lessons` are lesson ids. */
 export type Chapter = { id: string; stage: string; lessons: string[] };
@@ -10,9 +11,18 @@ export type ChapterText = {
 
 export type LessonEntry = { lesson: Lesson; explanations: Record<string, Explanation> };
 
-type Course = {
+export type Course = {
+  /** Which voice reads this language aloud, such as `fr-FR`. */
+  voice: string;
+  /** In the order they are taught. */
+  words: Word[];
+  /** What the words mean, found by the learner's language, such as `en`. */
+  wordTexts: Record<string, WordTexts>;
+  /** In the suggested order. */
   chapters: Chapter[];
+  /** Chapter titles, found by the learner's language. */
   chapterTexts: Record<string, ChapterText>;
+  /** Explanations are found by the learner's language. */
   lessons: LessonEntry[];
 };
 
@@ -20,7 +30,11 @@ type Course = {
 export type FinishedLessons = Record<string, string>;
 
 /** The journey as one learner sees it: titles in their language, and which lessons are finished. */
-export function getJourney(course: Course, speaks: string, finished: FinishedLessons) {
+export function getJourney(
+  course: Pick<Course, 'chapters' | 'chapterTexts' | 'lessons'>,
+  speaks: string,
+  finished: FinishedLessons,
+) {
   const texts = course.chapterTexts[speaks];
   if (!texts) return [];
 
