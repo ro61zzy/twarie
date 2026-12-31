@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Comment ça s'appelle ?",
+  "setting": "Vous êtes au marché. Tout sent bon, mais vous ne connaissez le nom de rien. Njeri vend des fruits.",
+  "scene": {
+    "1": "Bonjour. Qu'est-ce que c'est ?",
+    "2": "C'est une mangue.",
+    "3": "Et ça, comment ça s'appelle en anglais ?",
+    "4": "C'est un ananas.",
+    "5": "C'est sucré ?",
+    "6": "Oui, très sucré !",
+    "7": "C'est combien ?",
+    "8": "Cent shillings.",
+    "9": "Une mangue, s'il vous plaît."
+  },
+  "phrases": {
+    "what-is-this": { "meaning": "Qu'est-ce que c'est ?", "note": "Montrez du doigt et demandez. Chaque réponse est un nouveau mot." },
+    "what-called": { "meaning": "Comment ça s'appelle en anglais ?" },
+    "is-it-sweet": { "meaning": "C'est sucré ?" },
+    "very-sweet": { "meaning": "Oui, très sucré !" },
+    "how-much": { "meaning": "C'est combien ?", "note": "Pour plusieurs choses : « How much are they? »" },
+    "one-mango": { "meaning": "Une mangue, s'il vous plaît." }
+  },
+  "pattern": {
+    "title": "A ou an ?",
+    "explanation": "« A » veut dire « un » et « une » : pas de masculin ni de féminin ! Devant un son de voyelle, « a » devient « an ».",
+    "examples": { "1": "C'est une mangue.", "2": "C'est un ananas.", "3": "C'est une orange.", "4": "C'est un œuf." }
+  },
+  "practice": {
+    "3": "Comment ça s'appelle en anglais ?",
+    "4": "C'est combien ?",
+    "5": "Une mangue, s'il vous plaît."
+  },
+  "mission": "Montrez cinq objets autour de vous et demandez ce que c'est dans votre nouvelle langue. Cherchez les mots inconnus, puis répondez."
+}

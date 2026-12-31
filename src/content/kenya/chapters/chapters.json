@@ -1,0 +1,62 @@
+[
+  {
+    "id": "first-words",
+    "stage": "before-you-go",
+    "lessons": ["greetings", "polite-words", "not-understanding", "speaking-languages", "asking-words"]
+  },
+  {
+    "id": "finding-your-way",
+    "stage": "before-you-go",
+    "lessons": []
+  },
+  {
+    "id": "money-and-time",
+    "stage": "before-you-go",
+    "lessons": []
+  },
+  {
+    "id": "food",
+    "stage": "settling-in",
+    "lessons": []
+  },
+  {
+    "id": "introducing-yourself",
+    "stage": "settling-in",
+    "lessons": []
+  },
+  {
+    "id": "home",
+    "stage": "settling-in",
+    "lessons": []
+  },
+  {
+    "id": "paperwork",
+    "stage": "settling-in",
+    "lessons": []
+  },
+  {
+    "id": "health",
+    "stage": "living-there",
+    "lessons": []
+  },
+  {
+    "id": "work",
+    "stage": "living-there",
+    "lessons": []
+  },
+  {
+    "id": "friends",
+    "stage": "living-there",
+    "lessons": []
+  },
+  {
+    "id": "stories",
+    "stage": "feeling-at-home",
+    "lessons": []
+  },
+  {
+    "id": "opinions",
+    "stage": "feeling-at-home",
+    "lessons": []
+  }
+]

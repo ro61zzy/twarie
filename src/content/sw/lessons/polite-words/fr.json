@@ -1,0 +1,37 @@
+{
+  "draft": true,
+  "title": "S'il vous plaît et merci",
+  "setting": "C'est votre premier matin à Nairobi. Vous vous asseyez dans un petit café, et Achieng vient à votre table.",
+  "scene": {
+    "1": "Bienvenue ! Thé ou café ?",
+    "2": "Un thé, s'il vous plaît.",
+    "3": "Avec du lait ?",
+    "4": "Non, merci.",
+    "5": "Voilà.",
+    "6": "Merci beaucoup !",
+    "7": "Je vous en prie.",
+    "8": "Excusez-moi, l'addition, s'il vous plaît."
+  },
+  "phrases": {
+    "tea-please": {
+      "meaning": "Un thé, s'il vous plaît.",
+      "note": "Au Kenya, le « chai » est souvent préparé avec du lait et du sucre. Pour un thé noir, demandez « chai ya rangi »."
+    },
+    "no-thank-you": { "meaning": "Non, merci." },
+    "here-you-are": { "meaning": "Voilà." },
+    "thank-you-very-much": { "meaning": "Merci beaucoup !" },
+    "you-are-welcome": { "meaning": "Je vous en prie.", "note": "Le même mot que « bienvenue »." },
+    "excuse-me": { "meaning": "Excusez-moi.", "note": "Il veut aussi dire « pardon »." }
+  },
+  "pattern": {
+    "title": "Demander poliment avec ninaomba",
+    "explanation": "« Ninaomba » veut dire « je demande ». Ajoutez ce que vous voulez. C'est déjà poli, même sans « tafadhali ». On dit souvent « naomba ».",
+    "examples": { "1": "Je voudrais un thé.", "2": "Je voudrais de l'eau.", "3": "Je voudrais l'addition." }
+  },
+  "practice": {
+    "3": "Excusez-moi, l'addition, s'il vous plaît.",
+    "4": "Merci beaucoup !",
+    "5": "Un thé, s'il vous plaît."
+  },
+  "mission": "La prochaine fois que vous voulez boire quelque chose, demandez-le d'abord dans votre nouvelle langue, même seul dans la cuisine."
+}

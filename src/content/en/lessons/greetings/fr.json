@@ -1,0 +1,37 @@
+{
+  "draft": true,
+  "title": "Dire bonjour",
+  "setting": "Vous venez d'atterrir à Nairobi. Otieno, un chauffeur de taxi, vous emmène à votre maison d'hôtes. Voici votre rencontre, puis vos adieux.",
+  "scene": {
+    "1": "Bonjour !",
+    "2": "Bonjour ! Comment allez-vous ?",
+    "3": "Très bien, merci. Et vous ?",
+    "4": "Je vais bien, merci.",
+    "5": "Bienvenue au Kenya !",
+    "6": "Merci ! Au revoir !",
+    "7": "Au revoir ! Bonne journée !"
+  },
+  "phrases": {
+    "hello": { "meaning": "Bonjour !" },
+    "how-are-you": { "meaning": "Comment allez-vous ?", "note": "C'est surtout une salutation. On attend une réponse courte." },
+    "very-well": { "meaning": "Très bien, merci." },
+    "and-you": {
+      "meaning": "Et vous ?",
+      "note": "Renvoyez toujours la question, c'est poli. « You » veut dire « tu » et « vous »."
+    },
+    "welcome": { "meaning": "Bienvenue !" },
+    "goodbye": { "meaning": "Au revoir !" },
+    "nice-day": { "meaning": "Bonne journée !" }
+  },
+  "pattern": {
+    "title": "I am, you are",
+    "explanation": "« Être » change avec la personne, comme en français : « I am », « you are ». À l'oral, on raccourcit presque toujours : « I'm », « you're ».",
+    "examples": { "1": "Je suis Mei.", "2": "Je suis Mei.", "3": "Vous êtes Otieno.", "4": "Vous êtes Otieno." }
+  },
+  "practice": {
+    "3": "Très bien, merci.",
+    "4": "Comment allez-vous ?",
+    "5": "Bonne journée !"
+  },
+  "mission": "Aujourd'hui, saluez trois personnes dans votre nouvelle langue et attendez leur réponse. Si personne ne la parle autour de vous, saluez votre miroir."
+}

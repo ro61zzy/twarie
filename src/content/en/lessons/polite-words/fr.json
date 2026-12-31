@@ -1,0 +1,44 @@
+{
+  "draft": true,
+  "title": "S'il vous plaît et merci",
+  "setting": "C'est votre premier matin à Nairobi. Vous vous asseyez dans un petit café, et Achieng vient à votre table.",
+  "scene": {
+    "1": "Bienvenue ! Thé ou café ?",
+    "2": "Un thé, s'il vous plaît.",
+    "3": "Avec du lait ?",
+    "4": "Non, merci.",
+    "5": "Voilà.",
+    "6": "Merci beaucoup !",
+    "7": "Je vous en prie.",
+    "8": "Excusez-moi, l'addition, s'il vous plaît."
+  },
+  "phrases": {
+    "tea-please": {
+      "meaning": "Un thé, s'il vous plaît.",
+      "note": "Les anglophones disent « please » très souvent. Sans lui, une demande peut sembler sèche."
+    },
+    "no-thank-you": { "meaning": "Non, merci." },
+    "here-you-are": { "meaning": "Voilà." },
+    "thank-you-very-much": { "meaning": "Merci beaucoup !" },
+    "you-are-welcome": { "meaning": "Je vous en prie." },
+    "excuse-me": {
+      "meaning": "Excusez-moi.",
+      "note": "Pour attirer l'attention ou passer. Pour vous excuser d'une erreur, dites « sorry »."
+    }
+  },
+  "pattern": {
+    "title": "Can I have…?",
+    "explanation": "Dites « Can I have », puis ce que vous voulez, puis « please ». Cette phrase marche partout : café, magasin, hôtel.",
+    "examples": {
+      "1": "Un thé, s'il vous plaît.",
+      "2": "Je peux avoir un thé, s'il vous plaît ?",
+      "3": "Je peux avoir l'addition, s'il vous plaît ?"
+    }
+  },
+  "practice": {
+    "3": "Excusez-moi, l'addition, s'il vous plaît.",
+    "4": "Merci beaucoup !",
+    "5": "Un thé, s'il vous plaît."
+  },
+  "mission": "La prochaine fois que vous voulez boire quelque chose, demandez-le d'abord dans votre nouvelle langue, même seul dans la cuisine."
+}

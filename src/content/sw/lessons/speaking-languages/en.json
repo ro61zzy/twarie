@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "Do you speak French?",
+  "setting": "Paul has just arrived from Cameroon. At the guesthouse, Wanjiru is at the front desk.",
+  "scene": {
+    "1": "Hello. Do you speak French?",
+    "2": "No, sorry. I speak English and Swahili.",
+    "3": "I speak a little Swahili.",
+    "4": "You speak very well!",
+    "5": "Thank you. I'm learning.",
+    "6": "Where are you from?",
+    "7": "I'm from Cameroon."
+  },
+  "phrases": {
+    "do-you-speak-french": {
+      "meaning": "Do you speak French?",
+      "note": "Languages start with \"Ki-\": Kiingereza is English, Kichina is Chinese."
+    },
+    "i-speak-a-little": { "meaning": "I speak a little Swahili." },
+    "im-learning": { "meaning": "I'm learning." },
+    "you-speak-well": { "meaning": "You speak very well!" },
+    "where-from": { "meaning": "Where are you from?" },
+    "im-from": {
+      "meaning": "I'm from Cameroon.",
+      "note": "Put your own country there: \"Ninatoka Uingereza\" (the UK), \"Ninatoka Uchina\" (China)."
+    }
+  },
+  "pattern": {
+    "title": "Who is speaking? Look at the front",
+    "explanation": "Swahili puts the person at the front of the verb: \"ni-\" is I, \"u-\" is you, \"a-\" is he or she. The \"-na-\" after it means now. You don't need a separate word for \"I\".",
+    "examples": { "1": "I speak Swahili.", "2": "You speak Swahili.", "3": "He or she speaks Swahili." }
+  },
+  "practice": {
+    "3": "I speak a little Swahili.",
+    "4": "Do you speak French?",
+    "5": "Where are you from?"
+  },
+  "mission": "Say aloud where you are from and which languages you speak, in Swahili. Finish with \"Ninajifunza Kiswahili\"."
+}

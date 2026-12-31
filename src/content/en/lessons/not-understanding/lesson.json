@@ -1,0 +1,49 @@
+{
+  "id": "not-understanding",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Officer", "text": "Hello. Your passport, please." },
+    { "id": "2", "speaker": "Mei", "text": "Here it is." },
+    { "id": "3", "speaker": "Officer", "text": "How long will you stay?" },
+    { "id": "4", "speaker": "Mei", "text": "Sorry, I don't understand. Can you say that again?" },
+    { "id": "5", "speaker": "Officer", "text": "How many days?" },
+    { "id": "6", "speaker": "Mei", "text": "Please speak slowly." },
+    { "id": "7", "speaker": "Officer", "text": "How… many… days?" },
+    { "id": "8", "speaker": "Mei", "text": "Ah! One year." },
+    { "id": "9", "speaker": "Officer", "text": "Thank you. Welcome!" }
+  ],
+  "phrases": [
+    { "id": "i-dont-understand", "text": "I don't understand." },
+    { "id": "say-that-again", "text": "Can you say that again?" },
+    { "id": "speak-slowly", "text": "Please speak slowly." },
+    { "id": "how-long", "text": "How long?" },
+    { "id": "one-year", "text": "One year." },
+    { "id": "here-it-is", "text": "Here it is." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I understand." },
+    { "id": "2", "text": "I don't understand." },
+    { "id": "3", "text": "I know." },
+    { "id": "4", "text": "I don't know." }
+  ],
+  "practice": [
+    {
+      "id": "1",
+      "type": "listen",
+      "phrase": "say-that-again",
+      "options": ["say-that-again", "i-dont-understand", "here-it-is"]
+    },
+    { "id": "2", "type": "listen", "phrase": "how-long", "options": ["one-year", "how-long", "speak-slowly"] },
+    { "id": "3", "type": "order", "words": ["Please", "speak", "slowly."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Sorry, I ___ understand.",
+      "answer": "don't",
+      "options": ["no", "don't", "not"]
+    },
+    { "id": "5", "type": "fill", "text": "How ___ days?", "answer": "many", "options": ["many", "much", "long"] },
+    { "id": "6", "type": "say", "phrase": "i-dont-understand" }
+  ],
+  "words": ["understand", "slowly", "how-many", "one", "year", "know", "again"]
+}

@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Hii inaitwaje?",
+  "setting": "Uko sokoni. Kila kitu kinanukia vizuri, lakini hujui jina la chochote. Njeri anauza matunda.",
+  "scene": {
+    "1": "Habari. Hii ni nini?",
+    "2": "Ni embe.",
+    "3": "Na hii inaitwaje kwa Kiingereza?",
+    "4": "Ni nanasi.",
+    "5": "Ni tamu?",
+    "6": "Ndiyo, tamu sana!",
+    "7": "Ni bei gani?",
+    "8": "Shilingi mia moja.",
+    "9": "Embe moja, tafadhali."
+  },
+  "phrases": {
+    "what-is-this": { "meaning": "Hii ni nini?", "note": "Onyesha kwa kidole na uulize. Kila jibu ni neno jipya." },
+    "what-called": { "meaning": "Hii inaitwaje kwa Kiingereza?" },
+    "is-it-sweet": { "meaning": "Ni tamu?" },
+    "very-sweet": { "meaning": "Ndiyo, tamu sana!" },
+    "how-much": { "meaning": "Ni bei gani?", "note": "Kwa vitu vingi, sema \"How much are they?\"" },
+    "one-mango": { "meaning": "Embe moja, tafadhali." }
+  },
+  "pattern": {
+    "title": "A au an?",
+    "explanation": "Kiingereza huweka \"a\" kabla ya kitu kimoja. Neno likianza kwa sauti ya irabu (a, e, i, o, u), tumia \"an\" ili iwe rahisi kutamka.",
+    "examples": { "1": "Ni embe.", "2": "Ni nanasi.", "3": "Ni chungwa.", "4": "Ni yai." }
+  },
+  "practice": {
+    "3": "Hii inaitwaje kwa Kiingereza?",
+    "4": "Ni bei gani?",
+    "5": "Embe moja, tafadhali."
+  },
+  "mission": "Onyesha vitu vitano vilivyo karibu nawe na uulize \"What is this?\" Tafuta majina usiyoyajua, kisha sema \"It's a…\" kwa kila kimoja."
+}

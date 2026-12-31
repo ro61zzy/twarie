@@ -1,0 +1,38 @@
+{
+  "draft": true,
+  "title": "Je ne comprends pas",
+  "setting": "À l'aéroport, avant de rencontrer Otieno, un agent de l'immigration vous a posé une question. C'était trop rapide.",
+  "scene": {
+    "1": "Bonjour. Votre passeport, s'il vous plaît.",
+    "2": "Le voici.",
+    "3": "Combien de temps restez-vous ?",
+    "4": "Pardon, je ne comprends pas. Pouvez-vous répéter ?",
+    "5": "Combien de jours ?",
+    "6": "Parlez lentement, s'il vous plaît.",
+    "7": "Combien… de jours ?",
+    "8": "Ah ! Un an.",
+    "9": "Merci. Bienvenue !"
+  },
+  "phrases": {
+    "i-dont-understand": { "meaning": "Je ne comprends pas.", "note": "Un seul mot suffit. Personne ne vous en voudra." },
+    "say-that-again": { "meaning": "Pouvez-vous répéter ?" },
+    "speak-slowly": {
+      "meaning": "Parlez lentement, s'il vous plaît.",
+      "note": "« Polepole » (lentement) est aussi utile sur la route."
+    },
+    "how-long": { "meaning": "Combien de temps ?" },
+    "one-year": { "meaning": "Un an." },
+    "here-it-is": { "meaning": "Le voici." }
+  },
+  "pattern": {
+    "title": "De nina- à si-",
+    "explanation": "« Nina- » au début veut dire « je ». Pour la négation, remplacez-le par « si- », et le « -a » final devient souvent « -i ».",
+    "examples": { "1": "Je comprends.", "2": "Je ne comprends pas.", "3": "Je sais.", "4": "Je ne sais pas." }
+  },
+  "practice": {
+    "3": "Parlez lentement, s'il vous plaît.",
+    "4": "Pardon, je ne comprends pas.",
+    "5": "Combien de jours ?"
+  },
+  "mission": "Écoutez une chanson ou une vidéo dans votre nouvelle langue pendant une minute. Quand vous êtes perdu, dites-le à voix haute avec la phrase du jour. Puis comptez les mots reconnus."
+}

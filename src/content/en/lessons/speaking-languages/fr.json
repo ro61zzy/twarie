@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Vous parlez français ?",
+  "setting": "Paul vient d'arriver du Cameroun. À la maison d'hôtes, Wanjiru est à la réception.",
+  "scene": {
+    "1": "Bonjour. Vous parlez français ?",
+    "2": "Non, désolée. Je parle anglais et swahili.",
+    "3": "Je parle un peu anglais.",
+    "4": "Vous parlez très bien !",
+    "5": "Merci. J'apprends.",
+    "6": "D'où venez-vous ?",
+    "7": "Je viens du Cameroun."
+  },
+  "phrases": {
+    "do-you-speak-french": { "meaning": "Vous parlez français ?", "note": "Changez la langue selon vos besoins : « Do you speak Swahili? »" },
+    "i-speak-a-little": { "meaning": "Je parle un peu anglais." },
+    "im-learning": { "meaning": "J'apprends." },
+    "you-speak-well": { "meaning": "Vous parlez très bien !" },
+    "where-from": { "meaning": "D'où venez-vous ?" },
+    "im-from": { "meaning": "Je viens du Cameroun.", "note": "Mettez votre pays ou votre ville : « I'm from Douala. »" }
+  },
+  "pattern": {
+    "title": "Poser une question avec Do",
+    "explanation": "« Do » joue le rôle de « est-ce que ». Mettez-le au début, et le reste de la phrase ne bouge pas.",
+    "examples": { "1": "Vous parlez anglais.", "2": "Vous parlez anglais ?", "3": "Vous comprenez.", "4": "Vous comprenez ?" }
+  },
+  "practice": {
+    "3": "Je parle un peu anglais.",
+    "4": "Vous parlez français ?",
+    "5": "D'où venez-vous ?"
+  },
+  "mission": "Dites à voix haute d'où vous venez et quelles langues vous parlez, dans votre nouvelle langue."
+}

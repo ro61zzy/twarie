@@ -1,0 +1,49 @@
+{
+  "id": "not-understanding",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Officer", "text": "Habari. Pasipoti yako, tafadhali." },
+    { "id": "2", "speaker": "Mei", "text": "Hii hapa." },
+    { "id": "3", "speaker": "Officer", "text": "Utakaa kwa muda gani?" },
+    { "id": "4", "speaker": "Mei", "text": "Samahani, sielewi. Unaweza kurudia?" },
+    { "id": "5", "speaker": "Officer", "text": "Siku ngapi?" },
+    { "id": "6", "speaker": "Mei", "text": "Tafadhali sema polepole." },
+    { "id": "7", "speaker": "Officer", "text": "Siku… ngapi?" },
+    { "id": "8", "speaker": "Mei", "text": "Aa! Mwaka mmoja." },
+    { "id": "9", "speaker": "Officer", "text": "Asante. Karibu!" }
+  ],
+  "phrases": [
+    { "id": "i-dont-understand", "text": "Sielewi." },
+    { "id": "say-that-again", "text": "Unaweza kurudia?" },
+    { "id": "speak-slowly", "text": "Tafadhali sema polepole." },
+    { "id": "how-long", "text": "Muda gani?" },
+    { "id": "one-year", "text": "Mwaka mmoja." },
+    { "id": "here-it-is", "text": "Hii hapa." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ninaelewa." },
+    { "id": "2", "text": "Sielewi." },
+    { "id": "3", "text": "Ninajua." },
+    { "id": "4", "text": "Sijui." }
+  ],
+  "practice": [
+    {
+      "id": "1",
+      "type": "listen",
+      "phrase": "say-that-again",
+      "options": ["say-that-again", "i-dont-understand", "here-it-is"]
+    },
+    { "id": "2", "type": "listen", "phrase": "how-long", "options": ["one-year", "how-long", "speak-slowly"] },
+    { "id": "3", "type": "order", "words": ["Tafadhali", "sema", "polepole."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Samahani, ___.",
+      "answer": "sielewi",
+      "options": ["ninaelewa", "sijui", "sielewi"]
+    },
+    { "id": "5", "type": "fill", "text": "Siku ___?", "answer": "ngapi", "options": ["ngapi", "moja", "hapa"] },
+    { "id": "6", "type": "say", "phrase": "i-dont-understand" }
+  ],
+  "words": ["kuelewa", "polepole", "ngapi", "moja", "mwaka", "kujua", "kurudia"]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "polite-words",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Achieng", "text": "Welcome! Tea or coffee?" },
+    { "id": "2", "speaker": "Paul", "text": "Tea, please." },
+    { "id": "3", "speaker": "Achieng", "text": "With milk?" },
+    { "id": "4", "speaker": "Paul", "text": "No, thank you." },
+    { "id": "5", "speaker": "Achieng", "text": "Here you are." },
+    { "id": "6", "speaker": "Paul", "text": "Thank you very much!" },
+    { "id": "7", "speaker": "Achieng", "text": "You're welcome." },
+    { "id": "8", "speaker": "Paul", "text": "Excuse me, the bill, please." }
+  ],
+  "phrases": [
+    { "id": "tea-please", "text": "Tea, please." },
+    { "id": "no-thank-you", "text": "No, thank you." },
+    { "id": "here-you-are", "text": "Here you are." },
+    { "id": "thank-you-very-much", "text": "Thank you very much!" },
+    { "id": "you-are-welcome", "text": "You're welcome." },
+    { "id": "excuse-me", "text": "Excuse me." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Tea, please." },
+    { "id": "2", "text": "Can I have tea, please?" },
+    { "id": "3", "text": "Can I have the bill, please?" }
+  ],
+  "practice": [
+    {
+      "id": "1",
+      "type": "listen",
+      "phrase": "you-are-welcome",
+      "options": ["excuse-me", "here-you-are", "you-are-welcome"]
+    },
+    {
+      "id": "2",
+      "type": "listen",
+      "phrase": "no-thank-you",
+      "options": ["no-thank-you", "thank-you-very-much", "tea-please"]
+    },
+    { "id": "3", "type": "order", "words": ["Excuse", "me,", "the", "bill,", "please."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Thank you very ___!",
+      "answer": "much",
+      "options": ["please", "much", "welcome"]
+    },
+    { "id": "5", "type": "fill", "text": "Tea, ___.", "answer": "please", "options": ["please", "much", "thank"] },
+    { "id": "6", "type": "say", "phrase": "tea-please" }
+  ],
+  "words": ["tea", "coffee", "milk", "water", "please", "no", "sorry"]
+}

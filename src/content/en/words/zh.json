@@ -1,0 +1,138 @@
+{
+  "hello": {
+    "meaning": "你好",
+    "translation": "大家好！"
+  },
+  "fine": {
+    "meaning": "很好",
+    "translation": "我很好，谢谢。"
+  },
+  "thank-you": {
+    "meaning": "谢谢",
+    "translation": "谢谢你的帮助。"
+  },
+  "and": {
+    "meaning": "和",
+    "translation": "茶和牛奶。"
+  },
+  "welcome": {
+    "meaning": "欢迎",
+    "translation": "欢迎来我们家。"
+  },
+  "goodbye": {
+    "meaning": "再见",
+    "translation": "再见，明天见。"
+  },
+  "day": {
+    "meaning": "天，日子",
+    "translation": "今天是个好日子。"
+  },
+  "tea": {
+    "meaning": "茶",
+    "translation": "我每天早上喝茶。"
+  },
+  "coffee": {
+    "meaning": "咖啡",
+    "translation": "这杯咖啡很烫。"
+  },
+  "milk": {
+    "meaning": "牛奶",
+    "translation": "牛奶是凉的。"
+  },
+  "water": {
+    "meaning": "水",
+    "translation": "我想要水。"
+  },
+  "please": {
+    "meaning": "请",
+    "translation": "请在这里等。"
+  },
+  "no": {
+    "meaning": "不",
+    "translation": "不，今天不行。"
+  },
+  "sorry": {
+    "meaning": "对不起",
+    "translation": "对不起，我迟到了。"
+  },
+  "understand": {
+    "meaning": "明白",
+    "translation": "现在我明白了。"
+  },
+  "slowly": {
+    "meaning": "慢慢地",
+    "translation": "请慢点开。"
+  },
+  "how-many": {
+    "meaning": "多少",
+    "translation": "多少人？"
+  },
+  "one": {
+    "meaning": "一",
+    "translation": "我有一个孩子。"
+  },
+  "year": {
+    "meaning": "年",
+    "translation": "一年有十二个月。"
+  },
+  "know": {
+    "meaning": "知道，认识",
+    "translation": "我认识这条路。"
+  },
+  "again": {
+    "meaning": "再",
+    "translation": "请再试一次。"
+  },
+  "speak": {
+    "meaning": "说",
+    "translation": "我们说三种语言。"
+  },
+  "a-little": {
+    "meaning": "一点",
+    "translation": "我有点累。"
+  },
+  "learn": {
+    "meaning": "学习",
+    "translation": "我想学习。"
+  },
+  "where": {
+    "meaning": "哪里",
+    "translation": "公共汽车在哪里？"
+  },
+  "very": {
+    "meaning": "很，非常",
+    "translation": "饭菜很好。"
+  },
+  "well": {
+    "meaning": "好（地）",
+    "translation": "我睡得很好。"
+  },
+  "what": {
+    "meaning": "什么",
+    "translation": "你想要什么？"
+  },
+  "this": {
+    "meaning": "这，这个",
+    "translation": "这是我的朋友。"
+  },
+  "yes": {
+    "meaning": "是，对",
+    "translation": "是的，我准备好了。"
+  },
+  "sweet": {
+    "meaning": "甜",
+    "translation": "茶太甜了。"
+  },
+  "how-much": {
+    "meaning": "多少钱",
+    "translation": "票多少钱？"
+  },
+  "mango": {
+    "meaning": "芒果",
+    "translation": "芒果在桌子上。"
+  },
+  "here": {
+    "meaning": "这里",
+    "translation": "我住在这里。"
+  }
+}

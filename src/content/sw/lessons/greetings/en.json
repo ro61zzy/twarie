@@ -1,0 +1,37 @@
+{
+  "draft": true,
+  "title": "Say hello",
+  "setting": "You have just landed in Nairobi. Otieno, a taxi driver, takes you to your guesthouse. This is how you meet, and how you say goodbye.",
+  "scene": {
+    "1": "Hello!",
+    "2": "Hello! How are you?",
+    "3": "I'm very well, thank you. And you?",
+    "4": "I'm fine, thank you.",
+    "5": "Welcome to Kenya!",
+    "6": "Thank you! Goodbye!",
+    "7": "Goodbye! Have a nice day!"
+  },
+  "phrases": {
+    "hello": { "meaning": "Hello!", "note": "The answer is \"Sijambo!\". Friends just say \"Habari!\" or \"Sasa!\"." },
+    "how-are-you": {
+      "meaning": "How are you?",
+      "note": "Word for word: \"your news?\". Greetings matter in Kenya, so don't skip them."
+    },
+    "very-well": { "meaning": "I'm very well, thank you." },
+    "and-you": { "meaning": "And you?" },
+    "welcome": { "meaning": "Welcome!", "note": "You will hear it everywhere. It also means \"you're welcome\" and \"come in\"." },
+    "goodbye": { "meaning": "Goodbye!" },
+    "nice-day": { "meaning": "Have a nice day!" }
+  },
+  "pattern": {
+    "title": "Ask for news with habari",
+    "explanation": "\"Habari\" means \"news\". Add what you are asking about, and you have a greeting for any moment. \"Nzuri\" (good) answers all of them.",
+    "examples": { "1": "How are you?", "2": "Good morning.", "3": "Good evening.", "4": "How is work?" }
+  },
+  "practice": {
+    "3": "I'm very well, thank you.",
+    "4": "How are you?",
+    "5": "Have a nice day!"
+  },
+  "mission": "Greet three people in Swahili today, and wait for their answer before you say anything else. If nobody near you speaks it, greet yourself in the mirror."
+}

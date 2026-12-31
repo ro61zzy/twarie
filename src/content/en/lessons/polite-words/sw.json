@@ -1,0 +1,37 @@
+{
+  "draft": true,
+  "title": "Tafadhali na asante",
+  "setting": "Ni asubuhi yako ya kwanza Nairobi. Unaketi kwenye mkahawa mdogo, na Achieng anakuja mezani kwako.",
+  "scene": {
+    "1": "Karibu! Chai au kahawa?",
+    "2": "Chai, tafadhali.",
+    "3": "Na maziwa?",
+    "4": "Hapana, asante.",
+    "5": "Hii hapa.",
+    "6": "Asante sana!",
+    "7": "Karibu.",
+    "8": "Samahani, bili, tafadhali."
+  },
+  "phrases": {
+    "tea-please": {
+      "meaning": "Chai, tafadhali.",
+      "note": "Wazungumzaji wa Kiingereza hutumia \"please\" mara nyingi sana. Bila hiyo, ombi linaweza kusikika kama amri."
+    },
+    "no-thank-you": { "meaning": "Hapana, asante." },
+    "here-you-are": { "meaning": "Hii hapa." },
+    "thank-you-very-much": { "meaning": "Asante sana!" },
+    "you-are-welcome": { "meaning": "Karibu." },
+    "excuse-me": { "meaning": "Samahani.", "note": "Itumie kumwita mtu au kupita. Ukikosea, sema \"sorry\"." }
+  },
+  "pattern": {
+    "title": "Can I have…?",
+    "explanation": "Ni kama \"ninaomba\". Sema \"Can I have\", kisha kitu unachotaka, kisha \"please\". Inafaa mahali popote.",
+    "examples": { "1": "Chai, tafadhali.", "2": "Ninaomba chai, tafadhali.", "3": "Ninaomba bili, tafadhali." }
+  },
+  "practice": {
+    "3": "Samahani, bili, tafadhali.",
+    "4": "Asante sana!",
+    "5": "Chai, tafadhali."
+  },
+  "mission": "Ukitaka kinywaji tena, kiombe kwanza kwa Kiingereza, hata kama uko peke yako jikoni."
+}

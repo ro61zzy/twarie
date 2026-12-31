@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "before-you-go": "Les premiers jours",
+    "settling-in": "S'installer",
+    "living-there": "Vivre sur place",
+    "feeling-at-home": "Se sentir chez soi"
+  },
+  "chapters": {
+    "first-words": { "title": "Premiers mots", "summary": "Saluer, être poli et dire quand vous ne comprenez pas." },
+    "finding-your-way": { "title": "Trouver son chemin", "summary": "Les taxis, les matatus et les directions." },
+    "money-and-time": { "title": "Les nombres, l'argent et l'heure", "summary": "Les prix, payer par téléphone et les horaires." },
+    "food": { "title": "La nourriture", "summary": "Le marché, le kiosque et le restaurant." },
+    "introducing-yourself": { "title": "Se présenter", "summary": "Votre nom, d'où vous venez et ce que vous faites." },
+    "home": { "title": "La maison", "summary": "Le loyer, les clés, les voisins et ce qui tombe en panne." },
+    "paperwork": { "title": "Les papiers", "summary": "La banque, une carte SIM, les permis et les formulaires." },
+    "health": { "title": "La santé", "summary": "La pharmacie, le médecin et les urgences." },
+    "work": { "title": "Le travail et les études", "summary": "Les collègues, les e-mails et demander de l'aide." },
+    "friends": { "title": "Les amis", "summary": "Les invitations, les projets et les petites conversations." },
+    "stories": { "title": "Raconter", "summary": "Ce qui s'est passé et ce que vous ferez ensuite." },
+    "opinions": { "title": "Les opinions", "summary": "Être d'accord ou non, plaisanter et suivre une conversation rapide." }
+  }
+}

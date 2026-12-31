@@ -1,0 +1,37 @@
+{
+  "id": "greetings",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Otieno", "text": "Hello!" },
+    { "id": "2", "speaker": "Mei", "text": "Hello! How are you?" },
+    { "id": "3", "speaker": "Otieno", "text": "I'm very well, thank you. And you?" },
+    { "id": "4", "speaker": "Mei", "text": "I'm fine, thank you." },
+    { "id": "5", "speaker": "Otieno", "text": "Welcome to Kenya!" },
+    { "id": "6", "speaker": "Mei", "text": "Thank you! Goodbye!" },
+    { "id": "7", "speaker": "Otieno", "text": "Goodbye! Have a nice day!" }
+  ],
+  "phrases": [
+    { "id": "hello", "text": "Hello!" },
+    { "id": "how-are-you", "text": "How are you?" },
+    { "id": "very-well", "text": "I'm very well, thank you." },
+    { "id": "and-you", "text": "And you?" },
+    { "id": "welcome", "text": "Welcome!" },
+    { "id": "goodbye", "text": "Goodbye!" },
+    { "id": "nice-day", "text": "Have a nice day!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I am Mei." },
+    { "id": "2", "text": "I'm Mei." },
+    { "id": "3", "text": "You are Otieno." },
+    { "id": "4", "text": "You're Otieno." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "nice-day", "options": ["hello", "nice-day", "goodbye"] },
+    { "id": "2", "type": "listen", "phrase": "and-you", "options": ["and-you", "how-are-you", "welcome"] },
+    { "id": "3", "type": "order", "words": ["I'm", "very", "well,", "thank", "you."] },
+    { "id": "4", "type": "fill", "text": "How ___ you?", "answer": "are", "options": ["am", "are", "is"] },
+    { "id": "5", "type": "fill", "text": "Have a nice ___!", "answer": "day", "options": ["hello", "well", "day"] },
+    { "id": "6", "type": "say", "phrase": "how-are-you" }
+  ],
+  "words": ["hello", "fine", "thank-you", "and", "welcome", "goodbye", "day"]
+}

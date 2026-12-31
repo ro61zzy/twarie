@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "Vous parlez français ?",
+  "setting": "Paul vient d'arriver du Cameroun. À la maison d'hôtes, Wanjiru est à la réception.",
+  "scene": {
+    "1": "Bonjour. Vous parlez français ?",
+    "2": "Non, désolée. Je parle anglais et swahili.",
+    "3": "Je parle un peu swahili.",
+    "4": "Vous parlez très bien !",
+    "5": "Merci. J'apprends.",
+    "6": "D'où venez-vous ?",
+    "7": "Je viens du Cameroun."
+  },
+  "phrases": {
+    "do-you-speak-french": {
+      "meaning": "Vous parlez français ?",
+      "note": "Les langues commencent par « Ki- » : Kiingereza (anglais), Kichina (chinois)."
+    },
+    "i-speak-a-little": { "meaning": "Je parle un peu swahili." },
+    "im-learning": { "meaning": "J'apprends." },
+    "you-speak-well": { "meaning": "Vous parlez très bien !" },
+    "where-from": { "meaning": "D'où venez-vous ?" },
+    "im-from": { "meaning": "Je viens du Cameroun.", "note": "Mettez votre pays : « Ninatoka Ufaransa » (France)." }
+  },
+  "pattern": {
+    "title": "Qui parle ? Regardez le début",
+    "explanation": "Le swahili met la personne au début du verbe : « ni- » pour je, « u- » pour tu ou vous, « a- » pour il ou elle. Le « -na- » indique le présent.",
+    "examples": { "1": "Je parle swahili.", "2": "Vous parlez swahili.", "3": "Il ou elle parle swahili." }
+  },
+  "practice": {
+    "3": "Je parle un peu swahili.",
+    "4": "Vous parlez français ?",
+    "5": "D'où venez-vous ?"
+  },
+  "mission": "Dites à voix haute d'où vous venez et quelles langues vous parlez, dans votre nouvelle langue."
+}

@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Sielewi",
+  "setting": "Uwanjani, kabla ya kukutana na Otieno, afisa wa uhamiaji alikuuliza swali. Aliongea haraka sana.",
+  "scene": {
+    "1": "Habari. Pasipoti yako, tafadhali.",
+    "2": "Hii hapa.",
+    "3": "Utakaa kwa muda gani?",
+    "4": "Samahani, sielewi. Unaweza kurudia?",
+    "5": "Siku ngapi?",
+    "6": "Tafadhali sema polepole.",
+    "7": "Siku… ngapi?",
+    "8": "Aa! Mwaka mmoja.",
+    "9": "Asante. Karibu!"
+  },
+  "phrases": {
+    "i-dont-understand": { "meaning": "Sielewi.", "note": "Hakuna aibu kusema hivi. Ni bora kuliko kuitikia tu." },
+    "say-that-again": { "meaning": "Unaweza kurudia?", "note": "Kwa ufupi, unaweza kusema \"Sorry?\" ukipandisha sauti." },
+    "speak-slowly": { "meaning": "Tafadhali sema polepole." },
+    "how-long": { "meaning": "Muda gani?" },
+    "one-year": { "meaning": "Mwaka mmoja." },
+    "here-it-is": { "meaning": "Hii hapa." }
+  },
+  "pattern": {
+    "title": "Kukanusha kwa don't",
+    "explanation": "Kwa Kiswahili, kitenzi chenyewe hubadilika: \"ninaelewa\", \"sielewi\". Kwa Kiingereza, weka \"don't\" kabla ya kitenzi. Kitenzi hakibadiliki.",
+    "examples": { "1": "Ninaelewa.", "2": "Sielewi.", "3": "Ninajua.", "4": "Sijui." }
+  },
+  "practice": {
+    "3": "Tafadhali sema polepole.",
+    "4": "Samahani, sielewi.",
+    "5": "Siku ngapi?"
+  },
+  "mission": "Cheza wimbo au video ya Kiingereza kwa dakika moja. Kila unapopotea, sema \"I don't understand\" kwa sauti. Kisha hesabu maneno uliyoyatambua."
+}

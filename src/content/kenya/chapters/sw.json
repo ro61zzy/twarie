@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "before-you-go": "Siku za kwanza",
+    "settling-in": "Kuzoea",
+    "living-there": "Kuishi huko",
+    "feeling-at-home": "Kujisikia nyumbani"
+  },
+  "chapters": {
+    "first-words": { "title": "Maneno ya kwanza", "summary": "Salimia watu, onyesha heshima, na useme usipoelewa." },
+    "finding-your-way": { "title": "Kutafuta njia", "summary": "Teksi, matatu na maelekezo." },
+    "money-and-time": { "title": "Nambari, pesa na saa", "summary": "Bei, kulipa kwa simu na saa za kufungua." },
+    "food": { "title": "Chakula", "summary": "Sokoni, kioskini na hotelini." },
+    "introducing-yourself": { "title": "Kujitambulisha", "summary": "Jina lako, unakotoka, na kazi unayofanya." },
+    "home": { "title": "Nyumbani", "summary": "Kodi, funguo, majirani, na vitu vinavyoharibika." },
+    "paperwork": { "title": "Karatasi za ofisini", "summary": "Benki, laini ya simu, vibali na fomu." },
+    "health": { "title": "Afya", "summary": "Duka la dawa, daktari na dharura." },
+    "work": { "title": "Kazi na masomo", "summary": "Wafanyakazi wenzako, barua pepe na kuomba msaada." },
+    "friends": { "title": "Marafiki", "summary": "Mialiko, mipango na mazungumzo mepesi." },
+    "stories": { "title": "Kusimulia", "summary": "Yaliyotokea, na utakachofanya baadaye." },
+    "opinions": { "title": "Maoni", "summary": "Kubali, kataa, tania, na ufuate mazungumzo ya haraka." }
+  }
+}

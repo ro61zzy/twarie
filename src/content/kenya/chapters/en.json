@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "before-you-go": "First days",
+    "settling-in": "Settling in",
+    "living-there": "Living there",
+    "feeling-at-home": "Feeling at home"
+  },
+  "chapters": {
+    "first-words": { "title": "First words", "summary": "Greet people, be polite, and say when you don't understand." },
+    "finding-your-way": { "title": "Finding your way", "summary": "Taxis, matatus and directions." },
+    "money-and-time": { "title": "Numbers, money and time", "summary": "Prices, paying by phone and opening hours." },
+    "food": { "title": "Food", "summary": "The market, the kiosk and the restaurant." },
+    "introducing-yourself": { "title": "Introducing yourself", "summary": "Your name, where you come from, and what you do." },
+    "home": { "title": "Home", "summary": "Rent, keys, neighbours, and things that break." },
+    "paperwork": { "title": "Paperwork", "summary": "The bank, a SIM card, permits and forms." },
+    "health": { "title": "Health", "summary": "The pharmacy, the doctor and emergencies." },
+    "work": { "title": "Work and study", "summary": "Colleagues, emails and asking for help." },
+    "friends": { "title": "Friends", "summary": "Invitations, plans and small talk." },
+    "stories": { "title": "Telling stories", "summary": "What happened, and what you will do next." },
+    "opinions": { "title": "Opinions", "summary": "Agree, disagree, joke, and follow fast talk." }
+  }
+}

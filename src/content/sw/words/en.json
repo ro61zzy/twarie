@@ -1,0 +1,138 @@
+{
+  "hujambo": {
+    "meaning": "hello",
+    "translation": "Hello, my friend!"
+  },
+  "nzuri": {
+    "meaning": "good",
+    "translation": "Today's news is good."
+  },
+  "asante": {
+    "meaning": "thank you",
+    "translation": "Thank you for your help."
+  },
+  "na": {
+    "meaning": "and",
+    "translation": "Tea and milk."
+  },
+  "karibu": {
+    "meaning": "welcome",
+    "translation": "Welcome to our home."
+  },
+  "kwaheri": {
+    "meaning": "goodbye",
+    "translation": "Goodbye, see you tomorrow."
+  },
+  "siku": {
+    "meaning": "day",
+    "translation": "Today is a good day."
+  },
+  "chai": {
+    "meaning": "tea",
+    "translation": "I drink tea every morning."
+  },
+  "kahawa": {
+    "meaning": "coffee",
+    "translation": "This coffee is hot."
+  },
+  "maziwa": {
+    "meaning": "milk",
+    "translation": "The milk is cold."
+  },
+  "maji": {
+    "meaning": "water",
+    "translation": "I want some water."
+  },
+  "tafadhali": {
+    "meaning": "please",
+    "translation": "Wait here, please."
+  },
+  "hapana": {
+    "meaning": "no",
+    "translation": "No, not today."
+  },
+  "samahani": {
+    "meaning": "sorry, excuse me",
+    "translation": "Sorry, I am late."
+  },
+  "kuelewa": {
+    "meaning": "to understand",
+    "translation": "Now I understand."
+  },
+  "polepole": {
+    "meaning": "slowly",
+    "translation": "Drive slowly, please."
+  },
+  "ngapi": {
+    "meaning": "how many",
+    "translation": "How many people?"
+  },
+  "moja": {
+    "meaning": "one",
+    "translation": "I want one coffee."
+  },
+  "mwaka": {
+    "meaning": "year",
+    "translation": "One year has twelve months."
+  },
+  "kujua": {
+    "meaning": "to know",
+    "translation": "I know this road."
+  },
+  "kurudia": {
+    "meaning": "to repeat",
+    "translation": "Please repeat your name."
+  },
+  "kuzungumza": {
+    "meaning": "to speak",
+    "translation": "We speak three languages."
+  },
+  "kidogo": {
+    "meaning": "a little",
+    "translation": "I am a little tired."
+  },
+  "kujifunza": {
+    "meaning": "to learn",
+    "translation": "I want to learn."
+  },
+  "wapi": {
+    "meaning": "where",
+    "translation": "Where is the bus?"
+  },
+  "sana": {
+    "meaning": "very",
+    "translation": "The food is very good."
+  },
+  "vizuri": {
+    "meaning": "well",
+    "translation": "I slept well."
+  },
+  "nini": {
+    "meaning": "what",
+    "translation": "What do you want?"
+  },
+  "hii": {
+    "meaning": "this",
+    "translation": "This is my house."
+  },
+  "ndiyo": {
+    "meaning": "yes",
+    "translation": "Yes, I am ready."
+  },
+  "tamu": {
+    "meaning": "sweet, tasty",
+    "translation": "This tea is sweet."
+  },
+  "bei": {
+    "meaning": "price",
+    "translation": "What is the price of the ticket?"
+  },
+  "embe": {
+    "meaning": "mango",
+    "translation": "The mango is on the table."
+  },
+  "hapa": {
+    "meaning": "here",
+    "translation": "I live here."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "draft": true,
+  "title": "What's this called?",
+  "setting": "You are at the market. Everything smells good, and you don't know the name of anything. Njeri sells fruit.",
+  "scene": {
+    "1": "Hello. What is this?",
+    "2": "It's a mango.",
+    "3": "And what is this called in Swahili?",
+    "4": "It's a pineapple.",
+    "5": "Is it sweet?",
+    "6": "Yes, very sweet!",
+    "7": "How much is it?",
+    "8": "One hundred shillings.",
+    "9": "One mango, please."
+  },
+  "phrases": {
+    "what-is-this": { "meaning": "What is this?", "note": "Point and ask. Every answer is a new word." },
+    "what-called": { "meaning": "What is this called in Swahili?" },
+    "is-it-sweet": { "meaning": "Is it sweet?", "note": "\"Tamu\" means sweet, but also tasty. You can say it about any good food." },
+    "very-sweet": { "meaning": "Yes, very sweet!" },
+    "how-much": {
+      "meaning": "How much is it?",
+      "note": "At a market, you can bargain politely. Smile and try \"Punguza kidogo\" (lower it a little)."
+    },
+    "one-mango": { "meaning": "One mango, please." }
+  },
+  "pattern": {
+    "title": "One small word: ni",
+    "explanation": "\"Ni\" means \"is\", and it never changes. There is no \"a\" or \"the\" either. Say \"ni\" and then a thing, a description or a place.",
+    "examples": { "1": "It's a mango.", "2": "It's sweet.", "3": "It's here.", "4": "What is it?" }
+  },
+  "practice": {
+    "3": "What is this called in Swahili?",
+    "4": "How much is it?",
+    "5": "One mango, please."
+  },
+  "mission": "Point at five things around you and ask \"Hii ni nini?\" Look up the ones you can't answer, then say \"Ni…\" for each."
+}

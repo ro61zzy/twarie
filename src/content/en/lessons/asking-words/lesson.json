@@ -1,0 +1,38 @@
+{
+  "id": "asking-words",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Hello. What is this?" },
+    { "id": "2", "speaker": "Njeri", "text": "It's a mango." },
+    { "id": "3", "speaker": "Mei", "text": "And what is this called in English?" },
+    { "id": "4", "speaker": "Njeri", "text": "It's a pineapple." },
+    { "id": "5", "speaker": "Mei", "text": "Is it sweet?" },
+    { "id": "6", "speaker": "Njeri", "text": "Yes, very sweet!" },
+    { "id": "7", "speaker": "Mei", "text": "How much is it?" },
+    { "id": "8", "speaker": "Njeri", "text": "One hundred shillings." },
+    { "id": "9", "speaker": "Mei", "text": "One mango, please." }
+  ],
+  "phrases": [
+    { "id": "what-is-this", "text": "What is this?" },
+    { "id": "what-called", "text": "What is this called in English?" },
+    { "id": "is-it-sweet", "text": "Is it sweet?" },
+    { "id": "very-sweet", "text": "Yes, very sweet!" },
+    { "id": "how-much", "text": "How much is it?" },
+    { "id": "one-mango", "text": "One mango, please." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "It's a mango." },
+    { "id": "2", "text": "It's a pineapple." },
+    { "id": "3", "text": "It's an orange." },
+    { "id": "4", "text": "It's an egg." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "how-much", "options": ["how-much", "is-it-sweet", "what-is-this"] },
+    { "id": "2", "type": "listen", "phrase": "very-sweet", "options": ["one-mango", "what-called", "very-sweet"] },
+    { "id": "3", "type": "order", "words": ["What", "is", "this", "called", "in", "English?"] },
+    { "id": "4", "type": "fill", "text": "How ___ is it?", "answer": "much", "options": ["sweet", "many", "much"] },
+    { "id": "5", "type": "fill", "text": "___ mango, please.", "answer": "One", "options": ["Very", "One", "Much"] },
+    { "id": "6", "type": "say", "phrase": "what-is-this" }
+  ],
+  "words": ["what", "this", "yes", "sweet", "how-much", "mango", "here"]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "hello",
+    "word": "hello",
+    "example": "Hello, everyone!"
+  },
+  {
+    "id": "fine",
+    "word": "fine",
+    "example": "I'm fine, thank you."
+  },
+  {
+    "id": "thank-you",
+    "word": "thank you",
+    "example": "Thank you for your help."
+  },
+  {
+    "id": "and",
+    "word": "and",
+    "example": "Tea and milk."
+  },
+  {
+    "id": "welcome",
+    "word": "welcome",
+    "example": "Welcome to our home."
+  },
+  {
+    "id": "goodbye",
+    "word": "goodbye",
+    "example": "Goodbye, see you tomorrow."
+  },
+  {
+    "id": "day",
+    "word": "day",
+    "example": "Today is a good day."
+  },
+  {
+    "id": "tea",
+    "word": "tea",
+    "example": "I drink tea every morning."
+  },
+  {
+    "id": "coffee",
+    "word": "coffee",
+    "example": "This coffee is hot."
+  },
+  {
+    "id": "milk",
+    "word": "milk",
+    "example": "The milk is cold."
+  },
+  {
+    "id": "water",
+    "word": "water",
+    "example": "I want some water."
+  },
+  {
+    "id": "please",
+    "word": "please",
+    "example": "Wait here, please."
+  },
+  {
+    "id": "no",
+    "word": "no",
+    "example": "No, not today."
+  },
+  {
+    "id": "sorry",
+    "word": "sorry",
+    "example": "Sorry, I am late."
+  },
+  {
+    "id": "understand",
+    "word": "understand",
+    "example": "Now I understand."
+  },
+  {
+    "id": "slowly",
+    "word": "slowly",
+    "example": "Drive slowly, please."
+  },
+  {
+    "id": "how-many",
+    "word": "how many",
+    "example": "How many people?"
+  },
+  {
+    "id": "one",
+    "word": "one",
+    "example": "I have one child."
+  },
+  {
+    "id": "year",
+    "word": "year",
+    "example": "One year has twelve months."
+  },
+  {
+    "id": "know",
+    "word": "know",
+    "example": "I know this road."
+  },
+  {
+    "id": "again",
+    "word": "again",
+    "example": "Please try again."
+  },
+  {
+    "id": "speak",
+    "word": "speak",
+    "example": "We speak three languages."
+  },
+  {
+    "id": "a-little",
+    "word": "a little",
+    "example": "I am a little tired."
+  },
+  {
+    "id": "learn",
+    "word": "learn",
+    "example": "I want to learn."
+  },
+  {
+    "id": "where",
+    "word": "where",
+    "example": "Where is the bus?"
+  },
+  {
+    "id": "very",
+    "word": "very",
+    "example": "The food is very good."
+  },
+  {
+    "id": "well",
+    "word": "well",
+    "example": "I slept well."
+  },
+  {
+    "id": "what",
+    "word": "what",
+    "example": "What do you want?"
+  },
+  {
+    "id": "this",
+    "word": "this",
+    "example": "This is my friend."
+  },
+  {
+    "id": "yes",
+    "word": "yes",
+    "example": "Yes, I am ready."
+  },
+  {
+    "id": "sweet",
+    "word": "sweet",
+    "example": "The tea is too sweet."
+  },
+  {
+    "id": "how-much",
+    "word": "how much",
+    "example": "How much is the ticket?"
+  },
+  {
+    "id": "mango",
+    "word": "mango",
+    "example": "The mango is on the table."
+  },
+  {
+    "id": "here",
+    "word": "here",
+    "example": "I live here."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "I don't understand",
+  "setting": "At the airport, before you met Otieno, an immigration officer asked you a question. It went by too fast.",
+  "scene": {
+    "1": "Hello. Your passport, please.",
+    "2": "Here it is.",
+    "3": "How long will you stay?",
+    "4": "Sorry, I don't understand. Can you say that again?",
+    "5": "How many days?",
+    "6": "Please speak slowly.",
+    "7": "How… many… days?",
+    "8": "Ah! One year.",
+    "9": "Thank you. Welcome!"
+  },
+  "phrases": {
+    "i-dont-understand": { "meaning": "I don't understand.", "note": "One word does the whole job. Nobody minds hearing it." },
+    "say-that-again": { "meaning": "Can you say that again?" },
+    "speak-slowly": { "meaning": "Please speak slowly.", "note": "\"Polepole\" is worth knowing on the road too: it means \"slowly\"." },
+    "how-long": { "meaning": "How long?" },
+    "one-year": { "meaning": "One year." },
+    "here-it-is": { "meaning": "Here it is." }
+  },
+  "pattern": {
+    "title": "From nina- to si-",
+    "explanation": "\"Nina-\" at the front means \"I am doing it\". To say you don't, swap it for \"si-\", and the last \"-a\" often becomes \"-i\".",
+    "examples": { "1": "I understand.", "2": "I don't understand.", "3": "I know.", "4": "I don't know." }
+  },
+  "practice": {
+    "3": "Please speak slowly.",
+    "4": "Sorry, I don't understand.",
+    "5": "How many days?"
+  },
+  "mission": "Play a Swahili song or video for one minute. Each time you get lost, say \"Sielewi\" aloud. Then count the words you did catch."
+}

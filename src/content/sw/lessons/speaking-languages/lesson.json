@@ -1,0 +1,46 @@
+{
+  "id": "speaking-languages",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Paul", "text": "Habari. Unazungumza Kifaransa?" },
+    { "id": "2", "speaker": "Wanjiru", "text": "Hapana, samahani. Ninazungumza Kiingereza na Kiswahili." },
+    { "id": "3", "speaker": "Paul", "text": "Ninazungumza Kiswahili kidogo." },
+    { "id": "4", "speaker": "Wanjiru", "text": "Unazungumza vizuri sana!" },
+    { "id": "5", "speaker": "Paul", "text": "Asante. Ninajifunza." },
+    { "id": "6", "speaker": "Wanjiru", "text": "Unatoka wapi?" },
+    { "id": "7", "speaker": "Paul", "text": "Ninatoka Kamerun." }
+  ],
+  "phrases": [
+    { "id": "do-you-speak-french", "text": "Unazungumza Kifaransa?" },
+    { "id": "i-speak-a-little", "text": "Ninazungumza Kiswahili kidogo." },
+    { "id": "im-learning", "text": "Ninajifunza." },
+    { "id": "you-speak-well", "text": "Unazungumza vizuri sana!" },
+    { "id": "where-from", "text": "Unatoka wapi?" },
+    { "id": "im-from", "text": "Ninatoka Kamerun." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ninazungumza Kiswahili." },
+    { "id": "2", "text": "Unazungumza Kiswahili." },
+    { "id": "3", "text": "Anazungumza Kiswahili." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "im-learning", "options": ["im-learning", "im-from", "you-speak-well"] },
+    {
+      "id": "2",
+      "type": "listen",
+      "phrase": "where-from",
+      "options": ["i-speak-a-little", "do-you-speak-french", "where-from"]
+    },
+    { "id": "3", "type": "order", "words": ["Ninazungumza", "Kiswahili", "kidogo."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "___ Kifaransa?",
+      "answer": "Unazungumza",
+      "options": ["Ninatoka", "Ninazungumza", "Unazungumza"]
+    },
+    { "id": "5", "type": "fill", "text": "Unatoka ___?", "answer": "wapi", "options": ["kidogo", "wapi", "sana"] },
+    { "id": "6", "type": "say", "phrase": "i-speak-a-little" }
+  ],
+  "words": ["kuzungumza", "kidogo", "kujifunza", "wapi", "sana", "vizuri"]
+}

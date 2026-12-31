@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Unazungumza Kifaransa?",
+  "setting": "Paul amefika sasa hivi kutoka Kamerun. Kwenye nyumba ya wageni, Wanjiru yuko mapokezi.",
+  "scene": {
+    "1": "Habari. Unazungumza Kifaransa?",
+    "2": "Hapana, samahani. Ninazungumza Kiingereza na Kiswahili.",
+    "3": "Ninazungumza Kiingereza kidogo.",
+    "4": "Unazungumza vizuri sana!",
+    "5": "Asante. Ninajifunza.",
+    "6": "Unatoka wapi?",
+    "7": "Ninatoka Kamerun."
+  },
+  "phrases": {
+    "do-you-speak-french": { "meaning": "Unazungumza Kifaransa?", "note": "Badilisha lugha: \"Do you speak Swahili?\"" },
+    "i-speak-a-little": { "meaning": "Ninazungumza Kiingereza kidogo." },
+    "im-learning": { "meaning": "Ninajifunza." },
+    "you-speak-well": { "meaning": "Unazungumza vizuri sana!" },
+    "where-from": { "meaning": "Unatoka wapi?" },
+    "im-from": { "meaning": "Ninatoka Kamerun.", "note": "Weka nchi yako: \"I'm from Kenya.\"" }
+  },
+  "pattern": {
+    "title": "Uliza kwa kuanza na Do",
+    "explanation": "Kwa Kiswahili, sauti pekee hugeuza sentensi kuwa swali. Kwa Kiingereza, weka \"Do\" mwanzoni. Maneno mengine hubaki vile vile.",
+    "examples": { "1": "Unazungumza Kiingereza.", "2": "Unazungumza Kiingereza?", "3": "Unaelewa.", "4": "Unaelewa?" }
+  },
+  "practice": {
+    "3": "Ninazungumza Kiingereza kidogo.",
+    "4": "Unazungumza Kifaransa?",
+    "5": "Unatoka wapi?"
+  },
+  "mission": "Sema kwa Kiingereza unakotoka na lugha unazozungumza. Malizia na \"I'm learning English\"."
+}
