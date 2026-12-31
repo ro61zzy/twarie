@@ -63,5 +63,9 @@
   "resourceDictionary": "词典",
   "explainedIn": "讲解语言：{languages}",
   "explainedInMany": "用多种语言讲解",
-  "openSite": "打开网站"
+  "openSite": "打开网站",
+  "credits": "致谢",
+  "creditsLessons": "Twarie 是免费的开源应用。标有“草稿”的课程正等待语言流利者检查，欢迎你来帮忙。",
+  "creditsSentences": "法语单词的例句及其英文翻译由以下人士在 Tatoeba 上编写，依据 CC BY 2.0 FR 许可使用。",
+  "sourceCode": "查看代码"
 }

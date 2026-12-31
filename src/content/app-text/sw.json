@@ -63,5 +63,9 @@
   "resourceDictionary": "Kamusi",
   "explainedIn": "Inaelezwa kwa: {languages}",
   "explainedInMany": "Inaelezwa kwa lugha nyingi",
-  "openSite": "Fungua tovuti"
+  "openSite": "Fungua tovuti",
+  "credits": "Shukrani",
+  "creditsLessons": "Twarie ni ya bure na msimbo wake uko wazi. Masomo yenye alama ya \"Rasimu\" yanasubiri kukaguliwa na mzungumzaji fasaha, na unaweza kusaidia.",
+  "creditsSentences": "Sentensi za mfano za maneno ya Kifaransa, na tafsiri zake za Kiingereza, ziliandikwa na watu hawa kwenye Tatoeba na zinatumika chini ya leseni ya CC BY 2.0 FR.",
+  "sourceCode": "Tazama msimbo"
 }

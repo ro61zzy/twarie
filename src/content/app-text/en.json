@@ -63,5 +63,9 @@
   "resourceDictionary": "A dictionary",
   "explainedIn": "Explained in: {languages}",
   "explainedInMany": "Explained in many languages",
-  "openSite": "Open the site"
+  "openSite": "Open the site",
+  "credits": "Credits",
+  "creditsLessons": "Twarie is free and open source. Lessons marked \"Draft\" are waiting for a fluent speaker to check them, and you can help.",
+  "creditsSentences": "The example sentences for the French words, and their English translations, were written by these people on Tatoeba and are used under the CC BY 2.0 FR licence.",
+  "sourceCode": "See the code"
 }

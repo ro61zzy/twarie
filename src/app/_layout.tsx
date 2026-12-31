@@ -27,6 +27,7 @@ function Screens() {
       <Stack.Screen name="lesson/[id]" options={{ title: '' }} />
       <Stack.Screen name="practice" options={{ title: text('practice') }} />
       <Stack.Screen name="resources" options={{ title: text('resources') }} />
+      <Stack.Screen name="credits" options={{ title: text('credits') }} />
     </Stack>
   );
 }

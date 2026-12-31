@@ -63,5 +63,9 @@
   "resourceDictionary": "Un dictionnaire",
   "explainedIn": "Expliqué en : {languages}",
   "explainedInMany": "Expliqué en plusieurs langues",
-  "openSite": "Ouvrir le site"
+  "openSite": "Ouvrir le site",
+  "credits": "Crédits",
+  "creditsLessons": "Twarie est gratuit et open source. Les leçons marquées « Brouillon » attendent la relecture d'une personne qui parle couramment, et vous pouvez aider.",
+  "creditsSentences": "Les phrases d'exemple des mots français, et leurs traductions anglaises, ont été écrites par ces personnes sur Tatoeba et sont utilisées sous licence CC BY 2.0 FR.",
+  "sourceCode": "Voir le code"
 }
