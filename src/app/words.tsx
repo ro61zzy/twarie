@@ -6,6 +6,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Button } from '@/components/button';
 import { ListenButton } from '@/components/listen-button';
 import { NoVoiceNotice } from '@/components/no-voice-notice';
+import { Reading } from '@/components/reading';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
@@ -69,7 +70,9 @@ function DailyWords({ speaks, learns, course }: ChosenCourse) {
         <Pressable accessibilityRole="button" onPress={toggleMeaning}>
           <ThemedView type="backgroundElement" style={styles.card}>
             <ThemedText type="title">{word.word}</ThemedText>
+            <Reading>{word.reading}</Reading>
             <ThemedText>{word.example}</ThemedText>
+            <Reading>{word.exampleReading}</Reading>
             {showMeaning ? (
               <>
                 <ThemedText type="subtitle">{word.meaning}</ThemedText>

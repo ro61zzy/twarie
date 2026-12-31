@@ -1,5 +1,5 @@
 /** Some Android phones use three-letter codes. */
-const LONG_CODES: Record<string, string[]> = { en: ['eng'], fr: ['fra', 'fre'], sw: ['swa', 'swh'] };
+const LONG_CODES: Record<string, string[]> = { en: ['eng'], fr: ['fra', 'fre'], sw: ['swa', 'swh'], zh: ['zho', 'cmn'] };
 
 /** Whether any voice can read `language`. Any accent will do, so `en-GB` matches `en-US`. */
 export function matchVoice(voiceLanguages: string[], language: string) {

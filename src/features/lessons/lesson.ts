@@ -1,5 +1,10 @@
 /** Text in the language being learned. Explanations refer to it by its id. */
-type Line = { id: string; text: string };
+type Line = {
+  id: string;
+  text: string;
+  /** How to pronounce it, for writing a beginner can't read yet, such as pinyin for Chinese. */
+  reading?: string;
+};
 
 export type Exercise =
   /** Hear a phrase and pick its meaning. Everything here is a phrase id. */
@@ -7,7 +12,7 @@ export type Exercise =
   /** Put words in order. They are stored in the right order, and the app shuffles them. */
   | { id: string; type: 'order'; words: string[] }
   /** Pick the missing word. The gap in the text is written as ___. */
-  | { id: string; type: 'fill'; text: string; answer: string; options: string[] }
+  | { id: string; type: 'fill'; text: string; reading?: string; answer: string; options: string[] }
   /** Hear a phrase, then say it aloud. */
   | { id: string; type: 'say'; phrase: string };
 
@@ -20,6 +25,8 @@ export type Lesson = {
   phrases: Line[];
   pattern: Line[];
   practice: Exercise[];
+  /** How to pronounce the words in "order" and "fill" exercises, when they need it. */
+  readings?: Record<string, string>;
   /** Ids from words.json that this lesson teaches. */
   words: string[];
 };
@@ -42,6 +49,9 @@ export type Explanation = {
 
 export const GAP = '___';
 
+/** Chinese characters, which need a reading and are written without spaces. */
+export const hasCharacters = (text: string) => /[\u4e00-\u9fff]/.test(text);
+
 const ids = (items: { id: string }[]) => items.map(({ id }) => id);
 
 function findRepeats(values: string[]) {
@@ -61,6 +71,7 @@ export function findLessonProblems(lesson: Lesson, wordIds: string[]) {
   }
   for (const line of [...lesson.scene, ...lesson.phrases, ...lesson.pattern]) {
     if (!line.text.trim()) problems.push(`"${line.id}" has no text`);
+    if (hasCharacters(line.text) && !line.reading) problems.push(`"${line.text}" has no reading`);
   }
   for (const word of lesson.words) {
     if (!wordIds.includes(word)) problems.push(`words has "${word}", which is not in words.json`);
@@ -85,6 +96,14 @@ export function findLessonProblems(lesson: Lesson, wordIds: string[]) {
       report(`needs exactly one ${GAP}`);
     }
     if (exercise.type === 'order' && exercise.words.length < 3) report('needs at least 3 words');
+    if (exercise.type === 'fill' && hasCharacters(exercise.text) && !exercise.reading) {
+      report('has no reading');
+    }
+    if (exercise.type === 'order' || exercise.type === 'fill') {
+      for (const word of exercise.type === 'order' ? exercise.words : exercise.options) {
+        if (hasCharacters(word) && !lesson.readings?.[word]) report(`has no reading for "${word}"`);
+      }
+    }
   }
 
   return problems;

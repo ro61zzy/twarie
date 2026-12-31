@@ -1,4 +1,4 @@
-import { GAP } from './lesson';
+import { GAP, hasCharacters } from './lesson';
 
 /** Mixes the words up. Never gives them back in the right order, unless they are all the same. */
 export function shuffleWords(words: string[], random = Math.random) {
@@ -17,6 +17,11 @@ export function shuffleWords(words: string[], random = Math.random) {
 /** Compares the words themselves, so two identical words can swap places. */
 export function isSameOrder(answer: string[], words: string[]) {
   return answer.length === words.length && answer.every((word, index) => word === words[index]);
+}
+
+/** Makes a sentence. Chinese is written without spaces. */
+export function joinWords(words: string[]) {
+  return words.join(words.some(hasCharacters) ? '' : ' ');
 }
 
 export function fillGap(text: string, answer: string) {

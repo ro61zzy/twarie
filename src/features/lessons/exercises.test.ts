@@ -1,4 +1,4 @@
-import { fillGap, isSameOrder, shuffleWords } from './exercises';
+import { fillGap, isSameOrder, joinWords, shuffleWords } from './exercises';
 
 const words = ['Oui,', 'très', 'bien,', 'merci.'];
 
@@ -19,6 +19,13 @@ describe('isSameOrder', () => {
     expect(isSameOrder(words, words)).toBe(true);
     expect(isSameOrder(words.slice(0, 3), words)).toBe(false);
     expect(isSameOrder(['très', 'Oui,', 'bien,', 'merci.'], words)).toBe(false);
+  });
+});
+
+describe('joinWords', () => {
+  it('puts spaces between words, except in Chinese', () => {
+    expect(joinWords(words)).toBe('Oui, très bien, merci.');
+    expect(joinWords(['我', '很好，', '谢谢。'])).toBe('我很好，谢谢。');
   });
 });
 

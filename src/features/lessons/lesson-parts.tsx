@@ -32,7 +32,7 @@ export function ScenePart({ lesson, explanation, voice }: LessonPartProps) {
         </>
       )}
       {lesson.scene.map((line) => (
-        <SpokenLine key={line.id} text={line.text} speaker={line.speaker} voice={voice}>
+        <SpokenLine key={line.id} {...line} voice={voice}>
           {showTranslation && (
             <ThemedText themeColor="textSecondary">{explanation.scene[line.id]}</ThemedText>
           )}
@@ -61,7 +61,7 @@ export function PhrasesPart({ lesson, explanation, voice }: LessonPartProps) {
       {lesson.phrases.map((phrase) => {
         const { meaning, note } = explanation.phrases[phrase.id];
         return (
-          <SpokenLine key={phrase.id} text={phrase.text} voice={voice}>
+          <SpokenLine key={phrase.id} {...phrase} voice={voice}>
             <ThemedText>{meaning}</ThemedText>
             {note && (
               <ThemedText type="small" themeColor="textSecondary">
@@ -83,7 +83,7 @@ export function PatternPart({ lesson, explanation, voice }: LessonPartProps) {
       <ThemedText type="subtitle">{title}</ThemedText>
       <ThemedText>{how}</ThemedText>
       {lesson.pattern.map((example) => (
-        <SpokenLine key={example.id} text={example.text} voice={voice}>
+        <SpokenLine key={example.id} {...example} voice={voice}>
           <ThemedText themeColor="textSecondary">{examples[example.id]}</ThemedText>
         </SpokenLine>
       ))}

@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/button';
 import { ListenButton } from '@/components/listen-button';
+import { Reading } from '@/components/reading';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
@@ -99,7 +100,9 @@ function PracticeRound({ words, reviews, record, voice }: PracticeRoundProps) {
           {showAnswer ? (
             <>
               <ThemedText type="title">{word.word}</ThemedText>
+              <Reading>{word.reading}</Reading>
               <ThemedText>{word.example}</ThemedText>
+              <Reading>{word.exampleReading}</Reading>
             </>
           ) : (
             <ThemedText themeColor="textSecondary">{text('tryToRemember')}</ThemedText>

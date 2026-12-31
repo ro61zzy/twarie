@@ -4,13 +4,14 @@ import { StyleSheet, View } from 'react-native';
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
 import { ListenButton } from '@/components/listen-button';
+import { Reading } from '@/components/reading';
 import { ThemedText } from '@/components/themed-text';
 import { Spacing } from '@/constants/theme';
 import { useText } from '@/features/languages/use-text';
 import { useCanSpeak } from '@/hooks/use-can-speak';
 import { speak } from '@/services/speech';
 
-import { fillGap, isSameOrder, shuffleWords } from './exercises';
+import { fillGap, isSameOrder, joinWords, shuffleWords } from './exercises';
 import type { Exercise, Explanation, Lesson } from './lesson';
 
 type CardProps<Type extends Exercise['type']> = {
@@ -34,13 +35,19 @@ export function ExerciseCard({ exercise, ...rest }: CardProps<Exercise['type']>)
   }
 }
 
-function getPhraseText(lesson: Lesson, id: string) {
-  return lesson.phrases.find((phrase) => phrase.id === id)?.text ?? '';
+function getPhrase(lesson: Lesson, id: string) {
+  return lesson.phrases.find((phrase) => phrase.id === id) ?? { text: '', reading: undefined };
+}
+
+/** A word with how to pronounce it, when it needs that. */
+function getLabel(lesson: Lesson, word: string) {
+  const reading = lesson.readings?.[word];
+  return reading ? `${word} ${reading}` : word;
 }
 
 function ListenCard({ exercise, lesson, explanation, voice }: CardProps<'listen'>) {
   const text = useText();
-  const phrase = getPhraseText(lesson, exercise.phrase);
+  const { text: phrase, reading } = getPhrase(lesson, exercise.phrase);
   const canSpeak = useCanSpeak(voice);
 
   return (
@@ -49,18 +56,23 @@ function ListenCard({ exercise, lesson, explanation, voice }: CardProps<'listen'
         {text(canSpeak ? 'listenAndChoose' : 'chooseMeaning')}
       </ThemedText>
       {/* Without a voice, read the phrase instead of hearing it. */}
-      {!canSpeak && <ThemedText style={styles.sentence}>{phrase}</ThemedText>}
+      {!canSpeak && (
+        <>
+          <ThemedText style={styles.sentence}>{phrase}</ThemedText>
+          <Reading>{reading}</Reading>
+        </>
+      )}
       <ListenButton say={phrase} voice={voice} primary />
       <Options
         options={exercise.options.map((id) => ({ id, label: explanation.phrases[id].meaning }))}
         answer={exercise.phrase}
-        solution={phrase}
+        solution={reading ? `${phrase} ${reading}` : phrase}
       />
     </Card>
   );
 }
 
-function FillCard({ exercise, explanation, voice }: CardProps<'fill'>) {
+function FillCard({ exercise, lesson, explanation, voice }: CardProps<'fill'>) {
   const text = useText();
   const solution = fillGap(exercise.text, exercise.answer);
 
@@ -69,8 +81,9 @@ function FillCard({ exercise, explanation, voice }: CardProps<'fill'>) {
       <ThemedText type="smallBold">{text('fillTheGap')}</ThemedText>
       <ThemedText themeColor="textSecondary">{explanation.practice[exercise.id]}</ThemedText>
       <ThemedText style={styles.sentence}>{exercise.text}</ThemedText>
+      <Reading>{exercise.reading}</Reading>
       <Options
-        options={exercise.options.map((option) => ({ id: option, label: option }))}
+        options={exercise.options.map((option) => ({ id: option, label: getLabel(lesson, option) }))}
         answer={exercise.answer}
         solution={solution}
         onRight={() => speak(solution, voice)}
@@ -107,7 +120,7 @@ function Options({ options, answer, solution, onRight }: OptionsProps) {
   );
 }
 
-function OrderCard({ exercise, explanation, voice }: CardProps<'order'>) {
+function OrderCard({ exercise, lesson, explanation, voice }: CardProps<'order'>) {
   const text = useText();
   const [shuffled] = useState(() => shuffleWords(exercise.words));
   // Positions in `shuffled`, because the same word can appear twice.
@@ -116,7 +129,7 @@ function OrderCard({ exercise, explanation, voice }: CardProps<'order'>) {
   const answer = picked.map((position) => shuffled[position]);
   const isFull = picked.length === shuffled.length;
   const isRight = isSameOrder(answer, exercise.words);
-  const solution = exercise.words.join(' ');
+  const solution = joinWords(exercise.words);
 
   function pick(position: number) {
     const updated = [...picked, position];
@@ -129,12 +142,13 @@ function OrderCard({ exercise, explanation, voice }: CardProps<'order'>) {
     <Card>
       <ThemedText type="smallBold">{text('putInOrder')}</ThemedText>
       <ThemedText themeColor="textSecondary">{explanation.practice[exercise.id]}</ThemedText>
-      <ThemedText style={styles.sentence}>{answer.join(' ') || '…'}</ThemedText>
+      <ThemedText style={styles.sentence}>{joinWords(answer) || '…'}</ThemedText>
+      <Reading>{answer.map((word) => lesson.readings?.[word] ?? '').join(' ').trim()}</Reading>
       <View style={styles.words}>
         {shuffled.map(
           (word, position) =>
             !picked.includes(position) && (
-              <Button key={position} title={word} onPress={() => pick(position)} primary />
+              <Button key={position} title={getLabel(lesson, word)} onPress={() => pick(position)} primary />
             ),
         )}
       </View>
@@ -149,12 +163,13 @@ function OrderCard({ exercise, explanation, voice }: CardProps<'order'>) {
 function SayCard({ exercise, lesson, explanation, voice }: CardProps<'say'>) {
   const text = useText();
   const [said, setSaid] = useState(false);
-  const phrase = getPhraseText(lesson, exercise.phrase);
+  const { text: phrase, reading } = getPhrase(lesson, exercise.phrase);
 
   return (
     <Card>
       <ThemedText type="smallBold">{text('sayItAloud')}</ThemedText>
       <ThemedText style={styles.sentence}>{phrase}</ThemedText>
+      <Reading>{reading}</Reading>
       <ThemedText themeColor="textSecondary">
         {explanation.phrases[exercise.phrase].meaning}
       </ThemedText>

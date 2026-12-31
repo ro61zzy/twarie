@@ -61,9 +61,9 @@ export function RolePlayPart({ lesson, explanation, voice }: LessonPartProps) {
   return (
     <>
       <ThemedText type="subtitle">{text('rolePlay')}</ThemedText>
-      {spokenLines.map(({ id, speaker, text: spoken }) => (
-        <SpokenLine key={id} text={spoken} speaker={speaker} voice={voice}>
-          <ThemedText themeColor="textSecondary">{explanation.scene[id]}</ThemedText>
+      {spokenLines.map((spoken) => (
+        <SpokenLine key={spoken.id} {...spoken} voice={voice}>
+          <ThemedText themeColor="textSecondary">{explanation.scene[spoken.id]}</ThemedText>
         </SpokenLine>
       ))}
 
