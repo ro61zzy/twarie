@@ -56,6 +56,8 @@
   "nextLine": "下一句",
   "sceneFinished": "你刚刚完成了一整段对话！",
   "changeRole": "换一个角色",
+  "settings": "设置",
+  "wordsPerDay": "每天学几个新词",
   "resources": "更多学习资源",
   "resourcesIntro": "Twarie 之外的好去处。这些链接会离开本应用，每个网站在隐私、账号和广告方面都有自己的规定。",
   "resourceLessons": "循序渐进的课程",

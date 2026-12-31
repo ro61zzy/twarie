@@ -56,6 +56,8 @@
   "nextLine": "Ligne suivante",
   "sceneFinished": "Vous venez d'avoir une vraie conversation !",
   "changeRole": "Jouer un autre rôle",
+  "settings": "Réglages",
+  "wordsPerDay": "Nouveaux mots par jour",
   "resources": "Autres ressources",
   "resourcesIntro": "De bons endroits pour apprendre en dehors de Twarie. Ces liens quittent l'application, et chaque site a ses propres règles sur la vie privée, les comptes et la publicité.",
   "resourceLessons": "Des leçons, étape par étape",

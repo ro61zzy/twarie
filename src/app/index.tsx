@@ -78,7 +78,7 @@ function Journey({ speaks, learns, course }: ChosenCourse) {
       ))}
 
       <Button title={text('resources')} onPress={() => router.push('/resources')} />
-      <Button title={text('languages')} onPress={() => router.push('/languages')} />
+      <Button title={text('settings')} onPress={() => router.push('/settings')} />
     </Screen>
   );
 }

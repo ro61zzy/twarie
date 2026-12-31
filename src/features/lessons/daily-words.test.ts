@@ -24,4 +24,9 @@ describe('getTodaysWords', () => {
     const all = Object.fromEntries(words.map(({ id }) => [id, '2027-01-04']));
     expect(getTodaysWords(words, all, '2027-01-05')).toEqual([]);
   });
+
+  it('follows the number of words the learner chose', () => {
+    expect(getTodaysWords(words, {}, '2027-01-05', 3)).toHaveLength(3);
+    expect(getTodaysWords(words, {}, '2027-01-05', 10)).toHaveLength(10);
+  });
 });
