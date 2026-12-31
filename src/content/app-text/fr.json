@@ -55,5 +55,13 @@
   "checkLine": "Je l'ai dit, montrez-moi",
   "nextLine": "Ligne suivante",
   "sceneFinished": "Vous venez d'avoir une vraie conversation !",
-  "changeRole": "Jouer un autre rôle"
+  "changeRole": "Jouer un autre rôle",
+  "resources": "Autres ressources",
+  "resourcesIntro": "De bons endroits pour apprendre en dehors de Twarie. Ces liens quittent l'application, et chaque site a ses propres règles sur la vie privée, les comptes et la publicité.",
+  "resourceLessons": "Des leçons, étape par étape",
+  "resourceListening": "De l'écoute",
+  "resourceDictionary": "Un dictionnaire",
+  "explainedIn": "Expliqué en : {languages}",
+  "explainedInMany": "Expliqué en plusieurs langues",
+  "openSite": "Ouvrir le site"
 }

@@ -55,5 +55,13 @@
   "checkLine": "I said it, show me",
   "nextLine": "Next line",
   "sceneFinished": "You just had a whole conversation!",
-  "changeRole": "Play someone else"
+  "changeRole": "Play someone else",
+  "resources": "More resources",
+  "resourcesIntro": "Good places to learn beyond Twarie. These links leave the app, and each site has its own rules on privacy, accounts and ads.",
+  "resourceLessons": "Lessons, step by step",
+  "resourceListening": "Listening",
+  "resourceDictionary": "A dictionary",
+  "explainedIn": "Explained in: {languages}",
+  "explainedInMany": "Explained in many languages",
+  "openSite": "Open the site"
 }

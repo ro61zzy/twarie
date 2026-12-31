@@ -55,5 +55,13 @@
   "checkLine": "Nimesema, nionyeshe",
   "nextLine": "Mstari unaofuata",
   "sceneFinished": "Umefanya mazungumzo kamili!",
-  "changeRole": "Igiza mtu mwingine"
+  "changeRole": "Igiza mtu mwingine",
+  "resources": "Nyenzo zaidi",
+  "resourcesIntro": "Mahali pazuri pa kujifunza zaidi ya Twarie. Viungo hivi vinakutoa kwenye programu, na kila tovuti ina kanuni zake kuhusu faragha, akaunti na matangazo.",
+  "resourceLessons": "Masomo, hatua kwa hatua",
+  "resourceListening": "Kusikiliza",
+  "resourceDictionary": "Kamusi",
+  "explainedIn": "Inaelezwa kwa: {languages}",
+  "explainedInMany": "Inaelezwa kwa lugha nyingi",
+  "openSite": "Fungua tovuti"
 }
