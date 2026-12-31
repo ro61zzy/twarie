@@ -1,0 +1,122 @@
+{
+  "bonjour": {
+    "meaning": "你好",
+    "translation": "大家好！"
+  },
+  "merci": {
+    "meaning": "谢谢",
+    "translation": "我很好，谢谢。"
+  },
+  "oui": {
+    "meaning": "是，对",
+    "translation": "是的，麻烦您。"
+  },
+  "non": {
+    "meaning": "不",
+    "translation": "不，一点也不！"
+  },
+  "au-revoir": {
+    "meaning": "再见",
+    "translation": "再见，我的朋友。"
+  },
+  "s-il-vous-plait": {
+    "meaning": "请",
+    "translation": "请注意！"
+  },
+  "pardon": {
+    "meaning": "对不起，借过",
+    "translation": "对不起，你是谁？"
+  },
+  "bien": {
+    "meaning": "好（地）",
+    "translation": "我现在很好。"
+  },
+  "ca-va": {
+    "meaning": "我很好；你好吗？",
+    "translation": "你好，你好吗？"
+  },
+  "et": {
+    "meaning": "和",
+    "translation": "是和不是。"
+  },
+  "je": {
+    "meaning": "我",
+    "translation": "我和您在一起。"
+  },
+  "un-une": {
+    "meaning": "一个",
+    "translation": "这是一张桌子。"
+  },
+  "vous": {
+    "meaning": "您，你们",
+    "translation": "这是给您的。"
+  },
+  "ne-pas": {
+    "meaning": "不",
+    "translation": "我不能。"
+  },
+  "quoi": {
+    "meaning": "什么",
+    "translation": "这是什么？"
+  },
+  "l-eau": {
+    "meaning": "水",
+    "translation": "这是水。"
+  },
+  "le-pain": {
+    "meaning": "面包",
+    "translation": "我在吃面包。"
+  },
+  "le-cafe": {
+    "meaning": "咖啡",
+    "translation": "我喜欢咖啡。"
+  },
+  "pouvoir": {
+    "meaning": "能，可以",
+    "translation": "我能做到。"
+  },
+  "parler": {
+    "meaning": "说，谈",
+    "translation": "我需要和您谈谈。"
+  },
+  "comment": {
+    "meaning": "怎么",
+    "translation": "你怎么知道这个？"
+  },
+  "combien": {
+    "meaning": "多少",
+    "translation": "我该付您多少钱？"
+  },
+  "bon": {
+    "meaning": "好，好吃",
+    "translation": "这个很好吃。"
+  },
+  "savoir": {
+    "meaning": "知道",
+    "translation": "我不知道。"
+  },
+  "comprendre": {
+    "meaning": "明白",
+    "translation": "我不明白。"
+  },
+  "ici": {
+    "meaning": "这里",
+    "translation": "我是本地人。"
+  },
+  "tres": {
+    "meaning": "很，非常",
+    "translation": "我很好。"
+  },
+  "beaucoup": {
+    "meaning": "很多，非常",
+    "translation": "非常感谢你做的一切。"
+  },
+  "un-peu": {
+    "meaning": "一点",
+    "translation": "这有一点帮助。"
+  },
+  "mais": {
+    "meaning": "但是",
+    "translation": "可是您是谁？"
+  }
+}

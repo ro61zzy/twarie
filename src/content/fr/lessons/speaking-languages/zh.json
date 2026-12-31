@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "您会说英语吗？",
+  "setting": "你在找火车，需要帮助，于是走到机场的问询处。纳迪娅在那里工作。",
+  "scene": {
+    "1": "您好，女士。您会说英语吗？",
+    "2": "不会，抱歉。不过我可以慢慢说！",
+    "3": "谢谢！我会说一点法语。",
+    "4": "您说得很好！",
+    "5": "谢谢，您真客气。我在学习。",
+    "6": "您会说英语吗？",
+    "7": "会，我说英语和斯瓦希里语。"
+  },
+  "phrases": {
+    "vous-parlez-anglais": { "meaning": "您会说英语吗？", "note": "先说“bonjour”，别人会更愿意帮忙。想问中文，就说“Vous parlez chinois ?”" },
+    "desolee": { "meaning": "抱歉。", "note": "女士写“désolée”，男士写“désolé”，发音一样。" },
+    "je-parle-un-peu-francais": { "meaning": "我会说一点法语。" },
+    "j-apprends": { "meaning": "我在学习。", "note": "听到这句话，别人常常会放慢速度。" },
+    "c-est-gentil": { "meaning": "您真客气。" },
+    "je-parle-swahili": { "meaning": "我说斯瓦希里语。", "note": "说中文的人可以说“Je parle chinois.”" }
+  },
+  "pattern": {
+    "title": "我说，您说",
+    "explanation": "中文的“说”永远不变，法语动词的结尾要随人称变化：“je parle”，但是“vous parlez”。词尾的“-e”不发音，“-ez”的发音接近拼音 ei。很多动词都这样变化。",
+    "examples": { "1": "我说法语。", "2": "您会说法语吗？", "3": "我说斯瓦希里语。", "4": "您会说斯瓦希里语吗？" }
+  },
+  "practice": {
+    "3": "我会说一点法语。",
+    "4": "您会说英语吗？",
+    "5": "我说斯瓦希里语。"
+  },
+  "mission": "大声说出你会的语言，以“Je parle…”开头，最后加上“et un peu français”。现在这已经是真的了。"
+}

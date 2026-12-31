@@ -45,5 +45,7 @@
   "iSaidIt": "I said it",
   "right": "Right!",
   "tryAgain": "Not quite. Try again.",
-  "undo": "Undo"
+  "undo": "Undo",
+  "chooseMeaning": "Choose the meaning",
+  "noVoice": "Your device has no voice for this language. You can read everything, but not hear it here yet."
 }

@@ -5,4 +5,5 @@ export const languageNames: Record<string, string> = {
   fr: 'Français',
   it: 'Italiano',
   sw: 'Kiswahili',
+  zh: '中文',
 };

@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "before-you-go": "出发之前",
+    "settling-in": "安顿下来",
+    "living-there": "在当地生活",
+    "feeling-at-home": "像家一样"
+  },
+  "chapters": {
+    "first-words": { "title": "第一句话", "summary": "问候别人，讲礼貌，听不懂时说出来。" },
+    "finding-your-way": { "title": "找路", "summary": "从机场到你的新家。" },
+    "money-and-time": { "title": "数字、钱和时间", "summary": "价格、付款和营业时间。" },
+    "food": { "title": "食物", "summary": "面包店、市场和咖啡馆。" },
+    "introducing-yourself": { "title": "自我介绍", "summary": "你的名字、来自哪里、做什么工作。" },
+    "home": { "title": "家", "summary": "房租、钥匙、邻居和坏掉的东西。" },
+    "paperwork": { "title": "办手续", "summary": "银行、电话卡、预约和表格。" },
+    "health": { "title": "健康", "summary": "药店、医生和紧急情况。" },
+    "work": { "title": "工作和学习", "summary": "同事、邮件和请人帮忙。" },
+    "friends": { "title": "朋友", "summary": "邀请、计划和闲聊。" },
+    "stories": { "title": "讲故事", "summary": "发生了什么，接下来要做什么。" },
+    "opinions": { "title": "观点", "summary": "同意、反对、开玩笑，听懂快速的法语。" }
+  }
+}
