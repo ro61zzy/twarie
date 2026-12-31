@@ -1,0 +1,122 @@
+{
+  "bonjour": {
+    "meaning": "hujambo, habari",
+    "translation": "Hamjambo nyote!"
+  },
+  "merci": {
+    "meaning": "asante",
+    "translation": "Niko salama, asante."
+  },
+  "oui": {
+    "meaning": "ndiyo",
+    "translation": "Ndiyo, tafadhali."
+  },
+  "non": {
+    "meaning": "hapana",
+    "translation": "Hapana, hata kidogo!"
+  },
+  "au-revoir": {
+    "meaning": "kwaheri",
+    "translation": "Kwaheri, rafiki yangu."
+  },
+  "s-il-vous-plait": {
+    "meaning": "tafadhali",
+    "translation": "Tahadhari, tafadhali!"
+  },
+  "pardon": {
+    "meaning": "samahani",
+    "translation": "Samahani, wewe ni nani?"
+  },
+  "bien": {
+    "meaning": "vizuri",
+    "translation": "Niko salama sasa."
+  },
+  "ca-va": {
+    "meaning": "niko salama, mambo vipi?",
+    "translation": "Hujambo, habari yako?"
+  },
+  "et": {
+    "meaning": "na",
+    "translation": "Ndiyo na hapana."
+  },
+  "je": {
+    "meaning": "mimi, ni-",
+    "translation": "Niko pamoja nawe."
+  },
+  "un-une": {
+    "meaning": "moja (kitu chochote)",
+    "translation": "Hii ni meza."
+  },
+  "vous": {
+    "meaning": "wewe (kwa heshima), nyinyi",
+    "translation": "Ni yako."
+  },
+  "ne-pas": {
+    "meaning": "si-, ha- (kukanusha)",
+    "translation": "Siwezi."
+  },
+  "quoi": {
+    "meaning": "nini",
+    "translation": "Hii ni nini?"
+  },
+  "l-eau": {
+    "meaning": "maji",
+    "translation": "Haya hapa maji."
+  },
+  "le-pain": {
+    "meaning": "mkate",
+    "translation": "Ninakula mkate."
+  },
+  "le-cafe": {
+    "meaning": "kahawa",
+    "translation": "Ninapenda kahawa."
+  },
+  "pouvoir": {
+    "meaning": "kuweza",
+    "translation": "Ninaweza kuifanya."
+  },
+  "parler": {
+    "meaning": "kuzungumza",
+    "translation": "Ninahitaji kuzungumza nawe."
+  },
+  "comment": {
+    "meaning": "vipi, jinsi gani",
+    "translation": "Umejuaje hilo?"
+  },
+  "combien": {
+    "meaning": "kiasi gani, ngapi",
+    "translation": "Unanidai kiasi gani?"
+  },
+  "bon": {
+    "meaning": "nzuri, tamu",
+    "translation": "Ni tamu sana."
+  },
+  "savoir": {
+    "meaning": "kujua",
+    "translation": "Sijui."
+  },
+  "comprendre": {
+    "meaning": "kuelewa",
+    "translation": "Sielewi."
+  },
+  "ici": {
+    "meaning": "hapa",
+    "translation": "Mimi ni wa hapa."
+  },
+  "tres": {
+    "meaning": "sana",
+    "translation": "Niko salama kabisa."
+  },
+  "beaucoup": {
+    "meaning": "sana, nyingi",
+    "translation": "Asante sana kwa kila kitu."
+  },
+  "un-peu": {
+    "meaning": "kidogo",
+    "translation": "Hiyo inasaidia kidogo."
+  },
+  "mais": {
+    "meaning": "lakini",
+    "translation": "Lakini wewe ni nani?"
+  }
+}

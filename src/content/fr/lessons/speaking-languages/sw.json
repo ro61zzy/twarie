@@ -1,0 +1,50 @@
+{
+  "draft": true,
+  "title": "Unazungumza Kiingereza?",
+  "setting": "Unahitaji msaada kupata treni yako, kwa hivyo unaenda kwenye dawati la maelezo katika uwanja wa ndege. Nadia anafanya kazi hapo.",
+  "scene": {
+    "1": "Hujambo, mama. Unazungumza Kiingereza?",
+    "2": "Hapana, samahani. Lakini ninaweza kuzungumza polepole!",
+    "3": "Asante! Ninazungumza Kifaransa kidogo.",
+    "4": "Unazungumza vizuri sana!",
+    "5": "Asante, wewe ni mkarimu. Ninajifunza.",
+    "6": "Na je, unazungumza Kiingereza?",
+    "7": "Ndiyo, ninazungumza Kiingereza na Kiswahili."
+  },
+  "phrases": {
+    "vous-parlez-anglais": {
+      "meaning": "Unazungumza Kiingereza?",
+      "note": "Anza na \"bonjour\". Watu watakuwa tayari zaidi kukusaidia."
+    },
+    "desolee": {
+      "meaning": "Samahani.",
+      "note": "Mwanamke huandika \"désolée\", mwanamume huandika \"désolé\". Matamshi ni yale yale."
+    },
+    "je-parle-un-peu-francais": { "meaning": "Ninazungumza Kifaransa kidogo." },
+    "j-apprends": {
+      "meaning": "Ninajifunza.",
+      "note": "Mara nyingi watu hupunguza kasi wakisikia hivi."
+    },
+    "c-est-gentil": {
+      "meaning": "Wewe ni mkarimu.",
+      "note": "Neno kwa neno: \"ni ukarimu\". Itumie mtu akikusifu au akikusaidia."
+    },
+    "je-parle-swahili": { "meaning": "Ninazungumza Kiswahili." }
+  },
+  "pattern": {
+    "title": "Ninazungumza, unazungumza",
+    "explanation": "Kwa Kiswahili, mwanzo wa kitenzi huonyesha mtu: \"ninazungumza\", \"unazungumza\". Kwa Kifaransa, mtu ni neno la pekee, na mwisho wa kitenzi hubadilika: \"je parle\", lakini \"vous parlez\". Herufi \"-e\" ya mwisho haitamkwi, na \"-ez\" hutamkwa karibu na \"e\" ya Kiswahili.",
+    "examples": {
+      "1": "Ninazungumza Kifaransa.",
+      "2": "Unazungumza Kifaransa?",
+      "3": "Ninazungumza Kiswahili.",
+      "4": "Unazungumza Kiswahili?"
+    }
+  },
+  "practice": {
+    "3": "Ninazungumza Kifaransa kidogo.",
+    "4": "Unazungumza Kiingereza?",
+    "5": "Ninazungumza Kiswahili."
+  },
+  "mission": "Taja kwa sauti lugha unazozungumza, ukianza na \"Je parle…\". Malizia na \"et un peu français\". Sasa ni kweli."
+}

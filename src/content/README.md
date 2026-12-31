@@ -27,3 +27,4 @@ Keep `"draft": true` until a fluent speaker has checked the file. Lessons must b
 Example sentences and their translations come from [Tatoeba](https://tatoeba.org) and are used
 under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Each one keeps its author's
 username and its number: sentence 466762 is at `https://tatoeba.org/sentences/show/466762`.
+The Swahili translations of these sentences (`fr/words/sw.json`) were made for Twarie.

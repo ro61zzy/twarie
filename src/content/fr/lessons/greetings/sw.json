@@ -1,0 +1,53 @@
+{
+  "draft": true,
+  "title": "Kusalimiana",
+  "setting": "Uko kwenye ndege kutoka Nairobi kwenda Paris. Unaketi na kumsalimia mwanamke aliye karibu nawe. Saa kadhaa baadaye, mnatua na kuagana.",
+  "scene": {
+    "1": "Hujambo, mama.",
+    "2": "Hujambo! Habari yako?",
+    "3": "Nzuri sana, asante. Na wewe?",
+    "4": "Niko salama, asante.",
+    "5": "Kwaheri! Uwe na siku njema!",
+    "6": "Asante, kwaheri!"
+  },
+  "phrases": {
+    "bonjour": {
+      "meaning": "Hujambo",
+      "note": "Anza nayo kila mara, kwa kila mtu: wauzaji, madereva wa basi, majirani. Ufaransa, kuuliza swali bila kusalimia kunaweza kuonekana kama kukosa adabu."
+    },
+    "vous-allez-bien": {
+      "meaning": "Habari yako?",
+      "note": "Ni ya heshima. Itumie kwa watu usiowajua."
+    },
+    "ca-va": {
+      "meaning": "Mambo vipi?",
+      "note": "Ni ya kirafiki. Jibu linaweza kuwa maneno yale yale: \"Ça va.\""
+    },
+    "tres-bien-merci": { "meaning": "Nzuri sana, asante." },
+    "et-vous": {
+      "meaning": "Na wewe?",
+      "note": "Kwa rafiki, sema \"Et toi ?\""
+    },
+    "au-revoir": { "meaning": "Kwaheri" },
+    "bonne-journee": {
+      "meaning": "Uwe na siku njema!",
+      "note": "Iseme unapoondoka, si unapofika."
+    }
+  },
+  "pattern": {
+    "title": "Uliza kwa sauti yako",
+    "explanation": "Katika Kifaransa cha kila siku, unaweza kugeuza sentensi kuwa swali kwa kupandisha sauti mwishoni. Maneno hayabadiliki, kama \"Umefika.\" na \"Umefika?\" kwa Kiswahili.",
+    "examples": {
+      "1": "Niko salama.",
+      "2": "Mambo vipi?",
+      "3": "Uko salama.",
+      "4": "Uko salama?"
+    }
+  },
+  "practice": {
+    "3": "Ndiyo, nzuri sana, asante.",
+    "4": "Habari yako?",
+    "5": "Nzuri sana, asante. Na wewe?"
+  },
+  "mission": "Leo, wasalimie watu watatu kwa \"bonjour\", kisha sema \"bonne journée\" mnapoagana. Kama hakuna anayezungumza Kifaransa karibu nawe, jiambie kwenye kioo au mfundishe rafiki."
+}

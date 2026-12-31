@@ -1,0 +1,52 @@
+{
+  "draft": true,
+  "title": "Sielewi",
+  "setting": "Umefika Paris. Kwenye ukaguzi wa pasipoti, afisa anakuuliza swali, lakini anaongea haraka sana.",
+  "scene": {
+    "1": "Hujambo. Pasipoti yako, tafadhali.",
+    "2": "Hujambo. Hii hapa.",
+    "3": "Utakaa kwa muda gani?",
+    "4": "Samahani, sielewi. Unaweza kurudia?",
+    "5": "Utakaa Ufaransa kwa muda gani?",
+    "6": "Polepole zaidi, tafadhali.",
+    "7": "Ufaransa… muda gani?",
+    "8": "Aa! Mwaka mmoja.",
+    "9": "Asante. Karibu Ufaransa!"
+  },
+  "phrases": {
+    "je-ne-comprends-pas": {
+      "meaning": "Sielewi.",
+      "note": "Hakuna anayekasirika ukisema hivi. Ni bora kuliko kuitikia tu na kubahatisha."
+    },
+    "vous-pouvez-repeter": { "meaning": "Unaweza kurudia?" },
+    "plus-lentement": {
+      "meaning": "Polepole zaidi, tafadhali.",
+      "note": "Mara nyingi watu huanza kuongea haraka tena. Waombe tu mara nyingine."
+    },
+    "combien-de-temps": {
+      "meaning": "Muda gani?",
+      "note": "Neno kwa neno: \"muda kiasi gani\"."
+    },
+    "un-an": { "meaning": "Mwaka mmoja." },
+    "bienvenue": {
+      "meaning": "Karibu!",
+      "note": "Ni ya kumkaribisha mgeni tu. Kujibu \"asante\", sema \"je vous en prie\"."
+    }
+  },
+  "pattern": {
+    "title": "Kukanusha kwa ne … pas",
+    "explanation": "Kwa Kiswahili, \"ninaelewa\" hubadilika kuwa \"sielewi\". Kwa Kifaransa, weka \"ne\" kabla ya kitenzi na \"pas\" baada yake. Watu wakiongea haraka, \"ne\" mara nyingi hupotea, kwa hivyo sikiliza \"pas\".",
+    "examples": {
+      "1": "Ninaelewa.",
+      "2": "Sielewi.",
+      "3": "Ninajua.",
+      "4": "Sijui."
+    }
+  },
+  "practice": {
+    "3": "Sielewi.",
+    "4": "Sijui.",
+    "5": "Unaweza kurudia?"
+  },
+  "mission": "Cheza wimbo au video ya Kifaransa kwa dakika moja. Kila unapopotea, sema \"Je ne comprends pas\" kwa sauti. Kisha hesabu maneno uliyoyatambua."
+}

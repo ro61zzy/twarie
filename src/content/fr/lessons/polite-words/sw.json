@@ -1,0 +1,53 @@
+{
+  "draft": true,
+  "title": "Tafadhali na asante",
+  "setting": "Mko katikati ya safari ya ndege. Karim anapita akigawa vinywaji. Baadaye kidogo, unahitaji kumpita Claire ili unyooshe miguu.",
+  "scene": {
+    "1": "Hujambo! Kahawa?",
+    "2": "Hapana, asante. Maji, tafadhali.",
+    "3": "Haya, chukua.",
+    "4": "Asante sana!",
+    "5": "Karibu.",
+    "6": "Samahani, mama.",
+    "7": "Hakuna shida."
+  },
+  "phrases": {
+    "un-cafe": {
+      "meaning": "Kahawa moja, tafadhali.",
+      "note": "Kwa rafiki, sema \"s'il te plaît\"."
+    },
+    "non-merci": {
+      "meaning": "Hapana, asante.",
+      "note": "\"Merci\" peke yake, ukitikisa kichwa, inaweza pia kumaanisha hapana. Ukitaka kitu, sema \"oui\"."
+    },
+    "voila": {
+      "meaning": "Haya, chukua.",
+      "note": "Utalisikia neno hili kila siku. Linaweza pia kumaanisha \"ndivyo hivyo\"."
+    },
+    "merci-beaucoup": { "meaning": "Asante sana!" },
+    "je-vous-en-prie": {
+      "meaning": "Karibu.",
+      "note": "Ni jibu la heshima kwa \"asante\". Marafiki husema \"de rien\"."
+    },
+    "pardon": {
+      "meaning": "Samahani.",
+      "note": "Itumie unapotaka kupita, au ukimgonga mtu kwa bahati mbaya."
+    },
+    "pas-de-probleme": { "meaning": "Hakuna shida." }
+  },
+  "pattern": {
+    "title": "Taja kitu, kisha sema tafadhali",
+    "explanation": "Huhitaji sentensi nzima ili kuomba kitu. Taja unachotaka, kisha sema \"s'il vous plaît\". Inafaa kwenye mikahawa, maduka na hoteli.",
+    "examples": {
+      "1": "Kahawa moja, tafadhali.",
+      "2": "Maji, tafadhali.",
+      "3": "Bili, tafadhali."
+    }
+  },
+  "practice": {
+    "3": "Maji, tafadhali.",
+    "4": "Asante sana!",
+    "5": "Kahawa moja, tafadhali."
+  },
+  "mission": "Ukitaka kinywaji tena, kiombe kwanza kwa Kifaransa, hata kama uko peke yako jikoni: \"De l'eau, s'il vous plaît.\""
+}

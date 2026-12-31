@@ -1,0 +1,51 @@
+{
+  "draft": true,
+  "title": "Hii inaitwaje?",
+  "setting": "Treni yako inaondoka baada ya dakika ishirini na una njaa. Kwenye mkahawa wa uwanja wa ndege, unaonyesha kwa kidole vitu usivyojua majina yake. Hugo anahudumia wateja.",
+  "scene": {
+    "1": "Hujambo, bwana. Hii ni nini?",
+    "2": "Ni \"pain au chocolat\", mkate mtamu wenye chokoleti.",
+    "3": "Ni tamu?",
+    "4": "Ndiyo, ni tamu sana!",
+    "5": "Na hii, inaitwaje?",
+    "6": "Ni \"croissant\".",
+    "7": "\"Croissant\" moja na kahawa moja, tafadhali.",
+    "8": "Haya, chukua. Uwe na siku njema!"
+  },
+  "phrases": {
+    "c-est-quoi": {
+      "meaning": "Hii ni nini?",
+      "note": "Onyesha kwa kidole na uulize. Kila jibu litakufunza neno jipya."
+    },
+    "comment-ca-s-appelle": { "meaning": "Inaitwaje?" },
+    "comment-on-dit": {
+      "meaning": "Hii inasemwaje kwa Kifaransa?",
+      "note": "Unaweza pia kuweka neno unalolijua katikati: \"Comment on dit … en français ?\""
+    },
+    "c-est-bon": {
+      "meaning": "Ni tamu?",
+      "note": "Watu pia husema \"C'est bon\" wakimaanisha \"ni sawa\" au \"tayari\"."
+    },
+    "c-est-tres-bon": { "meaning": "Ni tamu sana!" },
+    "bonjour-monsieur": {
+      "meaning": "Hujambo, bwana.",
+      "note": "\"Monsieur\" kwa mwanamume, \"madame\" kwa mwanamke. Ni heshima ya kawaida kwa mtu usiyemjua."
+    }
+  },
+  "pattern": {
+    "title": "Neno moja dogo: c'est",
+    "explanation": "\"C'est\" ni kama \"ni\" kwa Kiswahili. Ongeza kitu, sifa au mahali, na una sentensi kamili.",
+    "examples": {
+      "1": "Ni kahawa.",
+      "2": "Ni nzuri.",
+      "3": "Ni hapa.",
+      "4": "Ni nini?"
+    }
+  },
+  "practice": {
+    "3": "Hii inasemwaje kwa Kifaransa?",
+    "4": "Hii ni nini?",
+    "5": "Ndiyo, ni tamu sana!"
+  },
+  "mission": "Onyesha vitu vitano vilivyo karibu nawe na uulize \"C'est quoi, ça ?\" Tafuta majina usiyoyajua, kisha sema \"C'est un…\" au \"C'est une…\" kwa kila kimoja."
+}
