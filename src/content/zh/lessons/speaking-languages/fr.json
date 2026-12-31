@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Vous parlez anglais ?",
+  "setting": "Vous êtes Wanjiru, à la réception d'une maison d'hôtes. Mei vient vous demander quelque chose.",
+  "scene": {
+    "1": "Bonjour. Vous parlez anglais ?",
+    "2": "Non, désolée. Je parle chinois.",
+    "3": "Je parle un peu chinois.",
+    "4": "Vous parlez très bien !",
+    "5": "Merci. J'apprends.",
+    "6": "D'où venez-vous ?",
+    "7": "Je viens du Kenya."
+  },
+  "phrases": {
+    "do-you-speak-english": { "meaning": "Vous parlez anglais ?", "note": "« Huì » veut dire savoir faire une chose apprise." },
+    "i-speak-a-little": { "meaning": "Je parle un peu chinois." },
+    "im-learning": { "meaning": "J'apprends." },
+    "you-speak-well": { "meaning": "Vous parlez très bien !" },
+    "where-from": { "meaning": "D'où venez-vous ?" },
+    "im-from": { "meaning": "Je viens du Kenya.", "note": "Vous venez du Cameroun ? Dites « Wǒ láizì Kāmàilóng »." }
+  },
+  "pattern": {
+    "title": "Poser une question avec ma",
+    "explanation": "Dites la phrase, puis ajoutez « ma » à la fin. C'est comme « est-ce que », mais à la fin. Rien d'autre ne bouge.",
+    "examples": { "1": "Vous parlez chinois.", "2": "Vous parlez chinois ?", "3": "Vous comprenez.", "4": "Vous comprenez ?" }
+  },
+  "practice": {
+    "3": "Je parle un peu chinois.",
+    "4": "Vous parlez anglais ?",
+    "5": "D'où venez-vous ?"
+  },
+  "mission": "Dites à voix haute d'où vous venez et quelles langues vous parlez, dans votre nouvelle langue."
+}

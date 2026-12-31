@@ -1,0 +1,38 @@
+{
+  "draft": true,
+  "title": "I don't understand",
+  "setting": "You are an immigration officer at the airport in Nairobi. Mei is next in line, and her Chinese is easier than her English today.",
+  "scene": {
+    "1": "Hello. Your passport, please.",
+    "2": "Here it is.",
+    "3": "How long will you stay?",
+    "4": "Sorry, I don't understand. Can you say that again?",
+    "5": "How many days?",
+    "6": "Please speak slowly.",
+    "7": "How… many… days?",
+    "8": "Ah! One year.",
+    "9": "Thank you. Welcome!"
+  },
+  "phrases": {
+    "i-dont-understand": {
+      "meaning": "I don't understand.",
+      "note": "You will also hear \"tīng bu dǒng\": I hear you, but I don't understand."
+    },
+    "say-that-again": { "meaning": "Can you say that again?", "note": "Ask as often as you need. Tones are easier the second time." },
+    "speak-slowly": { "meaning": "Please speak slowly." },
+    "how-long": { "meaning": "How long?" },
+    "one-year": { "meaning": "One year." },
+    "here-it-is": { "meaning": "Here it is." }
+  },
+  "pattern": {
+    "title": "Say no with bù",
+    "explanation": "Put \"bù\" in front of the verb. That's all: the verb never changes, for anyone.",
+    "examples": { "1": "I understand.", "2": "I don't understand.", "3": "I know.", "4": "I don't know." }
+  },
+  "practice": {
+    "3": "Please speak slowly.",
+    "4": "Sorry, I don't understand.",
+    "5": "How many days?"
+  },
+  "mission": "Play a Chinese song or video for one minute. Each time you get lost, say \"Wǒ bù míngbai\". Then try to hum the melody of one sentence."
+}

@@ -1,0 +1,70 @@
+{
+  "id": "polite-words",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Achieng", "text": "欢迎！茶还是咖啡？", "reading": "Huānyíng! Chá háishi kāfēi?" },
+    { "id": "2", "speaker": "Wei", "text": "请给我茶。", "reading": "Qǐng gěi wǒ chá." },
+    { "id": "3", "speaker": "Achieng", "text": "加牛奶吗？", "reading": "Jiā niúnǎi ma?" },
+    { "id": "4", "speaker": "Wei", "text": "不用，谢谢。", "reading": "Bú yòng, xièxie." },
+    { "id": "5", "speaker": "Achieng", "text": "给你。", "reading": "Gěi nǐ." },
+    { "id": "6", "speaker": "Wei", "text": "非常感谢！", "reading": "Fēicháng gǎnxiè!" },
+    { "id": "7", "speaker": "Achieng", "text": "不客气。", "reading": "Bú kèqi." },
+    { "id": "8", "speaker": "Wei", "text": "打扰一下，请结账。", "reading": "Dǎrǎo yíxià, qǐng jiézhàng." }
+  ],
+  "phrases": [
+    { "id": "tea-please", "text": "请给我茶。", "reading": "Qǐng gěi wǒ chá." },
+    { "id": "no-thank-you", "text": "不用，谢谢。", "reading": "Bú yòng, xièxie." },
+    { "id": "here-you-are", "text": "给你。", "reading": "Gěi nǐ." },
+    { "id": "thank-you-very-much", "text": "非常感谢！", "reading": "Fēicháng gǎnxiè!" },
+    { "id": "you-are-welcome", "text": "不客气。", "reading": "Bú kèqi." },
+    { "id": "excuse-me", "text": "打扰一下。", "reading": "Dǎrǎo yíxià." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "请给我茶。", "reading": "Qǐng gěi wǒ chá." },
+    { "id": "2", "text": "请给我水。", "reading": "Qǐng gěi wǒ shuǐ." },
+    { "id": "3", "text": "请给我咖啡。", "reading": "Qǐng gěi wǒ kāfēi." }
+  ],
+  "practice": [
+    {
+      "id": "1",
+      "type": "listen",
+      "phrase": "you-are-welcome",
+      "options": ["excuse-me", "here-you-are", "you-are-welcome"]
+    },
+    {
+      "id": "2",
+      "type": "listen",
+      "phrase": "no-thank-you",
+      "options": ["no-thank-you", "thank-you-very-much", "tea-please"]
+    },
+    { "id": "3", "type": "order", "words": ["打扰一下，", "请", "结账。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "非常___！",
+      "reading": "Fēicháng ___!",
+      "answer": "感谢",
+      "options": ["咖啡", "感谢", "牛奶"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "___给我茶。",
+      "reading": "___ gěi wǒ chá.",
+      "answer": "请",
+      "options": ["请", "不", "和"]
+    },
+    { "id": "6", "type": "say", "phrase": "tea-please" }
+  ],
+  "readings": {
+    "打扰一下，": "dǎrǎo yíxià,",
+    "请": "qǐng",
+    "结账。": "jiézhàng.",
+    "咖啡": "kāfēi",
+    "感谢": "gǎnxiè",
+    "牛奶": "niúnǎi",
+    "不": "bù",
+    "和": "hé"
+  },
+  "words": ["tea", "coffee", "milk", "water", "please", "no", "and"]
+}

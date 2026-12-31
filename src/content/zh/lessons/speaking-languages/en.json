@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Do you speak English?",
+  "setting": "You are Wanjiru, at the front desk of a guesthouse. Mei comes to ask you something.",
+  "scene": {
+    "1": "Hello. Do you speak English?",
+    "2": "No, sorry. I speak Chinese.",
+    "3": "I speak a little Chinese.",
+    "4": "You speak very well!",
+    "5": "Thank you. I'm learning.",
+    "6": "Where are you from?",
+    "7": "I'm from Kenya."
+  },
+  "phrases": {
+    "do-you-speak-english": { "meaning": "Do you speak English?", "note": "\"Huì\" means can, for things you have learned to do." },
+    "i-speak-a-little": { "meaning": "I speak a little Chinese." },
+    "im-learning": { "meaning": "I'm learning." },
+    "you-speak-well": { "meaning": "You speak very well!" },
+    "where-from": { "meaning": "Where are you from?" },
+    "im-from": { "meaning": "I'm from Kenya.", "note": "From Cameroon? Say \"Wǒ láizì Kāmàilóng\"." }
+  },
+  "pattern": {
+    "title": "Turn it into a question with ma",
+    "explanation": "Say the sentence, then add \"ma\" at the end. Nothing else moves. \"Ma\" here is light and has no tone.",
+    "examples": { "1": "You speak Chinese.", "2": "Do you speak Chinese?", "3": "You understand.", "4": "Do you understand?" }
+  },
+  "practice": {
+    "3": "I speak a little Chinese.",
+    "4": "Do you speak English?",
+    "5": "Where are you from?"
+  },
+  "mission": "Introduce yourself aloud in Chinese: where you are from, and that you are learning. Do it twice, the second time without looking."
+}

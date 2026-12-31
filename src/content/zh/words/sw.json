@@ -1,0 +1,138 @@
+{
+  "hello": {
+    "meaning": "hujambo",
+    "translation": "Hujambo, rafiki yangu!"
+  },
+  "fine": {
+    "meaning": "nzuri sana, salama",
+    "translation": "Niko salama, asante."
+  },
+  "thank-you": {
+    "meaning": "asante",
+    "translation": "Asante kwa msaada wako."
+  },
+  "welcome": {
+    "meaning": "karibu",
+    "translation": "Karibu nyumbani kwetu."
+  },
+  "goodbye": {
+    "meaning": "kwaheri",
+    "translation": "Kwaheri, tutaonana kesho."
+  },
+  "day": {
+    "meaning": "leo",
+    "translation": "Leo ni siku nzuri."
+  },
+  "well": {
+    "meaning": "nzuri, vizuri",
+    "translation": "Nimelala vizuri."
+  },
+  "tea": {
+    "meaning": "chai",
+    "translation": "Ninakunywa chai kila asubuhi."
+  },
+  "coffee": {
+    "meaning": "kahawa",
+    "translation": "Kahawa hii ni moto."
+  },
+  "milk": {
+    "meaning": "maziwa",
+    "translation": "Maziwa ni baridi."
+  },
+  "water": {
+    "meaning": "maji",
+    "translation": "Ninataka maji."
+  },
+  "please": {
+    "meaning": "tafadhali",
+    "translation": "Subiri hapa, tafadhali."
+  },
+  "no": {
+    "meaning": "hapana, si",
+    "translation": "Hapana, si leo."
+  },
+  "and": {
+    "meaning": "na",
+    "translation": "Chai na maziwa."
+  },
+  "sorry": {
+    "meaning": "samahani",
+    "translation": "Samahani, nimechelewa."
+  },
+  "understand": {
+    "meaning": "kuelewa",
+    "translation": "Sasa ninaelewa."
+  },
+  "slowly": {
+    "meaning": "polepole",
+    "translation": "Endesha polepole, tafadhali."
+  },
+  "how-many": {
+    "meaning": "ngapi, kiasi gani",
+    "translation": "Watu ngapi?"
+  },
+  "one": {
+    "meaning": "moja",
+    "translation": "Nina mtoto mmoja."
+  },
+  "year": {
+    "meaning": "mwaka",
+    "translation": "Mwaka mmoja una miezi kumi na miwili."
+  },
+  "know": {
+    "meaning": "kujua",
+    "translation": "Sijui."
+  },
+  "again": {
+    "meaning": "tena",
+    "translation": "Tafadhali jaribu tena."
+  },
+  "speak": {
+    "meaning": "kuzungumza",
+    "translation": "Tunazungumza lugha tatu."
+  },
+  "a-little": {
+    "meaning": "kidogo",
+    "translation": "Ninazungumza Kichina kidogo."
+  },
+  "learn": {
+    "meaning": "kujifunza",
+    "translation": "Ninataka kujifunza."
+  },
+  "where": {
+    "meaning": "wapi",
+    "translation": "Basi liko wapi?"
+  },
+  "very": {
+    "meaning": "sana",
+    "translation": "Chakula ni kizuri sana."
+  },
+  "what": {
+    "meaning": "nini",
+    "translation": "Unataka nini?"
+  },
+  "this": {
+    "meaning": "hii, huyu",
+    "translation": "Huyu ni rafiki yangu."
+  },
+  "yes": {
+    "meaning": "kuwa, ni; ndiyo",
+    "translation": "Ndiyo, niko tayari."
+  },
+  "sweet": {
+    "meaning": "-tamu",
+    "translation": "Chai ni tamu mno."
+  },
+  "how-much": {
+    "meaning": "bei gani",
+    "translation": "Tiketi ni bei gani?"
+  },
+  "mango": {
+    "meaning": "embe",
+    "translation": "Embe liko mezani."
+  },
+  "here": {
+    "meaning": "hapa",
+    "translation": "Ninaishi hapa."
+  }
+}

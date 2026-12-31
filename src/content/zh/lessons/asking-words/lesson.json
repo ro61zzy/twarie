@@ -1,0 +1,65 @@
+{
+  "id": "asking-words",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "你好。这是什么？", "reading": "Nǐ hǎo. Zhè shì shénme?" },
+    { "id": "2", "speaker": "Njeri", "text": "这是芒果。", "reading": "Zhè shì mángguǒ." },
+    { "id": "3", "speaker": "Mei", "text": "那这个呢？", "reading": "Nà zhège ne?" },
+    { "id": "4", "speaker": "Njeri", "text": "这是菠萝。", "reading": "Zhè shì bōluó." },
+    { "id": "5", "speaker": "Mei", "text": "甜吗？", "reading": "Tián ma?" },
+    { "id": "6", "speaker": "Njeri", "text": "甜，很甜！", "reading": "Tián, hěn tián!" },
+    { "id": "7", "speaker": "Mei", "text": "多少钱？", "reading": "Duōshao qián?" },
+    { "id": "8", "speaker": "Njeri", "text": "一百先令。", "reading": "Yìbǎi xiānlìng." },
+    { "id": "9", "speaker": "Mei", "text": "请给我一个芒果。", "reading": "Qǐng gěi wǒ yí gè mángguǒ." }
+  ],
+  "phrases": [
+    { "id": "what-is-this", "text": "这是什么？", "reading": "Zhè shì shénme?" },
+    { "id": "what-called", "text": "这个用中文怎么说？", "reading": "Zhège yòng Zhōngwén zěnme shuō?" },
+    { "id": "is-it-sweet", "text": "甜吗？", "reading": "Tián ma?" },
+    { "id": "very-sweet", "text": "甜，很甜！", "reading": "Tián, hěn tián!" },
+    { "id": "how-much", "text": "多少钱？", "reading": "Duōshao qián?" },
+    { "id": "one-mango", "text": "请给我一个芒果。", "reading": "Qǐng gěi wǒ yí gè mángguǒ." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "这是芒果。", "reading": "Zhè shì mángguǒ." },
+    { "id": "2", "text": "这是茶。", "reading": "Zhè shì chá." },
+    { "id": "3", "text": "这是什么？", "reading": "Zhè shì shénme?" },
+    { "id": "4", "text": "这个很甜。", "reading": "Zhège hěn tián." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "how-much", "options": ["how-much", "is-it-sweet", "what-is-this"] },
+    { "id": "2", "type": "listen", "phrase": "very-sweet", "options": ["one-mango", "what-called", "very-sweet"] },
+    { "id": "3", "type": "order", "words": ["这个", "用", "中文", "怎么", "说？"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "多少___？",
+      "reading": "Duōshao ___?",
+      "answer": "钱",
+      "options": ["钱", "甜", "是"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "请给我___个芒果。",
+      "reading": "Qǐng gěi wǒ ___ gè mángguǒ.",
+      "answer": "一",
+      "options": ["很", "一", "不"]
+    },
+    { "id": "6", "type": "say", "phrase": "what-is-this" }
+  ],
+  "readings": {
+    "这个": "zhège",
+    "用": "yòng",
+    "中文": "Zhōngwén",
+    "怎么": "zěnme",
+    "说？": "shuō?",
+    "钱": "qián",
+    "甜": "tián",
+    "是": "shì",
+    "很": "hěn",
+    "一": "yí",
+    "不": "bù"
+  },
+  "words": ["what", "this", "yes", "sweet", "how-much", "mango", "here"]
+}

@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Please and thank you",
+  "setting": "You are Achieng, and you run a small café in Nairobi. Wei, who works nearby, comes in for a drink.",
+  "scene": {
+    "1": "Welcome! Tea or coffee?",
+    "2": "Tea, please.",
+    "3": "With milk?",
+    "4": "No, thank you.",
+    "5": "Here you are.",
+    "6": "Thank you very much!",
+    "7": "You're welcome.",
+    "8": "Excuse me, the bill, please."
+  },
+  "phrases": {
+    "tea-please": { "meaning": "Tea, please." },
+    "no-thank-you": { "meaning": "No, thank you.", "note": "Word for word: \"no need, thanks\". A soft and polite no." },
+    "here-you-are": { "meaning": "Here you are." },
+    "thank-you-very-much": { "meaning": "Thank you very much!" },
+    "you-are-welcome": { "meaning": "You're welcome.", "note": "Word for word: \"don't be polite\"." },
+    "excuse-me": { "meaning": "Excuse me." }
+  },
+  "pattern": {
+    "title": "Ask with qǐng gěi wǒ",
+    "explanation": "\"Qǐng\" is please, \"gěi\" is give, \"wǒ\" is me. Put what you want at the end. Please comes first in Chinese, not last.",
+    "examples": { "1": "Please give me tea.", "2": "Please give me water.", "3": "Please give me coffee." }
+  },
+  "practice": {
+    "3": "Excuse me, the bill, please.",
+    "4": "Thank you very much!",
+    "5": "Tea, please."
+  },
+  "mission": "Make yourself a drink today and order it from yourself first: \"Qǐng gěi wǒ chá.\""
+}

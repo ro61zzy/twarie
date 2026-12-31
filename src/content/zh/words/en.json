@@ -1,0 +1,138 @@
+{
+  "hello": {
+    "meaning": "hello",
+    "translation": "Hello, my friend!"
+  },
+  "fine": {
+    "meaning": "very good, fine",
+    "translation": "I'm fine, thank you."
+  },
+  "thank-you": {
+    "meaning": "thank you",
+    "translation": "Thank you for your help."
+  },
+  "welcome": {
+    "meaning": "welcome",
+    "translation": "Welcome to our home."
+  },
+  "goodbye": {
+    "meaning": "goodbye",
+    "translation": "Goodbye, see you tomorrow."
+  },
+  "day": {
+    "meaning": "today",
+    "translation": "Today is a good day."
+  },
+  "well": {
+    "meaning": "good, well",
+    "translation": "I slept well."
+  },
+  "tea": {
+    "meaning": "tea",
+    "translation": "I drink tea every morning."
+  },
+  "coffee": {
+    "meaning": "coffee",
+    "translation": "This coffee is hot."
+  },
+  "milk": {
+    "meaning": "milk",
+    "translation": "The milk is cold."
+  },
+  "water": {
+    "meaning": "water",
+    "translation": "I want some water."
+  },
+  "please": {
+    "meaning": "please",
+    "translation": "Wait here, please."
+  },
+  "no": {
+    "meaning": "no, not",
+    "translation": "No, not today."
+  },
+  "and": {
+    "meaning": "and",
+    "translation": "Tea and milk."
+  },
+  "sorry": {
+    "meaning": "sorry, excuse me",
+    "translation": "Sorry, I am late."
+  },
+  "understand": {
+    "meaning": "to understand",
+    "translation": "Now I understand."
+  },
+  "slowly": {
+    "meaning": "slow, slowly",
+    "translation": "Drive slowly, please."
+  },
+  "how-many": {
+    "meaning": "how many, how much",
+    "translation": "How many people?"
+  },
+  "one": {
+    "meaning": "one",
+    "translation": "I have one child."
+  },
+  "year": {
+    "meaning": "year",
+    "translation": "One year has twelve months."
+  },
+  "know": {
+    "meaning": "to know (a fact)",
+    "translation": "I don't know."
+  },
+  "again": {
+    "meaning": "again",
+    "translation": "Please try again."
+  },
+  "speak": {
+    "meaning": "to speak",
+    "translation": "We speak three languages."
+  },
+  "a-little": {
+    "meaning": "a little",
+    "translation": "I speak a little Chinese."
+  },
+  "learn": {
+    "meaning": "to learn",
+    "translation": "I want to learn."
+  },
+  "where": {
+    "meaning": "where",
+    "translation": "Where is the bus?"
+  },
+  "very": {
+    "meaning": "very",
+    "translation": "The food is very good."
+  },
+  "what": {
+    "meaning": "what",
+    "translation": "What do you want?"
+  },
+  "this": {
+    "meaning": "this",
+    "translation": "This is my friend."
+  },
+  "yes": {
+    "meaning": "to be; yes",
+    "translation": "Yes, I am ready."
+  },
+  "sweet": {
+    "meaning": "sweet",
+    "translation": "The tea is too sweet."
+  },
+  "how-much": {
+    "meaning": "how much (money)",
+    "translation": "How much is the ticket?"
+  },
+  "mango": {
+    "meaning": "mango",
+    "translation": "The mango is on the table."
+  },
+  "here": {
+    "meaning": "here",
+    "translation": "I live here."
+  }
+}

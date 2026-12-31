@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Sielewi",
+  "setting": "Wewe ni afisa wa uhamiaji katika uwanja wa ndege wa Nairobi. Mei ndiye anayefuata kwenye foleni, na leo Kichina ni rahisi kwake kuliko Kiingereza.",
+  "scene": {
+    "1": "Habari. Pasipoti yako, tafadhali.",
+    "2": "Hii hapa.",
+    "3": "Utakaa kwa muda gani?",
+    "4": "Samahani, sielewi. Unaweza kurudia?",
+    "5": "Siku ngapi?",
+    "6": "Tafadhali sema polepole.",
+    "7": "Siku… ngapi?",
+    "8": "Aa! Mwaka mmoja.",
+    "9": "Asante. Karibu!"
+  },
+  "phrases": {
+    "i-dont-understand": { "meaning": "Sielewi.", "note": "Utasikia pia \"tīng bu dǒng\": nakusikia, lakini sielewi." },
+    "say-that-again": { "meaning": "Unaweza kurudia?", "note": "Omba mara nyingi unavyohitaji. Toni ni rahisi zaidi mara ya pili." },
+    "speak-slowly": { "meaning": "Tafadhali sema polepole." },
+    "how-long": { "meaning": "Muda gani?" },
+    "one-year": { "meaning": "Mwaka mmoja." },
+    "here-it-is": { "meaning": "Hii hapa." }
+  },
+  "pattern": {
+    "title": "Kanusha kwa bù",
+    "explanation": "Weka \"bù\" kabla ya kitenzi. Basi: kitenzi hakibadiliki kamwe, kwa mtu yeyote.",
+    "examples": { "1": "Ninaelewa.", "2": "Sielewi.", "3": "Ninajua.", "4": "Sijui." }
+  },
+  "practice": {
+    "3": "Tafadhali sema polepole.",
+    "4": "Samahani, sielewi.",
+    "5": "Siku ngapi?"
+  },
+  "mission": "Cheza wimbo au video ya Kichina kwa dakika moja. Kila unapopotea, sema \"Wǒ bù míngbai\". Kisha jaribu kuiga mlio wa sentensi moja."
+}

@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Dire bonjour",
+  "setting": "Vous êtes Otieno, chauffeur de taxi à Nairobi. Mei vient d'arriver de Chine. Saluez-la dans sa langue.",
+  "scene": {
+    "1": "Bonjour !",
+    "2": "Bonjour ! Comment allez-vous ?",
+    "3": "Très bien, merci. Et vous ?",
+    "4": "Je vais bien, merci.",
+    "5": "Bienvenue au Kenya !",
+    "6": "Merci ! Au revoir !",
+    "7": "Au revoir ! Bonne journée !"
+  },
+  "phrases": {
+    "hello": { "meaning": "Bonjour !", "note": "Mot à mot : « toi bien ». Pour tout le monde, à toute heure." },
+    "how-are-you": { "meaning": "Comment allez-vous ?", "note": "Ajoutez « ma » à « nǐ hǎo », et cela devient une question." },
+    "very-well": { "meaning": "Très bien, merci." },
+    "and-you": { "meaning": "Et vous ?" },
+    "welcome": { "meaning": "Bienvenue !" },
+    "goodbye": { "meaning": "Au revoir !" },
+    "nice-day": { "meaning": "Bonne journée !" }
+  },
+  "pattern": {
+    "title": "Quatre tons, quatre mots",
+    "explanation": "En chinois, la mélodie d'une syllabe change son sens. L'accent l'indique : ā reste haut, á monte, ǎ descend puis remonte, à descend. Si vous parlez une langue à tons comme l'ewondo, vous le faites déjà.",
+    "examples": { "1": "mère", "2": "chanvre", "3": "cheval", "4": "gronder" }
+  },
+  "practice": {
+    "3": "Très bien, merci.",
+    "4": "Comment allez-vous ?",
+    "5": "Bonne journée !"
+  },
+  "mission": "Aujourd'hui, saluez trois personnes dans votre nouvelle langue et attendez leur réponse. Si personne ne la parle autour de vous, saluez votre miroir."
+}

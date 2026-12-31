@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Unazungumza Kiingereza?",
+  "setting": "Wewe ni Wanjiru, kwenye mapokezi ya nyumba ya wageni. Mei anakuja kukuuliza kitu.",
+  "scene": {
+    "1": "Habari. Unazungumza Kiingereza?",
+    "2": "Hapana, samahani. Ninazungumza Kichina.",
+    "3": "Ninazungumza Kichina kidogo.",
+    "4": "Unazungumza vizuri sana!",
+    "5": "Asante. Ninajifunza.",
+    "6": "Unatoka wapi?",
+    "7": "Ninatoka Kenya."
+  },
+  "phrases": {
+    "do-you-speak-english": { "meaning": "Unazungumza Kiingereza?", "note": "\"Huì\" ni kuweza, kwa mambo uliyojifunza kufanya." },
+    "i-speak-a-little": { "meaning": "Ninazungumza Kichina kidogo." },
+    "im-learning": { "meaning": "Ninajifunza." },
+    "you-speak-well": { "meaning": "Unazungumza vizuri sana!" },
+    "where-from": { "meaning": "Unatoka wapi?" },
+    "im-from": { "meaning": "Ninatoka Kenya.", "note": "Unatoka Kamerun? Sema \"Wǒ láizì Kāmàilóng\"." }
+  },
+  "pattern": {
+    "title": "Uliza kwa ma",
+    "explanation": "Sema sentensi, kisha ongeza \"ma\" mwishoni. Ni kama \"je\", lakini huja mwisho. Maneno mengine hayasogei.",
+    "examples": { "1": "Unazungumza Kichina.", "2": "Unazungumza Kichina?", "3": "Unaelewa.", "4": "Unaelewa?" }
+  },
+  "practice": {
+    "3": "Ninazungumza Kichina kidogo.",
+    "4": "Unazungumza Kiingereza?",
+    "5": "Unatoka wapi?"
+  },
+  "mission": "Jitambulishe kwa sauti kwa Kichina: unakotoka, na kwamba unajifunza. Fanya mara mbili, ya pili bila kuangalia."
+}

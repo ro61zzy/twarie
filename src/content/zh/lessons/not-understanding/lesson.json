@@ -1,0 +1,73 @@
+{
+  "id": "not-understanding",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Officer", "text": "你好。请出示护照。", "reading": "Nǐ hǎo. Qǐng chūshì hùzhào." },
+    { "id": "2", "speaker": "Mei", "text": "在这里。", "reading": "Zài zhèlǐ." },
+    { "id": "3", "speaker": "Officer", "text": "你要待多久？", "reading": "Nǐ yào dāi duōjiǔ?" },
+    {
+      "id": "4",
+      "speaker": "Mei",
+      "text": "对不起，我不明白。你能再说一遍吗？",
+      "reading": "Duìbuqǐ, wǒ bù míngbai. Nǐ néng zài shuō yí biàn ma?"
+    },
+    { "id": "5", "speaker": "Officer", "text": "多少天？", "reading": "Duōshao tiān?" },
+    { "id": "6", "speaker": "Mei", "text": "请说慢一点。", "reading": "Qǐng shuō màn yìdiǎn." },
+    { "id": "7", "speaker": "Officer", "text": "多少……天？", "reading": "Duōshao… tiān?" },
+    { "id": "8", "speaker": "Mei", "text": "啊！一年。", "reading": "À! Yì nián." },
+    { "id": "9", "speaker": "Officer", "text": "谢谢。欢迎！", "reading": "Xièxie. Huānyíng!" }
+  ],
+  "phrases": [
+    { "id": "i-dont-understand", "text": "我不明白。", "reading": "Wǒ bù míngbai." },
+    { "id": "say-that-again", "text": "你能再说一遍吗？", "reading": "Nǐ néng zài shuō yí biàn ma?" },
+    { "id": "speak-slowly", "text": "请说慢一点。", "reading": "Qǐng shuō màn yìdiǎn." },
+    { "id": "how-long", "text": "多久？", "reading": "Duōjiǔ?" },
+    { "id": "one-year", "text": "一年。", "reading": "Yì nián." },
+    { "id": "here-it-is", "text": "在这里。", "reading": "Zài zhèlǐ." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我明白。", "reading": "Wǒ míngbai." },
+    { "id": "2", "text": "我不明白。", "reading": "Wǒ bù míngbai." },
+    { "id": "3", "text": "我知道。", "reading": "Wǒ zhīdào." },
+    { "id": "4", "text": "我不知道。", "reading": "Wǒ bù zhīdào." }
+  ],
+  "practice": [
+    {
+      "id": "1",
+      "type": "listen",
+      "phrase": "say-that-again",
+      "options": ["say-that-again", "i-dont-understand", "here-it-is"]
+    },
+    { "id": "2", "type": "listen", "phrase": "how-long", "options": ["one-year", "how-long", "speak-slowly"] },
+    { "id": "3", "type": "order", "words": ["请", "说", "慢", "一点。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "对___起，我不明白。",
+      "reading": "Duìbuqǐ, wǒ ___ míngbai.",
+      "answer": "不",
+      "options": ["请", "很", "不"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "___天？",
+      "reading": "___ tiān?",
+      "answer": "多少",
+      "options": ["多少", "谢谢", "明白"]
+    },
+    { "id": "6", "type": "say", "phrase": "i-dont-understand" }
+  ],
+  "readings": {
+    "请": "qǐng",
+    "说": "shuō",
+    "慢": "màn",
+    "一点。": "yìdiǎn.",
+    "很": "hěn",
+    "不": "bù",
+    "多少": "duōshao",
+    "谢谢": "xièxie",
+    "明白": "míngbai"
+  },
+  "words": ["understand", "slowly", "how-many", "one", "year", "know", "again", "sorry"]
+}

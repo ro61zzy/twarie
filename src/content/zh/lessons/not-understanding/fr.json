@@ -1,0 +1,41 @@
+{
+  "draft": true,
+  "title": "Je ne comprends pas",
+  "setting": "Vous êtes agent de l'immigration à l'aéroport de Nairobi. Mei est la suivante, et aujourd'hui le chinois lui est plus facile que l'anglais.",
+  "scene": {
+    "1": "Bonjour. Votre passeport, s'il vous plaît.",
+    "2": "Le voici.",
+    "3": "Combien de temps restez-vous ?",
+    "4": "Pardon, je ne comprends pas. Pouvez-vous répéter ?",
+    "5": "Combien de jours ?",
+    "6": "Parlez lentement, s'il vous plaît.",
+    "7": "Combien… de jours ?",
+    "8": "Ah ! Un an.",
+    "9": "Merci. Bienvenue !"
+  },
+  "phrases": {
+    "i-dont-understand": {
+      "meaning": "Je ne comprends pas.",
+      "note": "Vous entendrez aussi « tīng bu dǒng » : j'entends, mais je ne comprends pas."
+    },
+    "say-that-again": {
+      "meaning": "Pouvez-vous répéter ?",
+      "note": "Demandez autant de fois qu'il le faut. Les tons sont plus faciles la deuxième fois."
+    },
+    "speak-slowly": { "meaning": "Parlez lentement, s'il vous plaît." },
+    "how-long": { "meaning": "Combien de temps ?" },
+    "one-year": { "meaning": "Un an." },
+    "here-it-is": { "meaning": "Le voici." }
+  },
+  "pattern": {
+    "title": "Dire non avec bù",
+    "explanation": "Mettez « bù » devant le verbe. C'est tout : le verbe ne change jamais, pour personne.",
+    "examples": { "1": "Je comprends.", "2": "Je ne comprends pas.", "3": "Je sais.", "4": "Je ne sais pas." }
+  },
+  "practice": {
+    "3": "Parlez lentement, s'il vous plaît.",
+    "4": "Pardon, je ne comprends pas.",
+    "5": "Combien de jours ?"
+  },
+  "mission": "Écoutez une chanson ou une vidéo dans votre nouvelle langue pendant une minute. Quand vous êtes perdu, dites-le à voix haute avec la phrase du jour. Puis comptez les mots reconnus."
+}

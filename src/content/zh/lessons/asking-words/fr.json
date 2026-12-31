@@ -1,0 +1,41 @@
+{
+  "draft": true,
+  "title": "Comment ça s'appelle ?",
+  "setting": "Vous êtes Njeri, et vous vendez des fruits au marché. Mei s'arrête devant votre étal et montre du doigt.",
+  "scene": {
+    "1": "Bonjour. Qu'est-ce que c'est ?",
+    "2": "C'est une mangue.",
+    "3": "Et ça ?",
+    "4": "C'est un ananas.",
+    "5": "C'est sucré ?",
+    "6": "Oui, très sucré !",
+    "7": "C'est combien ?",
+    "8": "Cent shillings.",
+    "9": "Une mangue, s'il vous plaît."
+  },
+  "phrases": {
+    "what-is-this": { "meaning": "Qu'est-ce que c'est ?" },
+    "what-called": { "meaning": "Comment ça s'appelle en chinois ?" },
+    "is-it-sweet": { "meaning": "C'est sucré ?" },
+    "very-sweet": { "meaning": "Oui, très sucré !" },
+    "how-much": {
+      "meaning": "C'est combien ?",
+      "note": "Mot à mot : « combien argent ». Si vous vendez quelque chose, c'est la première phrase que vous entendrez."
+    },
+    "one-mango": {
+      "meaning": "Une mangue, s'il vous plaît.",
+      "note": "Entre un nombre et une chose, le chinois ajoute un petit mot pour compter. « Gè » marche pour presque tout."
+    }
+  },
+  "pattern": {
+    "title": "Nommer avec zhè shì",
+    "explanation": "« Zhè shì » veut dire « c'est ». Pas d'article. Pour décrire, utilisez « hěn » au lieu de « shì » : il veut dire « très », mais souvent il relie seulement les mots.",
+    "examples": { "1": "C'est une mangue.", "2": "C'est du thé.", "3": "Qu'est-ce que c'est ?", "4": "C'est sucré." }
+  },
+  "practice": {
+    "3": "Comment ça s'appelle en chinois ?",
+    "4": "C'est combien ?",
+    "5": "Une mangue, s'il vous plaît."
+  },
+  "mission": "Montrez cinq objets autour de vous et demandez ce que c'est dans votre nouvelle langue. Cherchez les mots inconnus, puis répondez."
+}

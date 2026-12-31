@@ -1,0 +1,38 @@
+{
+  "draft": true,
+  "title": "S'il vous plaît et merci",
+  "setting": "Vous êtes Achieng, et vous tenez un petit café à Nairobi. Wei, qui travaille à côté, entre boire quelque chose.",
+  "scene": {
+    "1": "Bienvenue ! Thé ou café ?",
+    "2": "Un thé, s'il vous plaît.",
+    "3": "Avec du lait ?",
+    "4": "Non, merci.",
+    "5": "Voilà.",
+    "6": "Merci beaucoup !",
+    "7": "Je vous en prie.",
+    "8": "Excusez-moi, l'addition, s'il vous plaît."
+  },
+  "phrases": {
+    "tea-please": { "meaning": "Un thé, s'il vous plaît." },
+    "no-thank-you": { "meaning": "Non, merci.", "note": "Mot à mot : « pas besoin, merci ». Un refus poli et doux." },
+    "here-you-are": { "meaning": "Voilà." },
+    "thank-you-very-much": { "meaning": "Merci beaucoup !" },
+    "you-are-welcome": { "meaning": "Je vous en prie.", "note": "Mot à mot : « ne soyez pas poli »." },
+    "excuse-me": { "meaning": "Excusez-moi." }
+  },
+  "pattern": {
+    "title": "Demander avec qǐng gěi wǒ",
+    "explanation": "« Qǐng » : s'il vous plaît, « gěi » : donner, « wǒ » : moi. Mettez ce que vous voulez à la fin. En chinois, la politesse vient en premier.",
+    "examples": {
+      "1": "Donnez-moi du thé, s'il vous plaît.",
+      "2": "Donnez-moi de l'eau, s'il vous plaît.",
+      "3": "Donnez-moi un café, s'il vous plaît."
+    }
+  },
+  "practice": {
+    "3": "Excusez-moi, l'addition, s'il vous plaît.",
+    "4": "Merci beaucoup !",
+    "5": "Un thé, s'il vous plaît."
+  },
+  "mission": "La prochaine fois que vous voulez boire quelque chose, demandez-le d'abord dans votre nouvelle langue, même seul dans la cuisine."
+}

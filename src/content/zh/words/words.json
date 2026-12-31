@@ -1,0 +1,240 @@
+[
+  {
+    "id": "hello",
+    "word": "你好",
+    "reading": "nǐ hǎo",
+    "example": "你好，我的朋友！",
+    "exampleReading": "Nǐ hǎo, wǒ de péngyou!"
+  },
+  {
+    "id": "fine",
+    "word": "很好",
+    "reading": "hěn hǎo",
+    "example": "我很好，谢谢。",
+    "exampleReading": "Wǒ hěn hǎo, xièxie."
+  },
+  {
+    "id": "thank-you",
+    "word": "谢谢",
+    "reading": "xièxie",
+    "example": "谢谢你的帮助。",
+    "exampleReading": "Xièxie nǐ de bāngzhù."
+  },
+  {
+    "id": "welcome",
+    "word": "欢迎",
+    "reading": "huānyíng",
+    "example": "欢迎来我们家。",
+    "exampleReading": "Huānyíng lái wǒmen jiā."
+  },
+  {
+    "id": "goodbye",
+    "word": "再见",
+    "reading": "zàijiàn",
+    "example": "再见，明天见。",
+    "exampleReading": "Zàijiàn, míngtiān jiàn."
+  },
+  {
+    "id": "day",
+    "word": "今天",
+    "reading": "jīntiān",
+    "example": "今天是个好日子。",
+    "exampleReading": "Jīntiān shì gè hǎo rìzi."
+  },
+  {
+    "id": "well",
+    "word": "好",
+    "reading": "hǎo",
+    "example": "我睡得很好。",
+    "exampleReading": "Wǒ shuì de hěn hǎo."
+  },
+  {
+    "id": "tea",
+    "word": "茶",
+    "reading": "chá",
+    "example": "我每天早上喝茶。",
+    "exampleReading": "Wǒ měi tiān zǎoshang hē chá."
+  },
+  {
+    "id": "coffee",
+    "word": "咖啡",
+    "reading": "kāfēi",
+    "example": "这杯咖啡很烫。",
+    "exampleReading": "Zhè bēi kāfēi hěn tàng."
+  },
+  {
+    "id": "milk",
+    "word": "牛奶",
+    "reading": "niúnǎi",
+    "example": "牛奶是凉的。",
+    "exampleReading": "Niúnǎi shì liáng de."
+  },
+  {
+    "id": "water",
+    "word": "水",
+    "reading": "shuǐ",
+    "example": "我想要水。",
+    "exampleReading": "Wǒ xiǎng yào shuǐ."
+  },
+  {
+    "id": "please",
+    "word": "请",
+    "reading": "qǐng",
+    "example": "请在这里等。",
+    "exampleReading": "Qǐng zài zhèlǐ děng."
+  },
+  {
+    "id": "no",
+    "word": "不",
+    "reading": "bù",
+    "example": "不，今天不行。",
+    "exampleReading": "Bù, jīntiān bù xíng."
+  },
+  {
+    "id": "and",
+    "word": "和",
+    "reading": "hé",
+    "example": "茶和牛奶。",
+    "exampleReading": "Chá hé niúnǎi."
+  },
+  {
+    "id": "sorry",
+    "word": "对不起",
+    "reading": "duìbuqǐ",
+    "example": "对不起，我迟到了。",
+    "exampleReading": "Duìbuqǐ, wǒ chídào le."
+  },
+  {
+    "id": "understand",
+    "word": "明白",
+    "reading": "míngbai",
+    "example": "现在我明白了。",
+    "exampleReading": "Xiànzài wǒ míngbai le."
+  },
+  {
+    "id": "slowly",
+    "word": "慢",
+    "reading": "màn",
+    "example": "请慢点开。",
+    "exampleReading": "Qǐng màn diǎn kāi."
+  },
+  {
+    "id": "how-many",
+    "word": "多少",
+    "reading": "duōshao",
+    "example": "多少人？",
+    "exampleReading": "Duōshao rén?"
+  },
+  {
+    "id": "one",
+    "word": "一",
+    "reading": "yī",
+    "example": "我有一个孩子。",
+    "exampleReading": "Wǒ yǒu yí gè háizi."
+  },
+  {
+    "id": "year",
+    "word": "年",
+    "reading": "nián",
+    "example": "一年有十二个月。",
+    "exampleReading": "Yì nián yǒu shí'èr gè yuè."
+  },
+  {
+    "id": "know",
+    "word": "知道",
+    "reading": "zhīdào",
+    "example": "我不知道。",
+    "exampleReading": "Wǒ bù zhīdào."
+  },
+  {
+    "id": "again",
+    "word": "再",
+    "reading": "zài",
+    "example": "请再试一次。",
+    "exampleReading": "Qǐng zài shì yí cì."
+  },
+  {
+    "id": "speak",
+    "word": "说",
+    "reading": "shuō",
+    "example": "我们说三种语言。",
+    "exampleReading": "Wǒmen shuō sān zhǒng yǔyán."
+  },
+  {
+    "id": "a-little",
+    "word": "一点",
+    "reading": "yìdiǎn",
+    "example": "我会说一点中文。",
+    "exampleReading": "Wǒ huì shuō yìdiǎn Zhōngwén."
+  },
+  {
+    "id": "learn",
+    "word": "学习",
+    "reading": "xuéxí",
+    "example": "我想学习。",
+    "exampleReading": "Wǒ xiǎng xuéxí."
+  },
+  {
+    "id": "where",
+    "word": "哪里",
+    "reading": "nǎlǐ",
+    "example": "公共汽车在哪里？",
+    "exampleReading": "Gōnggòng qìchē zài nǎlǐ?"
+  },
+  {
+    "id": "very",
+    "word": "很",
+    "reading": "hěn",
+    "example": "饭菜很好。",
+    "exampleReading": "Fàncài hěn hǎo."
+  },
+  {
+    "id": "what",
+    "word": "什么",
+    "reading": "shénme",
+    "example": "你想要什么？",
+    "exampleReading": "Nǐ xiǎng yào shénme?"
+  },
+  {
+    "id": "this",
+    "word": "这",
+    "reading": "zhè",
+    "example": "这是我的朋友。",
+    "exampleReading": "Zhè shì wǒ de péngyou."
+  },
+  {
+    "id": "yes",
+    "word": "是",
+    "reading": "shì",
+    "example": "是的，我准备好了。",
+    "exampleReading": "Shì de, wǒ zhǔnbèi hǎo le."
+  },
+  {
+    "id": "sweet",
+    "word": "甜",
+    "reading": "tián",
+    "example": "茶太甜了。",
+    "exampleReading": "Chá tài tián le."
+  },
+  {
+    "id": "how-much",
+    "word": "多少钱",
+    "reading": "duōshao qián",
+    "example": "票多少钱？",
+    "exampleReading": "Piào duōshao qián?"
+  },
+  {
+    "id": "mango",
+    "word": "芒果",
+    "reading": "mángguǒ",
+    "example": "芒果在桌子上。",
+    "exampleReading": "Mángguǒ zài zhuōzi shàng."
+  },
+  {
+    "id": "here",
+    "word": "这里",
+    "reading": "zhèlǐ",
+    "example": "我住在这里。",
+    "exampleReading": "Wǒ zhù zài zhèlǐ."
+  }
+]

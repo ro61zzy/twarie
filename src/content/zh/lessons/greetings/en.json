@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Say hello",
+  "setting": "You are Otieno, a taxi driver in Nairobi. Mei has just landed from China. Greet her in her own language.",
+  "scene": {
+    "1": "Hello!",
+    "2": "Hello! How are you?",
+    "3": "I'm very well, thank you. And you?",
+    "4": "I'm fine, thank you.",
+    "5": "Welcome to Kenya!",
+    "6": "Thank you! Goodbye!",
+    "7": "Goodbye! Have a nice day!"
+  },
+  "phrases": {
+    "hello": { "meaning": "Hello!", "note": "Word for word: \"you good\". Say it to anyone, at any time of day." },
+    "how-are-you": { "meaning": "How are you?", "note": "Add \"ma\" to \"nǐ hǎo\" and it becomes a question." },
+    "very-well": { "meaning": "I'm very well, thank you." },
+    "and-you": { "meaning": "And you?" },
+    "welcome": { "meaning": "Welcome!" },
+    "goodbye": { "meaning": "Goodbye!" },
+    "nice-day": { "meaning": "Have a nice day!" }
+  },
+  "pattern": {
+    "title": "Four tones, four words",
+    "explanation": "In Chinese, the melody of a syllable changes its meaning. The mark shows how: ā stays high, á rises, ǎ dips, à falls. If you speak a tonal language such as Kikuyu, Luo or Ewondo, you already do this.",
+    "examples": { "1": "mother", "2": "hemp", "3": "horse", "4": "to scold" }
+  },
+  "practice": {
+    "3": "I'm very well, thank you.",
+    "4": "How are you?",
+    "5": "Have a nice day!"
+  },
+  "mission": "Say \"nǐ hǎo\" aloud ten times, and let your voice dip each time. Then greet someone with it today."
+}

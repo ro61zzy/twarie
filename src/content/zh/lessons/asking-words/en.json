@@ -1,0 +1,41 @@
+{
+  "draft": true,
+  "title": "What's this called?",
+  "setting": "You are Njeri, and you sell fruit at the market. Mei stops at your stall and points.",
+  "scene": {
+    "1": "Hello. What is this?",
+    "2": "It's a mango.",
+    "3": "And this?",
+    "4": "It's a pineapple.",
+    "5": "Is it sweet?",
+    "6": "Yes, very sweet!",
+    "7": "How much is it?",
+    "8": "One hundred shillings.",
+    "9": "One mango, please."
+  },
+  "phrases": {
+    "what-is-this": { "meaning": "What is this?" },
+    "what-called": { "meaning": "What is this called in Chinese?" },
+    "is-it-sweet": { "meaning": "Is it sweet?" },
+    "very-sweet": { "meaning": "Yes, very sweet!" },
+    "how-much": {
+      "meaning": "How much is it?",
+      "note": "Word for word: \"how much money\". If you sell anything, you will hear this first."
+    },
+    "one-mango": {
+      "meaning": "One mango, please.",
+      "note": "Between a number and a thing, Chinese adds a small counting word. \"Gè\" works for most things."
+    }
+  },
+  "pattern": {
+    "title": "Name things with zhè shì",
+    "explanation": "\"Zhè shì\" means \"this is\". There is no \"a\" or \"the\". To describe something, use \"hěn\" instead of \"shì\": it means very, but often it just links the words.",
+    "examples": { "1": "This is a mango.", "2": "This is tea.", "3": "What is this?", "4": "This is sweet." }
+  },
+  "practice": {
+    "3": "What is this called in Chinese?",
+    "4": "How much is it?",
+    "5": "One mango, please."
+  },
+  "mission": "Point at five things around you and ask \"Zhè shì shénme?\" Look up two of them, and answer with \"Zhè shì…\"."
+}

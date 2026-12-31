@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Tafadhali na asante",
+  "setting": "Wewe ni Achieng, na una mkahawa mdogo Nairobi. Wei, anayefanya kazi karibu, anaingia kunywa kitu.",
+  "scene": {
+    "1": "Karibu! Chai au kahawa?",
+    "2": "Chai, tafadhali.",
+    "3": "Na maziwa?",
+    "4": "Hapana, asante.",
+    "5": "Hii hapa.",
+    "6": "Asante sana!",
+    "7": "Karibu.",
+    "8": "Samahani, bili, tafadhali."
+  },
+  "phrases": {
+    "tea-please": { "meaning": "Chai, tafadhali." },
+    "no-thank-you": { "meaning": "Hapana, asante.", "note": "Neno kwa neno: \"hakuna haja, asante\". Ni njia ya upole ya kukataa." },
+    "here-you-are": { "meaning": "Hii hapa." },
+    "thank-you-very-much": { "meaning": "Asante sana!" },
+    "you-are-welcome": { "meaning": "Karibu.", "note": "Neno kwa neno: \"usiwe na adabu nyingi\"." },
+    "excuse-me": { "meaning": "Samahani." }
+  },
+  "pattern": {
+    "title": "Omba kwa qǐng gěi wǒ",
+    "explanation": "\"Qǐng\" ni tafadhali, \"gěi\" ni kupa, \"wǒ\" ni mimi. Weka unachotaka mwishoni. Kwa Kichina, tafadhali huja mwanzoni.",
+    "examples": { "1": "Tafadhali nipe chai.", "2": "Tafadhali nipe maji.", "3": "Tafadhali nipe kahawa." }
+  },
+  "practice": {
+    "3": "Samahani, bili, tafadhali.",
+    "4": "Asante sana!",
+    "5": "Chai, tafadhali."
+  },
+  "mission": "Jitengenezee kinywaji leo, lakini kiagize kwanza: \"Qǐng gěi wǒ chá.\""
+}

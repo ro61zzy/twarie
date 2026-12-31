@@ -1,0 +1,66 @@
+{
+  "id": "speaking-languages",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiru", "text": "你好。你会说英语吗？", "reading": "Nǐ hǎo. Nǐ huì shuō Yīngyǔ ma?" },
+    { "id": "2", "speaker": "Mei", "text": "不会，抱歉。我说中文。", "reading": "Bú huì, bàoqiàn. Wǒ shuō Zhōngwén." },
+    { "id": "3", "speaker": "Wanjiru", "text": "我会说一点中文。", "reading": "Wǒ huì shuō yìdiǎn Zhōngwén." },
+    { "id": "4", "speaker": "Mei", "text": "你说得很好！", "reading": "Nǐ shuō de hěn hǎo!" },
+    { "id": "5", "speaker": "Wanjiru", "text": "谢谢。我在学习。", "reading": "Xièxie. Wǒ zài xuéxí." },
+    { "id": "6", "speaker": "Mei", "text": "你来自哪里？", "reading": "Nǐ láizì nǎlǐ?" },
+    { "id": "7", "speaker": "Wanjiru", "text": "我来自肯尼亚。", "reading": "Wǒ láizì Kěnníyà." }
+  ],
+  "phrases": [
+    { "id": "do-you-speak-english", "text": "你会说英语吗？", "reading": "Nǐ huì shuō Yīngyǔ ma?" },
+    { "id": "i-speak-a-little", "text": "我会说一点中文。", "reading": "Wǒ huì shuō yìdiǎn Zhōngwén." },
+    { "id": "im-learning", "text": "我在学习。", "reading": "Wǒ zài xuéxí." },
+    { "id": "you-speak-well", "text": "你说得很好！", "reading": "Nǐ shuō de hěn hǎo!" },
+    { "id": "where-from", "text": "你来自哪里？", "reading": "Nǐ láizì nǎlǐ?" },
+    { "id": "im-from", "text": "我来自肯尼亚。", "reading": "Wǒ láizì Kěnníyà." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "你会说中文。", "reading": "Nǐ huì shuō Zhōngwén." },
+    { "id": "2", "text": "你会说中文吗？", "reading": "Nǐ huì shuō Zhōngwén ma?" },
+    { "id": "3", "text": "你明白。", "reading": "Nǐ míngbai." },
+    { "id": "4", "text": "你明白吗？", "reading": "Nǐ míngbai ma?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "im-learning", "options": ["im-learning", "im-from", "you-speak-well"] },
+    {
+      "id": "2",
+      "type": "listen",
+      "phrase": "where-from",
+      "options": ["i-speak-a-little", "do-you-speak-english", "where-from"]
+    },
+    { "id": "3", "type": "order", "words": ["我", "会", "说", "一点", "中文。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "你___说英语吗？",
+      "reading": "Nǐ ___ shuō Yīngyǔ ma?",
+      "answer": "会",
+      "options": ["是", "会", "很"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "你来自___？",
+      "reading": "Nǐ láizì ___?",
+      "answer": "哪里",
+      "options": ["一点", "哪里", "学习"]
+    },
+    { "id": "6", "type": "say", "phrase": "i-speak-a-little" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "会": "huì",
+    "说": "shuō",
+    "一点": "yìdiǎn",
+    "中文。": "Zhōngwén.",
+    "是": "shì",
+    "很": "hěn",
+    "哪里": "nǎlǐ",
+    "学习": "xuéxí"
+  },
+  "words": ["speak", "a-little", "learn", "where", "very"]
+}

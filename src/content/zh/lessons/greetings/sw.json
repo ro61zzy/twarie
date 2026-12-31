@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Kusalimiana",
+  "setting": "Wewe ni Otieno, dereva wa teksi Nairobi. Mei ametua sasa hivi kutoka China. Msalimie kwa lugha yake.",
+  "scene": {
+    "1": "Hujambo!",
+    "2": "Sijambo! Habari yako?",
+    "3": "Nzuri sana, asante. Na wewe?",
+    "4": "Nzuri, asante.",
+    "5": "Karibu Kenya!",
+    "6": "Asante! Kwaheri!",
+    "7": "Kwaheri! Siku njema!"
+  },
+  "phrases": {
+    "hello": { "meaning": "Hujambo!", "note": "Neno kwa neno: \"wewe mzuri\". Mwambie yeyote, wakati wowote." },
+    "how-are-you": { "meaning": "Habari yako?", "note": "Ongeza \"ma\" kwenye \"nǐ hǎo\" na inakuwa swali." },
+    "very-well": { "meaning": "Nzuri sana, asante." },
+    "and-you": { "meaning": "Na wewe?" },
+    "welcome": { "meaning": "Karibu!" },
+    "goodbye": { "meaning": "Kwaheri!" },
+    "nice-day": { "meaning": "Siku njema!" }
+  },
+  "pattern": {
+    "title": "Toni nne, maneno manne",
+    "explanation": "Katika Kichina, toni hubadilisha maana ya neno. Alama inaonyesha: ā hubaki juu, á hupanda, ǎ hushuka kisha hupanda, à hushuka. Kama unazungumza lugha yenye toni kama Kikuyu au Kijaluo, tayari unafanya hivi.",
+    "examples": { "1": "mama", "2": "katani", "3": "farasi", "4": "kukaripia" }
+  },
+  "practice": {
+    "3": "Nzuri sana, asante.",
+    "4": "Habari yako?",
+    "5": "Siku njema!"
+  },
+  "mission": "Sema \"nǐ hǎo\" kwa sauti mara kumi, ukishusha na kupandisha sauti kila mara. Kisha msalimie mtu nayo leo."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "greetings",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Otieno", "text": "你好！", "reading": "Nǐ hǎo!" },
+    { "id": "2", "speaker": "Mei", "text": "你好！你好吗？", "reading": "Nǐ hǎo! Nǐ hǎo ma?" },
+    { "id": "3", "speaker": "Otieno", "text": "我很好，谢谢。你呢？", "reading": "Wǒ hěn hǎo, xièxie. Nǐ ne?" },
+    { "id": "4", "speaker": "Mei", "text": "我很好，谢谢。", "reading": "Wǒ hěn hǎo, xièxie." },
+    { "id": "5", "speaker": "Otieno", "text": "欢迎来到肯尼亚！", "reading": "Huānyíng lái dào Kěnníyà!" },
+    { "id": "6", "speaker": "Mei", "text": "谢谢！再见！", "reading": "Xièxie! Zàijiàn!" },
+    { "id": "7", "speaker": "Otieno", "text": "再见！祝你今天愉快！", "reading": "Zàijiàn! Zhù nǐ jīntiān yúkuài!" }
+  ],
+  "phrases": [
+    { "id": "hello", "text": "你好！", "reading": "Nǐ hǎo!" },
+    { "id": "how-are-you", "text": "你好吗？", "reading": "Nǐ hǎo ma?" },
+    { "id": "very-well", "text": "我很好，谢谢。", "reading": "Wǒ hěn hǎo, xièxie." },
+    { "id": "and-you", "text": "你呢？", "reading": "Nǐ ne?" },
+    { "id": "welcome", "text": "欢迎！", "reading": "Huānyíng!" },
+    { "id": "goodbye", "text": "再见！", "reading": "Zàijiàn!" },
+    { "id": "nice-day", "text": "祝你今天愉快！", "reading": "Zhù nǐ jīntiān yúkuài!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "妈", "reading": "mā" },
+    { "id": "2", "text": "麻", "reading": "má" },
+    { "id": "3", "text": "马", "reading": "mǎ" },
+    { "id": "4", "text": "骂", "reading": "mà" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "nice-day", "options": ["hello", "nice-day", "goodbye"] },
+    { "id": "2", "type": "listen", "phrase": "and-you", "options": ["and-you", "how-are-you", "welcome"] },
+    { "id": "3", "type": "order", "words": ["我", "很好，", "谢谢。"] },
+    { "id": "4", "type": "fill", "text": "你好___？", "reading": "Nǐ hǎo ___?", "answer": "吗", "options": ["呢", "吗", "好"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "祝你___愉快！",
+      "reading": "Zhù nǐ ___ yúkuài!",
+      "answer": "今天",
+      "options": ["今天", "再见", "谢谢"]
+    },
+    { "id": "6", "type": "say", "phrase": "how-are-you" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "很好，": "hěn hǎo,",
+    "谢谢。": "xièxie.",
+    "呢": "ne",
+    "吗": "ma",
+    "好": "hǎo",
+    "今天": "jīntiān",
+    "再见": "zàijiàn",
+    "谢谢": "xièxie"
+  },
+  "words": ["hello", "fine", "thank-you", "welcome", "goodbye", "day", "well"]
+}
