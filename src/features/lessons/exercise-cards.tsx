@@ -3,9 +3,11 @@ import { StyleSheet, View } from 'react-native';
 
 import { Button } from '@/components/button';
 import { Card } from '@/components/card';
+import { ListenButton } from '@/components/listen-button';
 import { ThemedText } from '@/components/themed-text';
 import { Spacing } from '@/constants/theme';
 import { useText } from '@/features/languages/use-text';
+import { useCanSpeak } from '@/hooks/use-can-speak';
 import { speak } from '@/services/speech';
 
 import { fillGap, isSameOrder, shuffleWords } from './exercises';
@@ -39,11 +41,16 @@ function getPhraseText(lesson: Lesson, id: string) {
 function ListenCard({ exercise, lesson, explanation, voice }: CardProps<'listen'>) {
   const text = useText();
   const phrase = getPhraseText(lesson, exercise.phrase);
+  const canSpeak = useCanSpeak(voice);
 
   return (
     <Card>
-      <ThemedText type="smallBold">{text('listenAndChoose')}</ThemedText>
-      <Button title={text('listen')} onPress={() => speak(phrase, voice)} primary />
+      <ThemedText type="smallBold">
+        {text(canSpeak ? 'listenAndChoose' : 'chooseMeaning')}
+      </ThemedText>
+      {/* Without a voice, read the phrase instead of hearing it. */}
+      {!canSpeak && <ThemedText style={styles.sentence}>{phrase}</ThemedText>}
+      <ListenButton say={phrase} voice={voice} primary />
       <Options
         options={exercise.options.map((id) => ({ id, label: explanation.phrases[id].meaning }))}
         answer={exercise.phrase}
@@ -151,7 +158,7 @@ function SayCard({ exercise, lesson, explanation, voice }: CardProps<'say'>) {
       <ThemedText themeColor="textSecondary">
         {explanation.phrases[exercise.phrase].meaning}
       </ThemedText>
-      <Button title={text('listen')} onPress={() => speak(phrase, voice)} primary />
+      <ListenButton say={phrase} voice={voice} primary />
       <Button
         title={(said ? '✓ ' : '') + text('iSaidIt')}
         onPress={() => setSaid(!said)}

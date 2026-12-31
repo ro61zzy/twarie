@@ -4,6 +4,8 @@ import { Pressable, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/button';
+import { ListenButton } from '@/components/listen-button';
+import { NoVoiceNotice } from '@/components/no-voice-notice';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
@@ -11,7 +13,6 @@ import { useCourse, type ChosenCourse } from '@/features/languages/use-course';
 import { useText } from '@/features/languages/use-text';
 import { useDailyWords } from '@/features/lessons/use-daily-words';
 import { explainWords } from '@/features/lessons/words';
-import { speak } from '@/services/speech';
 
 export default function WordsScreen() {
   const chosen = useCourse();
@@ -80,7 +81,8 @@ function DailyWords({ speaks, learns, course }: ChosenCourse) {
           </ThemedView>
         </Pressable>
 
-        <Button title={text('listen')} onPress={() => speak(word.word, course.voice)} />
+        <NoVoiceNotice voice={course.voice} />
+        <ListenButton say={word.word} voice={course.voice} />
         <Button title={text('nextWord')} onPress={showNext} primary />
         <Button title={text('practice')} onPress={() => router.push('/practice')} />
       </SafeAreaView>

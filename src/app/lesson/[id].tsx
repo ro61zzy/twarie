@@ -2,6 +2,7 @@ import { Redirect, Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 
 import { Button } from '@/components/button';
+import { NoVoiceNotice } from '@/components/no-voice-notice';
 import { Screen } from '@/components/screen';
 import { ThemedText } from '@/components/themed-text';
 import { useCourse } from '@/features/languages/use-course';
@@ -78,6 +79,8 @@ function LessonSteps({ language, ...part }: LessonPartProps & { language: string
           {text('draftLesson')}
         </ThemedText>
       )}
+
+      <NoVoiceNotice voice={part.voice} />
 
       <Part {...part} />
 

@@ -4,6 +4,7 @@ import { StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '@/components/button';
+import { ListenButton } from '@/components/listen-button';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
@@ -13,7 +14,6 @@ import { useSeenWords } from '@/features/lessons/use-seen-words';
 import { explainWords } from '@/features/lessons/words';
 import { getDueWords, type Reviews } from '@/features/review/schedule';
 import { useReviews } from '@/features/review/use-reviews';
-import { speak } from '@/services/speech';
 
 export default function PracticeScreen() {
   const chosen = useCourse();
@@ -108,7 +108,7 @@ function PracticeRound({ words, reviews, record, voice }: PracticeRoundProps) {
 
         {showAnswer ? (
           <>
-            <Button title={text('listen')} onPress={() => speak(word.word, voice)} />
+            <ListenButton say={word.word} voice={voice} />
             <Button title={text('iForgot')} onPress={() => answer(false)} />
             <Button title={text('iKnewIt')} onPress={() => answer(true)} primary />
           </>
