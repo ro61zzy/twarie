@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "When does it open?",
+  "setting": "It is Sunday. Mei stands in front of the bank, but the door won't move. Juma is guarding the building.",
+  "scene": {
+    "1": "Is the bank open?",
+    "2": "No, it's closed today.",
+    "3": "When does it open?",
+    "4": "Tomorrow, Monday, at nine.",
+    "5": "And on Saturday?",
+    "6": "Only in the morning.",
+    "7": "See you tomorrow!"
+  },
+  "phrases": {
+    "o1": { "meaning": "Is the bank open?", "note": "Word for word: \"bank open door already?\"" },
+    "closed-today": { "meaning": "It's closed today." },
+    "o3": { "meaning": "When does it open?" },
+    "o4": { "meaning": "Tomorrow, Monday, at nine." },
+    "o6": { "meaning": "Only in the morning." },
+    "o7": { "meaning": "See you tomorrow!" }
+  },
+  "pattern": {
+    "title": "Just count the days",
+    "explanation": "\"Xīngqī\" is week. Add a number: Monday is week-one, Friday is week-five. Only Sunday is different: week-day, \"xīngqītiān\".",
+    "examples": { "1": "Monday", "2": "Friday", "3": "Saturday", "4": "Sunday" }
+  },
+  "practice": {
+    "3": "Tomorrow, Monday, at nine.",
+    "4": "Is the bank open?",
+    "5": "See you tomorrow!"
+  },
+  "mission": "Say today's day aloud, then tomorrow's. Then find out when a shop near you opens, and say it."
+}

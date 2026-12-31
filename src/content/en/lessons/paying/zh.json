@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "付款",
+  "setting": "梅在朱马的店里结账。在肯尼亚，大多数人用手机上的 M-Pesa 付款。",
+  "scene": {
+    "1": "可以刷卡吗？",
+    "2": "不行，抱歉。现金或者手机。",
+    "3": "我用手机付款。",
+    "4": "这是号码。",
+    "5": "我付好了。",
+    "6": "谢谢。这是收据。"
+  },
+  "phrases": {
+    "y1": { "meaning": "可以刷卡吗？", "note": "也可以问 Do you take M-Pesa?" },
+    "cash-or-phone": { "meaning": "现金还是手机？" },
+    "y3": { "meaning": "我用手机付款。" },
+    "y5": { "meaning": "我付好了。" },
+    "receipt": { "meaning": "这是收据。" }
+  },
+  "pattern": {
+    "title": "paying 和 paid",
+    "explanation": "I'm paying 表示正在付，I have paid 表示付好了。注意介词：by phone，by card，但是 in cash。",
+    "examples": { "1": "我用手机付款。", "2": "我用现金付款。", "3": "我付好了。" }
+  },
+  "practice": {
+    "3": "我用手机付款。",
+    "4": "可以刷卡吗？",
+    "5": "这是收据。"
+  },
+  "mission": "下次付款时，在心里说你怎么付款，再说你付好了。"
+}

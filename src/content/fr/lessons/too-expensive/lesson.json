@@ -1,0 +1,47 @@
+{
+  "id": "too-expensive",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Combien coûte ce sac ?" },
+    { "id": "2", "speaker": "Nadia", "text": "Trente euros." },
+    { "id": "3", "speaker": "Wanjiku", "text": "C'est trop cher !" },
+    { "id": "4", "speaker": "Nadia", "text": "Quel est votre prix ?" },
+    { "id": "5", "speaker": "Wanjiku", "text": "Vingt." },
+    { "id": "6", "speaker": "Nadia", "text": "Vingt-cinq, dernier prix." },
+    { "id": "7", "speaker": "Wanjiku", "text": "D'accord, je le prends." }
+  ],
+  "phrases": [
+    { "id": "p1", "text": "Combien coûte ce sac ?" },
+    { "id": "p3", "text": "C'est trop cher !" },
+    { "id": "lower", "text": "Vous pouvez baisser un peu ?" },
+    { "id": "last-price", "text": "dernier prix" },
+    { "id": "p7", "text": "D'accord, je le prends." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "C'est cher." },
+    { "id": "2", "text": "C'est trop cher." },
+    { "id": "3", "text": "C'est trop grand." },
+    { "id": "4", "text": "C'est trop petit." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "p3", "options": ["p7", "p3", "p1"] },
+    { "id": "2", "type": "listen", "phrase": "lower", "options": ["lower", "last-price", "p1"] },
+    { "id": "3", "type": "order", "words": ["Combien", "coûte", "ce", "sac ?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "C'est ___ cher !",
+      "answer": "trop",
+      "options": ["combien", "beaucoup", "trop"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "D'accord, je le ___.",
+      "answer": "prends",
+      "options": ["coûte", "prends", "cher"]
+    },
+    { "id": "6", "type": "say", "phrase": "p3" }
+  ],
+  "words": ["petit", "grand"]
+}

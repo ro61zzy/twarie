@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Ça ouvre quand ?",
+  "setting": "C'est dimanche. Mei est devant la banque, mais la porte reste fermée. Juma garde le bâtiment.",
+  "scene": {
+    "1": "La banque est ouverte ?",
+    "2": "Non, elle est fermée aujourd'hui.",
+    "3": "Elle ouvre quand ?",
+    "4": "Demain, lundi, à neuf heures.",
+    "5": "Et le samedi ?",
+    "6": "Seulement le matin.",
+    "7": "À demain !"
+  },
+  "phrases": {
+    "o1": { "meaning": "La banque est ouverte ?" },
+    "closed-today": { "meaning": "C'est fermé aujourd'hui." },
+    "o3": { "meaning": "Elle ouvre quand ?" },
+    "o4": { "meaning": "Demain, lundi, à neuf heures.", "note": "On dit « at » pour l'heure et « on » pour le jour." },
+    "o6": { "meaning": "Seulement le matin." },
+    "o7": { "meaning": "À demain !" }
+  },
+  "pattern": {
+    "title": "On Monday",
+    "explanation": "Mettez « on » devant le jour : « on Monday ». Contrairement au français, les jours prennent une majuscule.",
+    "examples": { "1": "lundi", "2": "vendredi", "3": "samedi", "4": "dimanche" }
+  },
+  "practice": {
+    "3": "Demain, lundi, à neuf heures.",
+    "4": "La banque est ouverte ?",
+    "5": "À demain !"
+  },
+  "mission": "Dites le jour d'aujourd'hui à voix haute, puis celui de demain. Cherchez ensuite l'heure d'ouverture d'un magasin près de vous, et dites-la."
+}

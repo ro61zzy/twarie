@@ -1,0 +1,51 @@
+{
+  "id": "telling-time",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "请问，现在几点？", "reading": "Qǐngwèn, xiànzài jǐ diǎn?" },
+    { "id": "2", "speaker": "Amina", "text": "八点。", "reading": "Bā diǎn." },
+    { "id": "3", "speaker": "Mei", "text": "火车几点出发？", "reading": "Huǒchē jǐ diǎn chūfā?" },
+    { "id": "4", "speaker": "Amina", "text": "八点半。", "reading": "Bā diǎn bàn." },
+    { "id": "5", "speaker": "Mei", "text": "我迟到了！", "reading": "Wǒ chídào le!" },
+    { "id": "6", "speaker": "Amina", "text": "没有，你还有三十分钟。", "reading": "Méiyǒu, nǐ hái yǒu sānshí fēnzhōng." }
+  ],
+  "phrases": [
+    { "id": "what-time", "text": "现在几点？", "reading": "Xiànzài jǐ diǎn?" },
+    { "id": "h2", "text": "八点。", "reading": "Bā diǎn." },
+    { "id": "h3", "text": "火车几点出发？", "reading": "Huǒchē jǐ diǎn chūfā?" },
+    { "id": "h4", "text": "八点半。", "reading": "Bā diǎn bàn." },
+    { "id": "h5", "text": "我迟到了！", "reading": "Wǒ chídào le!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "早上七点", "reading": "zǎoshang qī diǎn" },
+    { "id": "2", "text": "早上八点", "reading": "zǎoshang bā diǎn" },
+    { "id": "3", "text": "中午十二点", "reading": "zhōngwǔ shí'èr diǎn" },
+    { "id": "4", "text": "晚上八点", "reading": "wǎnshang bā diǎn" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "h4", "options": ["h2", "h4", "h5"] },
+    { "id": "2", "type": "listen", "phrase": "h3", "options": ["h3", "what-time", "h5"] },
+    { "id": "3", "type": "order", "words": ["火车", "几点", "出发？"] },
+    { "id": "4", "type": "fill", "text": "八___。", "reading": "Bā ___.", "answer": "点", "options": ["点", "火车", "分钟"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "八点___。",
+      "reading": "Bā diǎn ___.",
+      "answer": "半",
+      "options": ["几", "半", "迟到"]
+    },
+    { "id": "6", "type": "say", "phrase": "what-time" }
+  ],
+  "readings": {
+    "火车": "huǒchē",
+    "几点": "jǐ diǎn",
+    "出发？": "chūfā?",
+    "点": "diǎn",
+    "分钟": "fēnzhōng",
+    "半": "bàn",
+    "几": "jǐ",
+    "迟到": "chídào"
+  },
+  "words": ["time", "train", "morning", "evening", "late", "half"]
+}

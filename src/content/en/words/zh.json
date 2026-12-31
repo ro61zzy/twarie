@@ -238,5 +238,117 @@
   "password": {
     "meaning": "密码",
     "translation": "我忘了密码。"
+  },
+  "two": {
+    "meaning": "二，两",
+    "translation": "请来两杯咖啡。"
+  },
+  "three": {
+    "meaning": "三",
+    "translation": "我有三个朋友。"
+  },
+  "four": {
+    "meaning": "四",
+    "translation": "桌子有四条腿。"
+  },
+  "five": {
+    "meaning": "五",
+    "translation": "请给我五分钟。"
+  },
+  "ten": {
+    "meaning": "十",
+    "translation": "请数到十。"
+  },
+  "egg": {
+    "meaning": "鸡蛋",
+    "translation": "我每天早上吃一个鸡蛋。"
+  },
+  "bag": {
+    "meaning": "包",
+    "translation": "我的包很重。"
+  },
+  "expensive": {
+    "meaning": "贵",
+    "translation": "这个手机很贵。"
+  },
+  "big": {
+    "meaning": "大",
+    "translation": "房子很大。"
+  },
+  "small": {
+    "meaning": "小",
+    "translation": "房间很小。"
+  },
+  "take": {
+    "meaning": "拿",
+    "translation": "请拿这个。"
+  },
+  "money": {
+    "meaning": "钱",
+    "translation": "我没有钱。"
+  },
+  "pay": {
+    "meaning": "付款",
+    "translation": "在哪里付款？"
+  },
+  "phone": {
+    "meaning": "手机",
+    "translation": "我的手机是新的。"
+  },
+  "card": {
+    "meaning": "卡",
+    "translation": "我有一张卡。"
+  },
+  "receipt": {
+    "meaning": "收据",
+    "translation": "可以给我收据吗？"
+  },
+  "time": {
+    "meaning": "时间",
+    "translation": "我没有时间。"
+  },
+  "train": {
+    "meaning": "火车",
+    "translation": "火车很快。"
+  },
+  "morning": {
+    "meaning": "早上",
+    "translation": "我早上喝咖啡。"
+  },
+  "evening": {
+    "meaning": "晚上",
+    "translation": "晚上我们一起吃饭。"
+  },
+  "late": {
+    "meaning": "迟到，晚",
+    "translation": "公共汽车晚点了。"
+  },
+  "half": {
+    "meaning": "一半",
+    "translation": "一半就够了。"
+  },
+  "open": {
+    "meaning": "开着的，开门",
+    "translation": "商店开着。"
+  },
+  "closed": {
+    "meaning": "关着的",
+    "translation": "门关着。"
+  },
+  "tomorrow": {
+    "meaning": "明天",
+    "translation": "我明天工作。"
+  },
+  "when": {
+    "meaning": "什么时候",
+    "translation": "你什么时候来？"
+  },
+  "monday": {
+    "meaning": "星期一",
+    "translation": "我星期一开始。"
+  },
+  "week": {
+    "meaning": "星期",
+    "translation": "我在这里住一个星期。"
   }
 }

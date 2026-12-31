@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Trop cher !",
+  "setting": "Mei voit au marché un sac qui lui plaît. Njeri le vend, et le premier prix n'est jamais le dernier.",
+  "scene": {
+    "1": "Combien coûte ce sac ?",
+    "2": "Mille shillings.",
+    "3": "C'est trop cher !",
+    "4": "Quel est votre prix ?",
+    "5": "Sept cents.",
+    "6": "Huit cents, dernier prix.",
+    "7": "D'accord, je le prends."
+  },
+  "phrases": {
+    "p1": { "meaning": "Combien coûte ce sac ?" },
+    "p3": { "meaning": "C'est trop cher !" },
+    "lower": {
+      "meaning": "Vous pouvez baisser un peu ?",
+      "note": "Souriez, prenez votre temps et soyez prêt à partir. C'est une conversation, pas une dispute."
+    },
+    "last-price": { "meaning": "dernier prix" },
+    "p7": { "meaning": "D'accord, je le prends." }
+  },
+  "pattern": {
+    "title": "Sana fait les deux",
+    "explanation": "« Sana » veut dire « très » et aussi « trop ». Il se place après : « ghali sana ». Le ton fait la différence.",
+    "examples": { "1": "C'est cher.", "2": "C'est trop cher.", "3": "C'est trop grand.", "4": "C'est trop petit." }
+  },
+  "practice": {
+    "3": "Combien coûte ce sac ?",
+    "4": "C'est trop cher !",
+    "5": "D'accord, je le prends."
+  },
+  "mission": "Aujourd'hui, regardez trois prix et réagissez à voix haute : c'est cher, trop cher, ou très bien ?"
+}

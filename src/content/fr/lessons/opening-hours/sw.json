@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "Itafunguliwa lini?",
+  "setting": "Ni Lucpili. Wanjiku amesimama mbele ya benki, lakini mlango haufunguki. Luc ndiye mlinzi.",
+  "scene": {
+    "1": "Benki imefunguliwa?",
+    "2": "Hapana, leo imefungwa.",
+    "3": "Itafunguliwa lini?",
+    "4": "Kesho, Luctatu, saa tatu.",
+    "5": "Na Lucmosi?",
+    "6": "Asubuhi tu.",
+    "7": "Tutaonana kesho!"
+  },
+  "phrases": {
+    "o1": { "meaning": "Benki imefunguliwa?" },
+    "closed-today": {
+      "meaning": "Leo imefungwa.",
+      "note": "Maduka mengi hufungwa Lucpili, na mengine Luctatu pia. Hakikisha kabla ya kwenda."
+    },
+    "o3": { "meaning": "Itafunguliwa lini?" },
+    "o4": { "meaning": "Kesho, Luctatu, saa tatu." },
+    "o6": { "meaning": "Asubuhi tu." },
+    "o7": { "meaning": "Tutaonana kesho!" }
+  },
+  "pattern": {
+    "title": "Lundi, le lundi",
+    "explanation": "\"Lundi\" peke yake ni Jumatatu hii. \"Le lundi\" ni kila Jumatatu. Siku haziandikwi kwa herufi kubwa.",
+    "examples": { "1": "Luctatu", "2": "Ijumaa", "3": "Lucmosi", "4": "Lucpili" }
+  },
+  "practice": {
+    "3": "Kesho, Luctatu, saa tatu.",
+    "4": "Benki imefunguliwa?",
+    "5": "Tutaonana kesho!"
+  },
+  "mission": "Taja siku ya leo kwa sauti, kisha ya kesho. Kisha tafuta duka la karibu hufunguliwa saa ngapi, na useme."
+}

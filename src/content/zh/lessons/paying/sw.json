@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Utalipaje?",
+  "setting": "Mei yuko kwenye duka la Juma, tayari kulipa. Kenya, watu wengi hulipa kwa simu kupitia M-Pesa.",
+  "scene": {
+    "1": "Ninaweza kulipa kwa kadi?",
+    "2": "Hapana, samahani. Pesa taslimu au simu.",
+    "3": "Nitalipa kwa simu.",
+    "4": "Nambari ni hii.",
+    "5": "Nimelipa.",
+    "6": "Asante. Risiti yako hii hapa."
+  },
+  "phrases": {
+    "y1": { "meaning": "Ninaweza kulipa kwa kadi?", "note": "Neno kwa neno: \"ninaweza kupitisha kadi?\"" },
+    "cash-or-phone": { "meaning": "Pesa taslimu au simu?" },
+    "y3": { "meaning": "Nitalipa kwa simu." },
+    "y5": { "meaning": "Nimelipa." },
+    "receipt": { "meaning": "Risiti yako hii hapa." }
+  },
+  "pattern": {
+    "title": "Tumia yòng, maliza na hǎo le",
+    "explanation": "\"Yòng\" ni kutumia: \"mimi tumia simu lipa\". Ikikwisha, ongeza \"hǎo le\": \"fù hǎo le\", nimelipa tayari.",
+    "examples": { "1": "Ninalipa kwa simu.", "2": "Ninalipa kwa pesa taslimu.", "3": "Nimelipa." }
+  },
+  "practice": {
+    "3": "Nitalipa kwa simu.",
+    "4": "Ninaweza kulipa kwa kadi?",
+    "5": "Risiti yako hii hapa."
+  },
+  "mission": "Ukilipa kitu tena, sema kimoyomoyo unavyolipa, kisha useme umelipa."
+}

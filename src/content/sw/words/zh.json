@@ -238,5 +238,117 @@
   "nenosiri": {
     "meaning": "密码",
     "translation": "我忘了密码。"
+  },
+  "mbili": {
+    "meaning": "二",
+    "translation": "请来两杯咖啡。"
+  },
+  "tatu": {
+    "meaning": "三",
+    "translation": "三天。"
+  },
+  "nne": {
+    "meaning": "四",
+    "translation": "四天。"
+  },
+  "tano": {
+    "meaning": "五",
+    "translation": "请给我五分钟。"
+  },
+  "kumi": {
+    "meaning": "十",
+    "translation": "请数到十。"
+  },
+  "yai": {
+    "meaning": "鸡蛋",
+    "translation": "我每天早上吃一个鸡蛋。"
+  },
+  "mfuko": {
+    "meaning": "包",
+    "translation": "我的包很重。"
+  },
+  "ghali": {
+    "meaning": "贵",
+    "translation": "这个手机很贵。"
+  },
+  "kubwa": {
+    "meaning": "大",
+    "translation": "房子很大。"
+  },
+  "ndogo": {
+    "meaning": "小",
+    "translation": "房子很小。"
+  },
+  "kuchukua": {
+    "meaning": "拿",
+    "translation": "请拿这个。"
+  },
+  "pesa": {
+    "meaning": "钱",
+    "translation": "我没有钱。"
+  },
+  "kulipa": {
+    "meaning": "付款",
+    "translation": "在哪里付款？"
+  },
+  "simu": {
+    "meaning": "手机",
+    "translation": "我的手机是新的。"
+  },
+  "kadi": {
+    "meaning": "卡",
+    "translation": "我有一张卡。"
+  },
+  "risiti": {
+    "meaning": "收据",
+    "translation": "请给我收据。"
+  },
+  "saa": {
+    "meaning": "小时，点钟",
+    "translation": "现在几点？"
+  },
+  "treni": {
+    "meaning": "火车",
+    "translation": "火车很快。"
+  },
+  "asubuhi": {
+    "meaning": "早上",
+    "translation": "我早上喝咖啡。"
+  },
+  "jioni": {
+    "meaning": "晚上",
+    "translation": "晚上我们一起吃饭。"
+  },
+  "kuchelewa": {
+    "meaning": "迟到",
+    "translation": "公共汽车晚点了。"
+  },
+  "nusu": {
+    "meaning": "一半",
+    "translation": "一半就够了。"
+  },
+  "kufungua": {
+    "meaning": "打开",
+    "translation": "请开门。"
+  },
+  "kufunga": {
+    "meaning": "关上",
+    "translation": "请关门。"
+  },
+  "kesho": {
+    "meaning": "明天",
+    "translation": "我明天工作。"
+  },
+  "lini": {
+    "meaning": "什么时候",
+    "translation": "你什么时候来？"
+  },
+  "jumatatu": {
+    "meaning": "星期一",
+    "translation": "我星期一开始。"
+  },
+  "wiki": {
+    "meaning": "星期",
+    "translation": "我在这里住一个星期。"
   }
 }

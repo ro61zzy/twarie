@@ -238,5 +238,117 @@
   "password": {
     "meaning": "nenosiri",
     "translation": "Nimesahau nenosiri."
+  },
+  "two": {
+    "meaning": "mbili (nambari)",
+    "translation": "Leo ni tarehe mbili Februari."
+  },
+  "three": {
+    "meaning": "tatu",
+    "translation": "Nina marafiki watatu."
+  },
+  "four": {
+    "meaning": "nne",
+    "translation": "Ninaishi ghorofa ya nne."
+  },
+  "five": {
+    "meaning": "tano",
+    "translation": "Tafadhali subiri dakika tano."
+  },
+  "ten": {
+    "meaning": "kumi",
+    "translation": "Hesabu hadi kumi."
+  },
+  "egg": {
+    "meaning": "yai",
+    "translation": "Ninakula yai kila asubuhi."
+  },
+  "bag": {
+    "meaning": "mfuko",
+    "translation": "Mfuko wangu ni mzito."
+  },
+  "expensive": {
+    "meaning": "ghali",
+    "translation": "Simu hii ni ghali."
+  },
+  "big": {
+    "meaning": "kubwa",
+    "translation": "Nyumba ni kubwa."
+  },
+  "small": {
+    "meaning": "ndogo",
+    "translation": "Chumba ni kidogo."
+  },
+  "take": {
+    "meaning": "kuchukua",
+    "translation": "Chukua hii, tafadhali."
+  },
+  "money": {
+    "meaning": "pesa",
+    "translation": "Sina pesa."
+  },
+  "pay": {
+    "meaning": "kulipa",
+    "translation": "Ninalipa wapi?"
+  },
+  "phone": {
+    "meaning": "simu",
+    "translation": "Simu yangu ni mpya."
+  },
+  "card": {
+    "meaning": "kadi",
+    "translation": "Nina kadi."
+  },
+  "receipt": {
+    "meaning": "risiti",
+    "translation": "Ninaomba risiti."
+  },
+  "time": {
+    "meaning": "muda",
+    "translation": "Sina muda."
+  },
+  "train": {
+    "meaning": "treni",
+    "translation": "Treni ina kasi."
+  },
+  "morning": {
+    "meaning": "asubuhi",
+    "translation": "Asubuhi ninakunywa kahawa."
+  },
+  "evening": {
+    "meaning": "jioni",
+    "translation": "Jioni tunakula pamoja."
+  },
+  "late": {
+    "meaning": "kuchelewa",
+    "translation": "Yeye huchelewa kila mara."
+  },
+  "half": {
+    "meaning": "nusu",
+    "translation": "Sasa ni saa tisa na nusu."
+  },
+  "open": {
+    "meaning": "kufungua",
+    "translation": "Duka hufunguliwa saa tatu."
+  },
+  "closed": {
+    "meaning": "kufunga",
+    "translation": "Duka hufungwa saa kumi na mbili."
+  },
+  "tomorrow": {
+    "meaning": "kesho",
+    "translation": "Kesho ninafanya kazi."
+  },
+  "when": {
+    "meaning": "lini",
+    "translation": "Unakuja lini?"
+  },
+  "monday": {
+    "meaning": "Jumatatu",
+    "translation": "Ninaanza Jumatatu."
+  },
+  "week": {
+    "meaning": "wiki",
+    "translation": "Niko hapa kwa wiki moja."
   }
 }

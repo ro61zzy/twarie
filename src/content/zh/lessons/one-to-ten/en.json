@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Count to ten",
+  "setting": "Mei is buying eggs from Njeri, and they count them together.",
+  "scene": {
+    "1": "How many eggs do you want?",
+    "2": "Ten, please.",
+    "3": "One, two, three, four, five…",
+    "4": "Six, seven, eight, nine, ten!",
+    "5": "You count well!",
+    "6": "One more, please."
+  },
+  "phrases": {
+    "n1": { "meaning": "How many eggs do you want?" },
+    "n3": { "meaning": "One, two, three, four, five…" },
+    "n4": {
+      "meaning": "Six, seven, eight, nine, ten!",
+      "note": "Chinese people count to ten on one hand. Ask someone to show you six, it looks like a phone."
+    },
+    "n5": { "meaning": "You count well!" },
+    "n6": { "meaning": "One more, please." }
+  },
+  "pattern": {
+    "title": "Number, gè, thing",
+    "explanation": "Put \"gè\" between the number and most things: \"sān gè rén\". Days don't need it. And two things are \"liǎng\", not \"èr\".",
+    "examples": { "1": "two eggs", "2": "three people", "3": "four days", "4": "ten shillings" }
+  },
+  "practice": {
+    "3": "Six, seven, eight, nine, ten!",
+    "4": "How many eggs do you want?",
+    "5": "One more, please."
+  },
+  "mission": "Count everything today: stairs, cars, cups. Start again at one each time you reach ten."
+}

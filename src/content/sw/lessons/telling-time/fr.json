@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Quelle heure est-il ?",
+  "setting": "Mei a un train à prendre, et son téléphone vient de s'éteindre. Elle demande l'heure à Amina.",
+  "scene": {
+    "1": "Excusez-moi, quelle heure est-il ?",
+    "2": "Il est huit heures.",
+    "3": "À quelle heure part le train ?",
+    "4": "À huit heures et demie.",
+    "5": "Je suis en retard !",
+    "6": "Non, vous avez trente minutes."
+  },
+  "phrases": {
+    "what-time": { "meaning": "Quelle heure est-il ?" },
+    "h2": {
+      "meaning": "Il est huit heures.",
+      "note": "Oui, vraiment : « saa mbili », deuxième heure, veut dire huit heures. L'explication arrive à la page suivante."
+    },
+    "h3": { "meaning": "À quelle heure part le train ?" },
+    "h4": { "meaning": "À huit heures et demie." },
+    "h5": { "meaning": "Je suis en retard !" }
+  },
+  "pattern": {
+    "title": "L'heure swahilie commence au lever du soleil",
+    "explanation": "La journée commence vers six heures du matin, donc sept heures est la première heure : « saa moja ». Enlevez six, ou ajoutez six : huit heures, c'est « saa mbili ». Vérifiez toujours vos rendez-vous !",
+    "examples": { "1": "sept heures du matin", "2": "huit heures du matin", "3": "midi", "4": "huit heures du soir" }
+  },
+  "practice": {
+    "3": "À quelle heure part le train ?",
+    "4": "Il est huit heures.",
+    "5": "À huit heures et demie."
+  },
+  "mission": "Aujourd'hui, chaque fois que vous regardez l'heure, dites-la à voix haute avant de ranger votre téléphone."
+}

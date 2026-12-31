@@ -238,5 +238,117 @@
   "nenosiri": {
     "meaning": "mot de passe",
     "translation": "J'ai oublié le mot de passe."
+  },
+  "mbili": {
+    "meaning": "deux",
+    "translation": "Deux cafés, s'il vous plaît."
+  },
+  "tatu": {
+    "meaning": "trois",
+    "translation": "Trois jours."
+  },
+  "nne": {
+    "meaning": "quatre",
+    "translation": "Quatre jours."
+  },
+  "tano": {
+    "meaning": "cinq",
+    "translation": "Cinq minutes, s'il vous plaît."
+  },
+  "kumi": {
+    "meaning": "dix",
+    "translation": "Comptez jusqu'à dix."
+  },
+  "yai": {
+    "meaning": "œuf",
+    "translation": "Je mange un œuf chaque matin."
+  },
+  "mfuko": {
+    "meaning": "sac",
+    "translation": "Mon sac est lourd."
+  },
+  "ghali": {
+    "meaning": "cher",
+    "translation": "Ce téléphone est cher."
+  },
+  "kubwa": {
+    "meaning": "grand",
+    "translation": "La maison est grande."
+  },
+  "ndogo": {
+    "meaning": "petit",
+    "translation": "La maison est petite."
+  },
+  "kuchukua": {
+    "meaning": "prendre",
+    "translation": "Prenez ceci, s'il vous plaît."
+  },
+  "pesa": {
+    "meaning": "argent",
+    "translation": "Je n'ai pas d'argent."
+  },
+  "kulipa": {
+    "meaning": "payer",
+    "translation": "Où est-ce que je paie ?"
+  },
+  "simu": {
+    "meaning": "téléphone",
+    "translation": "Mon téléphone est neuf."
+  },
+  "kadi": {
+    "meaning": "carte",
+    "translation": "J'ai une carte."
+  },
+  "risiti": {
+    "meaning": "reçu",
+    "translation": "Je peux avoir un reçu ?"
+  },
+  "saa": {
+    "meaning": "heure",
+    "translation": "Quelle heure est-il maintenant ?"
+  },
+  "treni": {
+    "meaning": "train",
+    "translation": "Le train est rapide."
+  },
+  "asubuhi": {
+    "meaning": "matin",
+    "translation": "Le matin, je bois du café."
+  },
+  "jioni": {
+    "meaning": "soir",
+    "translation": "Le soir, nous mangeons ensemble."
+  },
+  "kuchelewa": {
+    "meaning": "être en retard",
+    "translation": "Le bus est en retard."
+  },
+  "nusu": {
+    "meaning": "moitié",
+    "translation": "La moitié suffit."
+  },
+  "kufungua": {
+    "meaning": "ouvrir",
+    "translation": "Ouvrez la porte."
+  },
+  "kufunga": {
+    "meaning": "fermer",
+    "translation": "Fermez la porte."
+  },
+  "kesho": {
+    "meaning": "demain",
+    "translation": "Demain, je travaille."
+  },
+  "lini": {
+    "meaning": "quand",
+    "translation": "Vous venez quand ?"
+  },
+  "jumatatu": {
+    "meaning": "lundi",
+    "translation": "Je commence lundi."
+  },
+  "wiki": {
+    "meaning": "semaine",
+    "translation": "Je suis ici pour une semaine."
   }
 }

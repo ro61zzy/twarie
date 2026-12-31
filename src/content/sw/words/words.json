@@ -298,5 +298,145 @@
     "id": "nenosiri",
     "word": "nenosiri",
     "example": "Nimesahau nenosiri."
+  },
+  {
+    "id": "mbili",
+    "word": "mbili",
+    "example": "Kahawa mbili, tafadhali."
+  },
+  {
+    "id": "tatu",
+    "word": "tatu",
+    "example": "Siku tatu."
+  },
+  {
+    "id": "nne",
+    "word": "nne",
+    "example": "Siku nne."
+  },
+  {
+    "id": "tano",
+    "word": "tano",
+    "example": "Dakika tano, tafadhali."
+  },
+  {
+    "id": "kumi",
+    "word": "kumi",
+    "example": "Hesabu hadi kumi."
+  },
+  {
+    "id": "yai",
+    "word": "yai",
+    "example": "Ninakula yai kila asubuhi."
+  },
+  {
+    "id": "mfuko",
+    "word": "mfuko",
+    "example": "Mfuko wangu ni mzito."
+  },
+  {
+    "id": "ghali",
+    "word": "ghali",
+    "example": "Simu hii ni ghali."
+  },
+  {
+    "id": "kubwa",
+    "word": "kubwa",
+    "example": "Nyumba ni kubwa."
+  },
+  {
+    "id": "ndogo",
+    "word": "ndogo",
+    "example": "Nyumba ni ndogo."
+  },
+  {
+    "id": "kuchukua",
+    "word": "kuchukua",
+    "example": "Chukua hii, tafadhali."
+  },
+  {
+    "id": "pesa",
+    "word": "pesa",
+    "example": "Sina pesa."
+  },
+  {
+    "id": "kulipa",
+    "word": "kulipa",
+    "example": "Ninalipa wapi?"
+  },
+  {
+    "id": "simu",
+    "word": "simu",
+    "example": "Simu yangu ni mpya."
+  },
+  {
+    "id": "kadi",
+    "word": "kadi",
+    "example": "Nina kadi."
+  },
+  {
+    "id": "risiti",
+    "word": "risiti",
+    "example": "Ninaomba risiti."
+  },
+  {
+    "id": "saa",
+    "word": "saa",
+    "example": "Ni saa ngapi sasa?"
+  },
+  {
+    "id": "treni",
+    "word": "treni",
+    "example": "Treni ina kasi."
+  },
+  {
+    "id": "asubuhi",
+    "word": "asubuhi",
+    "example": "Asubuhi ninakunywa kahawa."
+  },
+  {
+    "id": "jioni",
+    "word": "jioni",
+    "example": "Jioni tunakula pamoja."
+  },
+  {
+    "id": "kuchelewa",
+    "word": "kuchelewa",
+    "example": "Basi limechelewa."
+  },
+  {
+    "id": "nusu",
+    "word": "nusu",
+    "example": "Nusu inatosha."
+  },
+  {
+    "id": "kufungua",
+    "word": "kufungua",
+    "example": "Fungua mlango."
+  },
+  {
+    "id": "kufunga",
+    "word": "kufunga",
+    "example": "Funga mlango."
+  },
+  {
+    "id": "kesho",
+    "word": "kesho",
+    "example": "Kesho ninafanya kazi."
+  },
+  {
+    "id": "lini",
+    "word": "lini",
+    "example": "Unakuja lini?"
+  },
+  {
+    "id": "jumatatu",
+    "word": "Jumatatu",
+    "example": "Ninaanza Jumatatu."
+  },
+  {
+    "id": "wiki",
+    "word": "wiki",
+    "example": "Niko hapa kwa wiki moja."
   }
 ]

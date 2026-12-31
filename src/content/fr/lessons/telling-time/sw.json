@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Ni saa ngapi?",
+  "setting": "Wanjiku ana treni ya kuwahi, na simu yake imezimika. Anamuuliza Claire saa.",
+  "scene": {
+    "1": "Samahani, ni saa ngapi?",
+    "2": "Ni saa mbili.",
+    "3": "Treni inaondoka saa ngapi?",
+    "4": "Saa mbili na nusu.",
+    "5": "Nimechelewa!",
+    "6": "Hapana, una dakika thelathini."
+  },
+  "phrases": {
+    "what-time": { "meaning": "Ni saa ngapi?" },
+    "h2": { "meaning": "Ni saa mbili.", "note": "Ratiba za Ufaransa hutumia saa 24: \"vingt heures\" ni saa mbili usiku." },
+    "h3": { "meaning": "Treni inaondoka saa ngapi?" },
+    "h4": { "meaning": "Saa mbili na nusu." },
+    "h5": { "meaning": "Nimechelewa!" }
+  },
+  "pattern": {
+    "title": "Du matin, du soir",
+    "explanation": "Taja saa, kisha \"du matin\" (asubuhi) au \"du soir\" (usiku). Kumbuka kuongeza sita: saa mbili ni \"huit heures\". Saa sita mchana ni \"midi\".",
+    "examples": { "1": "saa moja asubuhi", "2": "saa mbili asubuhi", "3": "saa sita mchana", "4": "saa mbili usiku" }
+  },
+  "practice": {
+    "3": "Treni inaondoka saa ngapi?",
+    "4": "Ni saa mbili.",
+    "5": "Saa mbili na nusu."
+  },
+  "mission": "Kila unapoangalia saa leo, itaje kwa sauti kabla ya kuweka simu."
+}

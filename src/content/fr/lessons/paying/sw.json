@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Utalipaje?",
+  "setting": "Wanjiku yuko kwenye duka la Luc, tayari kulipa. Leo mashine ya kadi imeharibika.",
+  "scene": {
+    "1": "Ninaweza kulipa kwa kadi?",
+    "2": "Hapana, samahani. Pesa taslimu au simu.",
+    "3": "Nitalipa kwa simu.",
+    "4": "Nambari ni hii.",
+    "5": "Nimelipa.",
+    "6": "Asante. Risiti yako hii hapa."
+  },
+  "phrases": {
+    "y1": { "meaning": "Ninaweza kulipa kwa kadi?" },
+    "cash-or-phone": { "meaning": "Pesa taslimu au simu?", "note": "\"Liquide\" ni neno lingine la kawaida la pesa taslimu." },
+    "y3": { "meaning": "Nitalipa kwa simu." },
+    "y5": { "meaning": "Nimelipa." },
+    "receipt": { "meaning": "Risiti yako hii hapa." }
+  },
+  "pattern": {
+    "title": "Je paie, j'ai payé",
+    "explanation": "\"Je paie\" ni sasa. Jambo lililokwisha hutumia \"j'ai\" na \"payé\", kama \"nimelipa\". Vitenzi vingi hufuata njia hii.",
+    "examples": { "1": "Ninalipa kwa simu.", "2": "Ninalipa kwa pesa taslimu.", "3": "Nimelipa." }
+  },
+  "practice": {
+    "3": "Nitalipa kwa simu.",
+    "4": "Ninaweza kulipa kwa kadi?",
+    "5": "Risiti yako hii hapa."
+  },
+  "mission": "Ukilipa kitu tena, sema kimoyomoyo unavyolipa, kisha useme umelipa."
+}

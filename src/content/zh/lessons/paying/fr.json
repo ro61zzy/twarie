@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Payer",
+  "setting": "Mei est à la caisse du magasin de Juma. Au Kenya, la plupart des gens paient par téléphone, avec M-Pesa.",
+  "scene": {
+    "1": "Je peux payer par carte ?",
+    "2": "Non, désolé. En espèces ou par téléphone.",
+    "3": "Je paie par téléphone.",
+    "4": "Voici le numéro.",
+    "5": "J'ai payé.",
+    "6": "Merci. Voici votre reçu."
+  },
+  "phrases": {
+    "y1": { "meaning": "Je peux payer par carte ?", "note": "Mot à mot : « puis-je passer une carte ? »" },
+    "cash-or-phone": { "meaning": "En espèces ou par téléphone ?" },
+    "y3": { "meaning": "Je paie par téléphone." },
+    "y5": { "meaning": "J'ai payé." },
+    "receipt": { "meaning": "Voici votre reçu." }
+  },
+  "pattern": {
+    "title": "Yòng, puis hǎo le",
+    "explanation": "« Yòng » veut dire utiliser : « moi utiliser téléphone payer ». Quand c'est fini, ajoutez « hǎo le » : « fù hǎo le », c'est payé.",
+    "examples": { "1": "Je paie par téléphone.", "2": "Je paie en espèces.", "3": "J'ai payé." }
+  },
+  "practice": {
+    "3": "Je paie par téléphone.",
+    "4": "Je peux payer par carte ?",
+    "5": "Voici votre reçu."
+  },
+  "mission": "La prochaine fois que vous payez, dites dans votre tête comment vous payez, puis que vous avez payé."
+}

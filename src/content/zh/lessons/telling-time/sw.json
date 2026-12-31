@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Ni saa ngapi?",
+  "setting": "Mei ana treni ya kuwahi, na simu yake imezimika. Anamuuliza Amina saa.",
+  "scene": {
+    "1": "Samahani, ni saa ngapi?",
+    "2": "Ni saa mbili.",
+    "3": "Treni inaondoka saa ngapi?",
+    "4": "Saa mbili na nusu.",
+    "5": "Nimechelewa!",
+    "6": "Hapana, una dakika thelathini."
+  },
+  "phrases": {
+    "what-time": { "meaning": "Ni saa ngapi?" },
+    "h2": { "meaning": "Ni saa mbili." },
+    "h3": { "meaning": "Treni inaondoka saa ngapi?" },
+    "h4": { "meaning": "Saa mbili na nusu.", "note": "\"Bàn\" ni nusu. Iongeze tu mwishoni." },
+    "h5": { "meaning": "Nimechelewa!" }
+  },
+  "pattern": {
+    "title": "Kubwa hadi ndogo",
+    "explanation": "Kichina huanza na kikubwa: sehemu ya siku, kisha saa. Kumbuka kuongeza sita: saa mbili asubuhi ni \"zǎoshang bā diǎn\", nane.",
+    "examples": { "1": "saa moja asubuhi", "2": "saa mbili asubuhi", "3": "saa sita mchana", "4": "saa mbili usiku" }
+  },
+  "practice": {
+    "3": "Treni inaondoka saa ngapi?",
+    "4": "Ni saa mbili.",
+    "5": "Saa mbili na nusu."
+  },
+  "mission": "Kila unapoangalia saa leo, itaje kwa sauti kabla ya kuweka simu."
+}

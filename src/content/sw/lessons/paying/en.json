@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "How would you like to pay?",
+  "setting": "Mei is at the till in Juma's shop. In Kenya, most people pay with their phone, using M-Pesa.",
+  "scene": {
+    "1": "Can I pay by card?",
+    "2": "No, sorry. Cash or phone.",
+    "3": "I'll pay by phone.",
+    "4": "This is the number.",
+    "5": "I have paid.",
+    "6": "Thank you. Here is your receipt."
+  },
+  "phrases": {
+    "y1": { "meaning": "Can I pay by card?" },
+    "cash-or-phone": { "meaning": "Cash or phone?" },
+    "y3": {
+      "meaning": "I'll pay by phone.",
+      "note": "For M-Pesa you need a Kenyan SIM card registered with your passport. Always check the name that appears before you confirm."
+    },
+    "y5": { "meaning": "I have paid." },
+    "receipt": { "meaning": "Here is your receipt." }
+  },
+  "pattern": {
+    "title": "From -na- to -me-",
+    "explanation": "\"Ninalipa\": I am paying. Change \"-na-\" to \"-me-\" and it is finished: \"nimelipa\", I have paid. \"Kwa\" shows how: \"kwa simu\", by phone.",
+    "examples": { "1": "I'm paying by phone.", "2": "I'm paying in cash.", "3": "I have paid." }
+  },
+  "practice": {
+    "3": "I'll pay by phone.",
+    "4": "Can I pay by card?",
+    "5": "Here is your receipt."
+  },
+  "mission": "The next time you pay for something, say in your head how you are paying, then that you have paid."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "paying",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Can I pay by card?" },
+    { "id": "2", "speaker": "Juma", "text": "No, sorry. Cash or phone." },
+    { "id": "3", "speaker": "Mei", "text": "I'll pay by phone." },
+    { "id": "4", "speaker": "Juma", "text": "This is the number." },
+    { "id": "5", "speaker": "Mei", "text": "I have paid." },
+    { "id": "6", "speaker": "Juma", "text": "Thank you. Here is your receipt." }
+  ],
+  "phrases": [
+    { "id": "y1", "text": "Can I pay by card?" },
+    { "id": "cash-or-phone", "text": "Cash or phone?" },
+    { "id": "y3", "text": "I'll pay by phone." },
+    { "id": "y5", "text": "I have paid." },
+    { "id": "receipt", "text": "Here is your receipt." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I'm paying by phone." },
+    { "id": "2", "text": "I'm paying in cash." },
+    { "id": "3", "text": "I have paid." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "y5", "options": ["y5", "y3", "receipt"] },
+    { "id": "2", "type": "listen", "phrase": "cash-or-phone", "options": ["y1", "receipt", "cash-or-phone"] },
+    { "id": "3", "type": "order", "words": ["I'll", "pay", "by", "phone."] },
+    { "id": "4", "type": "fill", "text": "Can I pay by ___?", "answer": "card", "options": ["card", "cash", "receipt"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Here is your ___.",
+      "answer": "receipt",
+      "options": ["receipt", "cash", "pay"]
+    },
+    { "id": "6", "type": "say", "phrase": "y1" }
+  ],
+  "words": ["money", "pay", "phone", "card", "receipt"]
+}

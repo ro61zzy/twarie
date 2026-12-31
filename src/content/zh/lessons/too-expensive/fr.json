@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Trop cher !",
+  "setting": "Mei voit au marché un sac qui lui plaît. Njeri le vend, et le premier prix n'est jamais le dernier.",
+  "scene": {
+    "1": "Combien coûte ce sac ?",
+    "2": "Mille shillings.",
+    "3": "C'est trop cher !",
+    "4": "Quel est votre prix ?",
+    "5": "Sept cents.",
+    "6": "Huit cents, dernier prix.",
+    "7": "D'accord, je le prends."
+  },
+  "phrases": {
+    "p1": { "meaning": "Combien coûte ce sac ?" },
+    "p3": {
+      "meaning": "C'est trop cher !",
+      "note": "Les clients chinois aiment négocier. Vous entendrez souvent cette phrase."
+    },
+    "lower": { "meaning": "Vous pouvez baisser un peu ?" },
+    "last-price": { "meaning": "dernier prix" },
+    "p7": { "meaning": "D'accord, je le prends." }
+  },
+  "pattern": {
+    "title": "Entre tài et le",
+    "explanation": "Mettez le mot entre « tài » et « le » : « tài guì le », trop cher. Pour « très », utilisez « hěn », sans « le ».",
+    "examples": { "1": "C'est cher.", "2": "C'est trop cher.", "3": "C'est trop grand.", "4": "C'est trop petit." }
+  },
+  "practice": {
+    "3": "Combien coûte ce sac ?",
+    "4": "C'est trop cher !",
+    "5": "D'accord, je le prends."
+  },
+  "mission": "Aujourd'hui, regardez trois prix et réagissez à voix haute : c'est cher, trop cher, ou très bien ?"
+}

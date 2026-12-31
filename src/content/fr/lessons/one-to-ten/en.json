@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Count to ten",
+  "setting": "Wanjiku is buying eggs from Nadia, and they count them together.",
+  "scene": {
+    "1": "How many eggs do you want?",
+    "2": "Ten, please.",
+    "3": "One, two, three, four, five…",
+    "4": "Six, seven, eight, nine, ten!",
+    "5": "You count well!",
+    "6": "One more, please."
+  },
+  "phrases": {
+    "n1": { "meaning": "How many eggs do you want?" },
+    "n3": { "meaning": "One, two, three, four, five…" },
+    "n4": {
+      "meaning": "Six, seven, eight, nine, ten!",
+      "note": "Say \"six\" and \"dix\" with an \"s\" sound at the end when they stand alone."
+    },
+    "n5": { "meaning": "You count well!" },
+    "n6": { "meaning": "One more, please." }
+  },
+  "pattern": {
+    "title": "Numbers in front, quiet endings",
+    "explanation": "The number comes first, as in English. The plural \"s\" is silent: \"jour\" and \"jours\" sound the same. In \"œufs\", the \"f\" is silent too.",
+    "examples": { "1": "two eggs", "2": "three people", "3": "four days", "4": "ten euros" }
+  },
+  "practice": {
+    "3": "Six, seven, eight, nine, ten!",
+    "4": "How many eggs do you want?",
+    "5": "One more, please."
+  },
+  "mission": "Count everything today: stairs, cars, cups. Start again at one each time you reach ten."
+}

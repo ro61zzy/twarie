@@ -162,5 +162,73 @@
   "avoir": {
     "meaning": "kuwa na",
     "translation": "Nina marafiki watano."
+  },
+  "deux": {
+    "meaning": "mbili",
+    "translation": "Tuna wana wawili."
+  },
+  "trois": {
+    "meaning": "tatu",
+    "translation": "Ana watoto watatu."
+  },
+  "quatre": {
+    "meaning": "nne",
+    "translation": "Nina watoto wanne."
+  },
+  "cinq": {
+    "meaning": "tano",
+    "translation": "Ni saa kumi na moja."
+  },
+  "dix": {
+    "meaning": "kumi",
+    "translation": "Nipe dakika kumi."
+  },
+  "petit": {
+    "meaning": "ndogo",
+    "translation": "Dunia ni ndogo."
+  },
+  "grand": {
+    "meaning": "kubwa, mrefu",
+    "translation": "Baba yangu ni mrefu."
+  },
+  "avec": {
+    "meaning": "na, pamoja na",
+    "translation": "Yuko pamoja naye."
+  },
+  "sans": {
+    "meaning": "bila",
+    "translation": "Nendeni bila mimi."
+  },
+  "maintenant": {
+    "meaning": "sasa",
+    "translation": "Uko wapi sasa?"
+  },
+  "le-matin": {
+    "meaning": "asubuhi",
+    "translation": "Ninafanya kazi asubuhi."
+  },
+  "le-soir": {
+    "meaning": "jioni",
+    "translation": "Ninakuja jioni hii."
+  },
+  "aujourd-hui": {
+    "meaning": "leo",
+    "translation": "Leo, mvua inanyesha."
+  },
+  "demain": {
+    "meaning": "kesho",
+    "translation": "Ninaweza kuja kesho."
+  },
+  "quand": {
+    "meaning": "lini",
+    "translation": "Unaenda huko lini?"
+  },
+  "un-jour": {
+    "meaning": "siku",
+    "translation": "Leo ni siku gani?"
+  },
+  "une-semaine": {
+    "meaning": "wiki",
+    "translation": "Uwe na wiki njema!"
   }
 }

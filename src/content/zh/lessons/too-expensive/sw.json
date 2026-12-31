@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Ghali sana!",
+  "setting": "Mei anaona mfuko anaoupenda sokoni. Njeri anauuza, na bei ya kwanza huwa si ya mwisho.",
+  "scene": {
+    "1": "Mfuko huu ni bei gani?",
+    "2": "Shilingi elfu moja.",
+    "3": "Hiyo ni ghali sana!",
+    "4": "Bei yako ni gani?",
+    "5": "Mia saba.",
+    "6": "Mia nane, bei ya mwisho.",
+    "7": "Sawa, nitauchukua."
+  },
+  "phrases": {
+    "p1": { "meaning": "Mfuko huu ni bei gani?" },
+    "p3": {
+      "meaning": "Hiyo ni ghali sana!",
+      "note": "Wateja Wachina hupenda kupatana bei. Tarajia kusikia hili mara nyingi."
+    },
+    "lower": { "meaning": "Unaweza kupunguza kidogo?" },
+    "last-price": { "meaning": "bei ya mwisho" },
+    "p7": { "meaning": "Sawa, nitauchukua." }
+  },
+  "pattern": {
+    "title": "Zungushia tài … le",
+    "explanation": "Weka neno kati ya \"tài\" na \"le\": \"tài guì le\", ghali kupita kiasi. Kwa \"sana\", tumia \"hěn\" bila \"le\".",
+    "examples": { "1": "Ni ghali.", "2": "Ni ghali sana.", "3": "Ni kubwa sana.", "4": "Ni ndogo sana." }
+  },
+  "practice": {
+    "3": "Mfuko huu ni bei gani?",
+    "4": "Hiyo ni ghali sana!",
+    "5": "Sawa, nitauchukua."
+  },
+  "mission": "Leo, angalia bei tatu na useme kwa sauti: ni ghali, ni ghali sana, au ni sawa?"
+}

@@ -298,5 +298,145 @@
     "id": "password",
     "word": "password",
     "example": "I forgot the password."
+  },
+  {
+    "id": "two",
+    "word": "two",
+    "example": "Two coffees, please."
+  },
+  {
+    "id": "three",
+    "word": "three",
+    "example": "I have three friends."
+  },
+  {
+    "id": "four",
+    "word": "four",
+    "example": "The table has four legs."
+  },
+  {
+    "id": "five",
+    "word": "five",
+    "example": "Five minutes, please."
+  },
+  {
+    "id": "ten",
+    "word": "ten",
+    "example": "Count to ten."
+  },
+  {
+    "id": "egg",
+    "word": "egg",
+    "example": "I eat an egg every morning."
+  },
+  {
+    "id": "bag",
+    "word": "bag",
+    "example": "My bag is heavy."
+  },
+  {
+    "id": "expensive",
+    "word": "expensive",
+    "example": "This phone is expensive."
+  },
+  {
+    "id": "big",
+    "word": "big",
+    "example": "The house is big."
+  },
+  {
+    "id": "small",
+    "word": "small",
+    "example": "The room is small."
+  },
+  {
+    "id": "take",
+    "word": "take",
+    "example": "Take this, please."
+  },
+  {
+    "id": "money",
+    "word": "money",
+    "example": "I have no money."
+  },
+  {
+    "id": "pay",
+    "word": "pay",
+    "example": "Where do I pay?"
+  },
+  {
+    "id": "phone",
+    "word": "phone",
+    "example": "My phone is new."
+  },
+  {
+    "id": "card",
+    "word": "card",
+    "example": "I have a card."
+  },
+  {
+    "id": "receipt",
+    "word": "receipt",
+    "example": "Can I have a receipt?"
+  },
+  {
+    "id": "time",
+    "word": "time",
+    "example": "I don't have time."
+  },
+  {
+    "id": "train",
+    "word": "train",
+    "example": "The train is fast."
+  },
+  {
+    "id": "morning",
+    "word": "morning",
+    "example": "I drink coffee in the morning."
+  },
+  {
+    "id": "evening",
+    "word": "evening",
+    "example": "We eat together in the evening."
+  },
+  {
+    "id": "late",
+    "word": "late",
+    "example": "The bus is late."
+  },
+  {
+    "id": "half",
+    "word": "half",
+    "example": "Half is enough."
+  },
+  {
+    "id": "open",
+    "word": "open",
+    "example": "The shop is open."
+  },
+  {
+    "id": "closed",
+    "word": "closed",
+    "example": "The door is closed."
+  },
+  {
+    "id": "tomorrow",
+    "word": "tomorrow",
+    "example": "I am working tomorrow."
+  },
+  {
+    "id": "when",
+    "word": "when",
+    "example": "When are you coming?"
+  },
+  {
+    "id": "monday",
+    "word": "Monday",
+    "example": "I start on Monday."
+  },
+  {
+    "id": "week",
+    "word": "week",
+    "example": "I am here for a week."
   }
 ]

@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Hesabu hadi kumi",
+  "setting": "Mei ananunua mayai kwa Njeri, na wanayahesabu pamoja.",
+  "scene": {
+    "1": "Unataka mayai mangapi?",
+    "2": "Kumi, tafadhali.",
+    "3": "Moja, mbili, tatu, nne, tano…",
+    "4": "Sita, saba, nane, tisa, kumi!",
+    "5": "Unahesabu vizuri!",
+    "6": "Moja zaidi, tafadhali."
+  },
+  "phrases": {
+    "n1": { "meaning": "Unataka mayai mangapi?" },
+    "n3": { "meaning": "Moja, mbili, tatu, nne, tano…" },
+    "n4": {
+      "meaning": "Sita, saba, nane, tisa, kumi!",
+      "note": "Wachina huhesabu hadi kumi kwa mkono mmoja. Mwombe mtu akuonyeshe sita, inafanana na simu."
+    },
+    "n5": { "meaning": "Unahesabu vizuri!" },
+    "n6": { "meaning": "Moja zaidi, tafadhali." }
+  },
+  "pattern": {
+    "title": "Nambari, gè, kitu",
+    "explanation": "Weka \"gè\" kati ya nambari na vitu vingi: \"sān gè rén\". Siku hazihitaji. Na vitu viwili ni \"liǎng\", si \"èr\".",
+    "examples": { "1": "mayai mawili", "2": "watu watatu", "3": "siku nne", "4": "shilingi kumi" }
+  },
+  "practice": {
+    "3": "Sita, saba, nane, tisa, kumi!",
+    "4": "Unataka mayai mangapi?",
+    "5": "Moja zaidi, tafadhali."
+  },
+  "mission": "Leo, hesabu kila kitu: ngazi, magari, vikombe. Ukifika kumi, anza tena na moja."
+}

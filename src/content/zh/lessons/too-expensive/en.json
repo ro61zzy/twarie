@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Too expensive!",
+  "setting": "Mei sees a bag she loves at the market. Njeri is selling it, and the first price is never the last.",
+  "scene": {
+    "1": "How much is this bag?",
+    "2": "One thousand shillings.",
+    "3": "That's too expensive!",
+    "4": "What is your price?",
+    "5": "Seven hundred.",
+    "6": "Eight hundred, last price.",
+    "7": "Okay, I'll take it."
+  },
+  "phrases": {
+    "p1": { "meaning": "How much is this bag?" },
+    "p3": { "meaning": "That's too expensive!", "note": "Chinese customers love to bargain. Expect to hear this one often." },
+    "lower": { "meaning": "Can you lower it a little?" },
+    "last-price": { "meaning": "last price" },
+    "p7": { "meaning": "Okay, I'll take it." }
+  },
+  "pattern": {
+    "title": "Wrap it in tài … le",
+    "explanation": "Put the word between \"tài\" and \"le\": \"tài guì le\", too expensive. For very, use \"hěn\" and no \"le\".",
+    "examples": { "1": "It's expensive.", "2": "It's too expensive.", "3": "It's too big.", "4": "It's too small." }
+  },
+  "practice": {
+    "3": "How much is this bag?",
+    "4": "That's too expensive!",
+    "5": "Okay, I'll take it."
+  },
+  "mission": "Look at three price tags today and react to each one aloud: is it expensive, too expensive, or just right?"
+}

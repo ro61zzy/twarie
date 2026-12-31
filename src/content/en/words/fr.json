@@ -238,5 +238,117 @@
   "password": {
     "meaning": "mot de passe",
     "translation": "J'ai oublié le mot de passe."
+  },
+  "two": {
+    "meaning": "deux",
+    "translation": "Deux cafés, s'il vous plaît."
+  },
+  "three": {
+    "meaning": "trois",
+    "translation": "J'ai trois amis."
+  },
+  "four": {
+    "meaning": "quatre",
+    "translation": "La table a quatre pieds."
+  },
+  "five": {
+    "meaning": "cinq",
+    "translation": "Cinq minutes, s'il vous plaît."
+  },
+  "ten": {
+    "meaning": "dix",
+    "translation": "Comptez jusqu'à dix."
+  },
+  "egg": {
+    "meaning": "œuf",
+    "translation": "Je mange un œuf chaque matin."
+  },
+  "bag": {
+    "meaning": "sac",
+    "translation": "Mon sac est lourd."
+  },
+  "expensive": {
+    "meaning": "cher",
+    "translation": "Ce téléphone est cher."
+  },
+  "big": {
+    "meaning": "grand",
+    "translation": "La maison est grande."
+  },
+  "small": {
+    "meaning": "petit",
+    "translation": "La chambre est petite."
+  },
+  "take": {
+    "meaning": "prendre",
+    "translation": "Prenez ceci, s'il vous plaît."
+  },
+  "money": {
+    "meaning": "argent",
+    "translation": "Je n'ai pas d'argent."
+  },
+  "pay": {
+    "meaning": "payer",
+    "translation": "Où est-ce que je paie ?"
+  },
+  "phone": {
+    "meaning": "téléphone",
+    "translation": "Mon téléphone est neuf."
+  },
+  "card": {
+    "meaning": "carte",
+    "translation": "J'ai une carte."
+  },
+  "receipt": {
+    "meaning": "reçu",
+    "translation": "Je peux avoir un reçu ?"
+  },
+  "time": {
+    "meaning": "temps",
+    "translation": "Je n'ai pas le temps."
+  },
+  "train": {
+    "meaning": "train",
+    "translation": "Le train est rapide."
+  },
+  "morning": {
+    "meaning": "matin",
+    "translation": "Le matin, je bois du café."
+  },
+  "evening": {
+    "meaning": "soir",
+    "translation": "Le soir, nous mangeons ensemble."
+  },
+  "late": {
+    "meaning": "en retard",
+    "translation": "Le bus est en retard."
+  },
+  "half": {
+    "meaning": "moitié",
+    "translation": "La moitié suffit."
+  },
+  "open": {
+    "meaning": "ouvert",
+    "translation": "Le magasin est ouvert."
+  },
+  "closed": {
+    "meaning": "fermé",
+    "translation": "La porte est fermée."
+  },
+  "tomorrow": {
+    "meaning": "demain",
+    "translation": "Demain, je travaille."
+  },
+  "when": {
+    "meaning": "quand",
+    "translation": "Vous venez quand ?"
+  },
+  "monday": {
+    "meaning": "lundi",
+    "translation": "Je commence lundi."
+  },
+  "week": {
+    "meaning": "semaine",
+    "translation": "Je suis ici pour une semaine."
   }
 }

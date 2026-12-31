@@ -1,0 +1,46 @@
+{
+  "id": "one-to-ten",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Nadia", "text": "Combien d'œufs voulez-vous ?" },
+    { "id": "2", "speaker": "Wanjiku", "text": "Dix, s'il vous plaît." },
+    { "id": "3", "speaker": "Nadia", "text": "Un, deux, trois, quatre, cinq…" },
+    { "id": "4", "speaker": "Wanjiku", "text": "Six, sept, huit, neuf, dix !" },
+    { "id": "5", "speaker": "Nadia", "text": "Vous comptez bien !" },
+    { "id": "6", "speaker": "Wanjiku", "text": "Encore un, s'il vous plaît." }
+  ],
+  "phrases": [
+    { "id": "n1", "text": "Combien d'œufs voulez-vous ?" },
+    { "id": "n3", "text": "Un, deux, trois, quatre, cinq…" },
+    { "id": "n4", "text": "Six, sept, huit, neuf, dix !" },
+    { "id": "n5", "text": "Vous comptez bien !" },
+    { "id": "n6", "text": "Encore un, s'il vous plaît." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "deux œufs" },
+    { "id": "2", "text": "trois personnes" },
+    { "id": "3", "text": "quatre jours" },
+    { "id": "4", "text": "dix euros" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "n6", "options": ["n5", "n6", "n1"] },
+    { "id": "2", "type": "listen", "phrase": "n1", "options": ["n1", "n3", "n5"] },
+    { "id": "3", "type": "order", "words": ["Six,", "sept,", "huit,", "neuf,", "dix !"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "___ d'œufs voulez-vous ?",
+      "answer": "Combien",
+      "options": ["Bien", "Encore", "Combien"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "___ un, s'il vous plaît.",
+      "answer": "Encore",
+      "options": ["Combien", "Encore", "Bien"]
+    },
+    { "id": "6", "type": "say", "phrase": "n3" }
+  ],
+  "words": ["deux", "trois", "quatre", "cinq", "dix"]
+}

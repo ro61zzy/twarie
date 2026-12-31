@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "What time is it?",
+  "setting": "Mei has a train to catch, and her phone has just died. She asks Amina for the time.",
+  "scene": {
+    "1": "Excuse me, what time is it?",
+    "2": "It's eight o'clock.",
+    "3": "What time does the train leave?",
+    "4": "At half past eight.",
+    "5": "I'm late!",
+    "6": "No, you have thirty minutes."
+  },
+  "phrases": {
+    "what-time": { "meaning": "What time is it?" },
+    "h2": { "meaning": "It's eight o'clock." },
+    "h3": { "meaning": "What time does the train leave?" },
+    "h4": { "meaning": "At half past eight.", "note": "\"Bàn\" is half. Just add it at the end." },
+    "h5": { "meaning": "I'm late!" }
+  },
+  "pattern": {
+    "title": "Big to small",
+    "explanation": "Chinese goes from big to small: the part of the day first, then the hour. \"Zǎoshang bā diǎn\" is morning, eight o'clock.",
+    "examples": { "1": "seven in the morning", "2": "eight in the morning", "3": "twelve noon", "4": "eight in the evening" }
+  },
+  "practice": {
+    "3": "What time does the train leave?",
+    "4": "It's eight o'clock.",
+    "5": "At half past eight."
+  },
+  "mission": "Each time you look at the clock today, say the time aloud before you put your phone away."
+}

@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Too expensive!",
+  "setting": "Wanjiku finds a bag she loves at a flea market in Paris. Nadia is selling it. Here you may bargain, but not in ordinary shops.",
+  "scene": {
+    "1": "How much is this bag?",
+    "2": "Thirty euros.",
+    "3": "That's too expensive!",
+    "4": "What is your price?",
+    "5": "Twenty.",
+    "6": "Twenty-five, last price.",
+    "7": "Okay, I'll take it."
+  },
+  "phrases": {
+    "p1": {
+      "meaning": "How much is this bag?",
+      "note": "Prices on shop labels are final in France, and tax is already included."
+    },
+    "p3": { "meaning": "That's too expensive!" },
+    "lower": { "meaning": "Can you lower it a little?" },
+    "last-price": { "meaning": "last price" },
+    "p7": { "meaning": "Okay, I'll take it." }
+  },
+  "pattern": {
+    "title": "Trop",
+    "explanation": "\"Trop\" means too, \"très\" means very. Both go in front: \"trop cher\", \"très cher\". The final \"p\" is silent.",
+    "examples": { "1": "It's expensive.", "2": "It's too expensive.", "3": "It's too big.", "4": "It's too small." }
+  },
+  "practice": {
+    "3": "How much is this bag?",
+    "4": "That's too expensive!",
+    "5": "Okay, I'll take it."
+  },
+  "mission": "Look at three price tags today and react to each one aloud: is it expensive, too expensive, or just right?"
+}

@@ -29,6 +29,18 @@ import onTheBusEn from './lessons/on-the-bus/en.json';
 import onTheBus from './lessons/on-the-bus/lesson.json';
 import onTheBusSw from './lessons/on-the-bus/sw.json';
 import onTheBusZh from './lessons/on-the-bus/zh.json';
+import oneToTenEn from './lessons/one-to-ten/en.json';
+import oneToTen from './lessons/one-to-ten/lesson.json';
+import oneToTenSw from './lessons/one-to-ten/sw.json';
+import oneToTenZh from './lessons/one-to-ten/zh.json';
+import openingHoursEn from './lessons/opening-hours/en.json';
+import openingHours from './lessons/opening-hours/lesson.json';
+import openingHoursSw from './lessons/opening-hours/sw.json';
+import openingHoursZh from './lessons/opening-hours/zh.json';
+import payingEn from './lessons/paying/en.json';
+import paying from './lessons/paying/lesson.json';
+import payingSw from './lessons/paying/sw.json';
+import payingZh from './lessons/paying/zh.json';
 import politeWordsEn from './lessons/polite-words/en.json';
 import politeWords from './lessons/polite-words/lesson.json';
 import politeWordsSw from './lessons/polite-words/sw.json';
@@ -41,6 +53,14 @@ import takingATaxiEn from './lessons/taking-a-taxi/en.json';
 import takingATaxi from './lessons/taking-a-taxi/lesson.json';
 import takingATaxiSw from './lessons/taking-a-taxi/sw.json';
 import takingATaxiZh from './lessons/taking-a-taxi/zh.json';
+import tellingTimeEn from './lessons/telling-time/en.json';
+import tellingTime from './lessons/telling-time/lesson.json';
+import tellingTimeSw from './lessons/telling-time/sw.json';
+import tellingTimeZh from './lessons/telling-time/zh.json';
+import tooExpensiveEn from './lessons/too-expensive/en.json';
+import tooExpensive from './lessons/too-expensive/lesson.json';
+import tooExpensiveSw from './lessons/too-expensive/sw.json';
+import tooExpensiveZh from './lessons/too-expensive/zh.json';
 import whereIsItEn from './lessons/where-is-it/en.json';
 import whereIsIt from './lessons/where-is-it/lesson.json';
 import whereIsItSw from './lessons/where-is-it/sw.json';
@@ -96,6 +116,26 @@ export const french: Course = {
     {
       lesson: arriving as Lesson,
       explanations: { en: arrivingEn, sw: arrivingSw, zh: arrivingZh },
+    },
+    {
+      lesson: oneToTen as Lesson,
+      explanations: { en: oneToTenEn, sw: oneToTenSw, zh: oneToTenZh },
+    },
+    {
+      lesson: tooExpensive as Lesson,
+      explanations: { en: tooExpensiveEn, sw: tooExpensiveSw, zh: tooExpensiveZh },
+    },
+    {
+      lesson: paying as Lesson,
+      explanations: { en: payingEn, sw: payingSw, zh: payingZh },
+    },
+    {
+      lesson: tellingTime as Lesson,
+      explanations: { en: tellingTimeEn, sw: tellingTimeSw, zh: tellingTimeZh },
+    },
+    {
+      lesson: openingHours as Lesson,
+      explanations: { en: openingHoursEn, sw: openingHoursSw, zh: openingHoursZh },
     },
   ],
 };

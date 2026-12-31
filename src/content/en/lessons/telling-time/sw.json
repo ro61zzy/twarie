@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Ni saa ngapi?",
+  "setting": "Mei ana treni ya kuwahi, na simu yake imezimika. Anamuuliza Amina saa.",
+  "scene": {
+    "1": "Samahani, ni saa ngapi?",
+    "2": "Ni saa mbili.",
+    "3": "Treni inaondoka saa ngapi?",
+    "4": "Saa mbili na nusu.",
+    "5": "Nimechelewa!",
+    "6": "Hapana, una dakika thelathini."
+  },
+  "phrases": {
+    "what-time": { "meaning": "Ni saa ngapi?" },
+    "h2": {
+      "meaning": "Ni saa mbili.",
+      "note": "Angalia: \"eight o'clock\" ni saa mbili. Saa ya Kiingereza huanza kuhesabu usiku wa manane."
+    },
+    "h3": { "meaning": "Treni inaondoka saa ngapi?" },
+    "h4": { "meaning": "Saa mbili na nusu." },
+    "h5": { "meaning": "Nimechelewa!" }
+  },
+  "pattern": {
+    "title": "Saa ya Kiingereza: ongeza sita",
+    "explanation": "Kiswahili huhesabu kuanzia jua linapochomoza, Kiingereza kuanzia usiku wa manane. Ongeza sita: saa mbili ni \"eight\", saa moja ni \"seven\". Kwa saa saba hadi kumi na mbili, toa sita.",
+    "examples": { "1": "saa moja asubuhi", "2": "saa mbili asubuhi", "3": "saa sita mchana", "4": "saa mbili usiku" }
+  },
+  "practice": {
+    "3": "Treni inaondoka saa ngapi?",
+    "4": "Ni saa mbili.",
+    "5": "Saa mbili na nusu."
+  },
+  "mission": "Kila unapoangalia saa leo, itaje kwa sauti kabla ya kuweka simu."
+}

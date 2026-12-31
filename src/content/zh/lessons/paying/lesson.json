@@ -1,0 +1,58 @@
+{
+  "id": "paying",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "可以刷卡吗？", "reading": "Kěyǐ shuā kǎ ma?" },
+    { "id": "2", "speaker": "Juma", "text": "不行，抱歉。现金或者手机。", "reading": "Bù xíng, bàoqiàn. Xiànjīn huòzhě shǒujī." },
+    { "id": "3", "speaker": "Mei", "text": "我用手机付款。", "reading": "Wǒ yòng shǒujī fùkuǎn." },
+    { "id": "4", "speaker": "Juma", "text": "这是号码。", "reading": "Zhè shì hàomǎ." },
+    { "id": "5", "speaker": "Mei", "text": "我付好了。", "reading": "Wǒ fù hǎo le." },
+    { "id": "6", "speaker": "Juma", "text": "谢谢。这是收据。", "reading": "Xièxie. Zhè shì shōujù." }
+  ],
+  "phrases": [
+    { "id": "y1", "text": "可以刷卡吗？", "reading": "Kěyǐ shuā kǎ ma?" },
+    { "id": "cash-or-phone", "text": "现金还是手机？", "reading": "Xiànjīn háishi shǒujī?" },
+    { "id": "y3", "text": "我用手机付款。", "reading": "Wǒ yòng shǒujī fùkuǎn." },
+    { "id": "y5", "text": "我付好了。", "reading": "Wǒ fù hǎo le." },
+    { "id": "receipt", "text": "这是收据。", "reading": "Zhè shì shōujù." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我用手机付款。", "reading": "Wǒ yòng shǒujī fùkuǎn." },
+    { "id": "2", "text": "我用现金付款。", "reading": "Wǒ yòng xiànjīn fùkuǎn." },
+    { "id": "3", "text": "我付好了。", "reading": "Wǒ fù hǎo le." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "y5", "options": ["y5", "y3", "receipt"] },
+    { "id": "2", "type": "listen", "phrase": "cash-or-phone", "options": ["y1", "receipt", "cash-or-phone"] },
+    { "id": "3", "type": "order", "words": ["我", "用", "手机", "付款。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "可以___吗？",
+      "reading": "Kěyǐ ___ ma?",
+      "answer": "刷卡",
+      "options": ["号码", "收据", "刷卡"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "这是___。",
+      "reading": "Zhè shì ___.",
+      "answer": "收据",
+      "options": ["收据", "现金", "付款"]
+    },
+    { "id": "6", "type": "say", "phrase": "y1" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "用": "yòng",
+    "手机": "shǒujī",
+    "付款。": "fùkuǎn.",
+    "刷卡": "shuā kǎ",
+    "收据": "shōujù",
+    "号码": "hàomǎ",
+    "付款": "fùkuǎn",
+    "现金": "xiànjīn"
+  },
+  "words": ["money", "pay", "phone", "card", "receipt"]
+}

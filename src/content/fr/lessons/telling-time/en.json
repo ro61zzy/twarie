@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "What time is it?",
+  "setting": "Wanjiku has a train to catch, and her phone has just died. She asks Claire for the time.",
+  "scene": {
+    "1": "Excuse me, what time is it?",
+    "2": "It's eight o'clock.",
+    "3": "What time does the train leave?",
+    "4": "At half past eight.",
+    "5": "I'm late!",
+    "6": "No, you have thirty minutes."
+  },
+  "phrases": {
+    "what-time": { "meaning": "What time is it?" },
+    "h2": {
+      "meaning": "It's eight o'clock.",
+      "note": "Timetables in France use 24 hours: \"vingt heures\" is eight in the evening."
+    },
+    "h3": { "meaning": "What time does the train leave?" },
+    "h4": { "meaning": "At half past eight." },
+    "h5": { "meaning": "I'm late!" }
+  },
+  "pattern": {
+    "title": "Du matin, du soir",
+    "explanation": "Say the hour, then \"du matin\" (morning) or \"du soir\" (evening). Noon has its own word, \"midi\", and so does midnight, \"minuit\".",
+    "examples": { "1": "seven in the morning", "2": "eight in the morning", "3": "twelve noon", "4": "eight in the evening" }
+  },
+  "practice": {
+    "3": "What time does the train leave?",
+    "4": "It's eight o'clock.",
+    "5": "At half past eight."
+  },
+  "mission": "Each time you look at the clock today, say the time aloud before you put your phone away."
+}

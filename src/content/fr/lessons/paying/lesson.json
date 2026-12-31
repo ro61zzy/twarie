@@ -1,0 +1,39 @@
+{
+  "id": "paying",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Je peux payer par carte ?" },
+    { "id": "2", "speaker": "Luc", "text": "Non, désolé. En espèces ou par téléphone." },
+    { "id": "3", "speaker": "Wanjiku", "text": "Je paie par téléphone." },
+    { "id": "4", "speaker": "Luc", "text": "Voici le numéro." },
+    { "id": "5", "speaker": "Wanjiku", "text": "J'ai payé." },
+    { "id": "6", "speaker": "Luc", "text": "Merci. Voici votre reçu." }
+  ],
+  "phrases": [
+    { "id": "y1", "text": "Je peux payer par carte ?" },
+    { "id": "cash-or-phone", "text": "En espèces ou par téléphone ?" },
+    { "id": "y3", "text": "Je paie par téléphone." },
+    { "id": "y5", "text": "J'ai payé." },
+    { "id": "receipt", "text": "Voici votre reçu." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Je paie par téléphone." },
+    { "id": "2", "text": "Je paie en espèces." },
+    { "id": "3", "text": "J'ai payé." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "y5", "options": ["y5", "y3", "receipt"] },
+    { "id": "2", "type": "listen", "phrase": "cash-or-phone", "options": ["y1", "receipt", "cash-or-phone"] },
+    { "id": "3", "type": "order", "words": ["Je", "paie", "par", "téléphone."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Je peux ___ par carte ?",
+      "answer": "payer",
+      "options": ["payer", "payé", "paie"]
+    },
+    { "id": "5", "type": "fill", "text": "Voici votre ___.", "answer": "reçu", "options": ["reçu", "espèces", "payer"] },
+    { "id": "6", "type": "say", "phrase": "y1" }
+  ],
+  "words": ["avec", "sans"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "too-expensive",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "这个包多少钱？", "reading": "Zhège bāo duōshao qián?" },
+    { "id": "2", "speaker": "Njeri", "text": "一千先令。", "reading": "Yìqiān xiānlìng." },
+    { "id": "3", "speaker": "Mei", "text": "太贵了！", "reading": "Tài guì le!" },
+    { "id": "4", "speaker": "Njeri", "text": "你出多少钱？", "reading": "Nǐ chū duōshao qián?" },
+    { "id": "5", "speaker": "Mei", "text": "七百。", "reading": "Qībǎi." },
+    { "id": "6", "speaker": "Njeri", "text": "八百，最低价。", "reading": "Bābǎi, zuì dī jià." },
+    { "id": "7", "speaker": "Mei", "text": "好，我要了。", "reading": "Hǎo, wǒ yào le." }
+  ],
+  "phrases": [
+    { "id": "p1", "text": "这个包多少钱？", "reading": "Zhège bāo duōshao qián?" },
+    { "id": "p3", "text": "太贵了！", "reading": "Tài guì le!" },
+    { "id": "lower", "text": "能便宜一点吗？", "reading": "Néng piányi yìdiǎn ma?" },
+    { "id": "last-price", "text": "最低价", "reading": "zuì dī jià" },
+    { "id": "p7", "text": "好，我要了。", "reading": "Hǎo, wǒ yào le." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "很贵。", "reading": "Hěn guì." },
+    { "id": "2", "text": "太贵了。", "reading": "Tài guì le." },
+    { "id": "3", "text": "太大了。", "reading": "Tài dà le." },
+    { "id": "4", "text": "太小了。", "reading": "Tài xiǎo le." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "p3", "options": ["p7", "p3", "p1"] },
+    { "id": "2", "type": "listen", "phrase": "lower", "options": ["lower", "last-price", "p1"] },
+    { "id": "3", "type": "order", "words": ["这个", "包", "多少", "钱？"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "___贵了！",
+      "reading": "___ guì le!",
+      "answer": "太",
+      "options": ["多少", "太", "包"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "好，我___了。",
+      "reading": "Hǎo, wǒ ___ le.",
+      "answer": "要",
+      "options": ["贵", "要", "多少"]
+    },
+    { "id": "6", "type": "say", "phrase": "p3" }
+  ],
+  "readings": {
+    "这个": "zhège",
+    "包": "bāo",
+    "多少": "duōshao",
+    "钱？": "qián?",
+    "太": "tài",
+    "要": "yào",
+    "贵": "guì"
+  },
+  "words": ["bag", "expensive", "big", "small", "take"]
+}

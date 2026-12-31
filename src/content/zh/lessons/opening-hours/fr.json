@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Ça ouvre quand ?",
+  "setting": "C'est dimanche. Mei est devant la banque, mais la porte reste fermée. Juma garde le bâtiment.",
+  "scene": {
+    "1": "La banque est ouverte ?",
+    "2": "Non, elle est fermée aujourd'hui.",
+    "3": "Elle ouvre quand ?",
+    "4": "Demain, lundi, à neuf heures.",
+    "5": "Et le samedi ?",
+    "6": "Seulement le matin.",
+    "7": "À demain !"
+  },
+  "phrases": {
+    "o1": { "meaning": "La banque est ouverte ?", "note": "Mot à mot : « banque ouvrir porte déjà ? »" },
+    "closed-today": { "meaning": "C'est fermé aujourd'hui." },
+    "o3": { "meaning": "Elle ouvre quand ?" },
+    "o4": { "meaning": "Demain, lundi, à neuf heures." },
+    "o6": { "meaning": "Seulement le matin." },
+    "o7": { "meaning": "À demain !" }
+  },
+  "pattern": {
+    "title": "Comptez les jours",
+    "explanation": "« Xīngqī » veut dire semaine. Ajoutez un nombre : lundi est semaine-un, vendredi semaine-cinq. Seul dimanche change : « xīngqītiān ».",
+    "examples": { "1": "lundi", "2": "vendredi", "3": "samedi", "4": "dimanche" }
+  },
+  "practice": {
+    "3": "Demain, lundi, à neuf heures.",
+    "4": "La banque est ouverte ?",
+    "5": "À demain !"
+  },
+  "mission": "Dites le jour d'aujourd'hui à voix haute, puis celui de demain. Cherchez ensuite l'heure d'ouverture d'un magasin près de vous, et dites-la."
+}

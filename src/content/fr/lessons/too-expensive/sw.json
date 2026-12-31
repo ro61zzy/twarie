@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Ghali sana!",
+  "setting": "Wanjiku anapata mfuko anaoupenda kwenye soko la mitumba Paris. Nadia anauuza. Hapa unaweza kupatana bei, lakini si kwenye maduka ya kawaida.",
+  "scene": {
+    "1": "Mfuko huu ni bei gani?",
+    "2": "Yuro thelathini.",
+    "3": "Hiyo ni ghali sana!",
+    "4": "Bei yako ni gani?",
+    "5": "Ishirini.",
+    "6": "Ishirini na tano, bei ya mwisho.",
+    "7": "Sawa, nitauchukua."
+  },
+  "phrases": {
+    "p1": {
+      "meaning": "Mfuko huu ni bei gani?",
+      "note": "Ufaransa, bei iliyoandikwa dukani ni ya mwisho, na kodi imejumuishwa."
+    },
+    "p3": { "meaning": "Hiyo ni ghali sana!" },
+    "lower": { "meaning": "Unaweza kupunguza kidogo?" },
+    "last-price": { "meaning": "bei ya mwisho" },
+    "p7": { "meaning": "Sawa, nitauchukua." }
+  },
+  "pattern": {
+    "title": "Trop",
+    "explanation": "\"Trop\" ni kupita kiasi, \"très\" ni sana. Zote huja mbele: \"trop cher\". Herufi \"p\" ya mwisho haitamkwi.",
+    "examples": { "1": "Ni ghali.", "2": "Ni ghali sana.", "3": "Ni kubwa sana.", "4": "Ni ndogo sana." }
+  },
+  "practice": {
+    "3": "Mfuko huu ni bei gani?",
+    "4": "Hiyo ni ghali sana!",
+    "5": "Sawa, nitauchukua."
+  },
+  "mission": "Leo, angalia bei tatu na useme kwa sauti: ni ghali, ni ghali sana, au ni sawa?"
+}

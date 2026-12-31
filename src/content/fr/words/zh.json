@@ -162,5 +162,73 @@
   "avoir": {
     "meaning": "有",
     "translation": "我有五个朋友。"
+  },
+  "deux": {
+    "meaning": "二，两",
+    "translation": "我们有两个儿子。"
+  },
+  "trois": {
+    "meaning": "三",
+    "translation": "她有三个孩子。"
+  },
+  "quatre": {
+    "meaning": "四",
+    "translation": "我有四个孩子。"
+  },
+  "cinq": {
+    "meaning": "五",
+    "translation": "现在五点。"
+  },
+  "dix": {
+    "meaning": "十",
+    "translation": "给我十分钟。"
+  },
+  "petit": {
+    "meaning": "小",
+    "translation": "世界真小。"
+  },
+  "grand": {
+    "meaning": "大，高",
+    "translation": "我爸爸很高。"
+  },
+  "avec": {
+    "meaning": "和，跟",
+    "translation": "他和她在一起。"
+  },
+  "sans": {
+    "meaning": "没有，不带",
+    "translation": "你们去吧，不用等我。"
+  },
+  "maintenant": {
+    "meaning": "现在",
+    "translation": "你现在在哪里？"
+  },
+  "le-matin": {
+    "meaning": "早上，上午",
+    "translation": "我上午工作。"
+  },
+  "le-soir": {
+    "meaning": "晚上",
+    "translation": "我今晚来。"
+  },
+  "aujourd-hui": {
+    "meaning": "今天",
+    "translation": "今天下雨。"
+  },
+  "demain": {
+    "meaning": "明天",
+    "translation": "我明天可以来。"
+  },
+  "quand": {
+    "meaning": "什么时候",
+    "translation": "你什么时候去？"
+  },
+  "un-jour": {
+    "meaning": "天，日子",
+    "translation": "今天星期几？"
+  },
+  "une-semaine": {
+    "meaning": "星期",
+    "translation": "祝你一周愉快！"
   }
 }

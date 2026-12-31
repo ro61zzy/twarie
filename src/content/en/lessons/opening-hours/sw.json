@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Itafunguliwa lini?",
+  "setting": "Ni Jumapili. Mei amesimama mbele ya benki, lakini mlango haufunguki. Juma ndiye mlinzi.",
+  "scene": {
+    "1": "Benki imefunguliwa?",
+    "2": "Hapana, leo imefungwa.",
+    "3": "Itafunguliwa lini?",
+    "4": "Kesho, Jumatatu, saa tatu.",
+    "5": "Na Jumamosi?",
+    "6": "Asubuhi tu.",
+    "7": "Tutaonana kesho!"
+  },
+  "phrases": {
+    "o1": { "meaning": "Benki imefunguliwa?" },
+    "closed-today": { "meaning": "Leo imefungwa." },
+    "o3": { "meaning": "Itafunguliwa lini?" },
+    "o4": { "meaning": "Kesho, Jumatatu, saa tatu.", "note": "\"At nine\" ni saa tatu. Kumbuka kuongeza sita." },
+    "o6": { "meaning": "Asubuhi tu." },
+    "o7": { "meaning": "Tutaonana kesho!" }
+  },
+  "pattern": {
+    "title": "On Monday",
+    "explanation": "Tumia \"on\" kabla ya siku: \"on Monday\". Majina ya siku huanza na herufi kubwa kila mara.",
+    "examples": { "1": "Jumatatu", "2": "Ijumaa", "3": "Jumamosi", "4": "Jumapili" }
+  },
+  "practice": {
+    "3": "Kesho, Jumatatu, saa tatu.",
+    "4": "Benki imefunguliwa?",
+    "5": "Tutaonana kesho!"
+  },
+  "mission": "Taja siku ya leo kwa sauti, kisha ya kesho. Kisha tafuta duka la karibu hufunguliwa saa ngapi, na useme."
+}

@@ -238,5 +238,117 @@
   "password": {
     "meaning": "password",
     "translation": "I forgot the password."
+  },
+  "two": {
+    "meaning": "two (the number)",
+    "translation": "Today is the second of February."
+  },
+  "three": {
+    "meaning": "three",
+    "translation": "I have three friends."
+  },
+  "four": {
+    "meaning": "four",
+    "translation": "I live on the fourth floor."
+  },
+  "five": {
+    "meaning": "five",
+    "translation": "Please wait five minutes."
+  },
+  "ten": {
+    "meaning": "ten",
+    "translation": "Count to ten."
+  },
+  "egg": {
+    "meaning": "egg",
+    "translation": "I eat an egg every morning."
+  },
+  "bag": {
+    "meaning": "bag",
+    "translation": "My bag is heavy."
+  },
+  "expensive": {
+    "meaning": "expensive",
+    "translation": "This phone is expensive."
+  },
+  "big": {
+    "meaning": "big",
+    "translation": "The house is big."
+  },
+  "small": {
+    "meaning": "small",
+    "translation": "The room is small."
+  },
+  "take": {
+    "meaning": "take",
+    "translation": "Take this, please."
+  },
+  "money": {
+    "meaning": "money",
+    "translation": "I have no money."
+  },
+  "pay": {
+    "meaning": "pay",
+    "translation": "Where do I pay?"
+  },
+  "phone": {
+    "meaning": "phone",
+    "translation": "My phone is new."
+  },
+  "card": {
+    "meaning": "card",
+    "translation": "I have a card."
+  },
+  "receipt": {
+    "meaning": "receipt",
+    "translation": "Please give me a receipt."
+  },
+  "time": {
+    "meaning": "time",
+    "translation": "I don't have time."
+  },
+  "train": {
+    "meaning": "train",
+    "translation": "The train is fast."
+  },
+  "morning": {
+    "meaning": "morning",
+    "translation": "I drink coffee in the morning."
+  },
+  "evening": {
+    "meaning": "evening",
+    "translation": "We eat together in the evening."
+  },
+  "late": {
+    "meaning": "to be late",
+    "translation": "He is always late."
+  },
+  "half": {
+    "meaning": "half",
+    "translation": "It's half past three now."
+  },
+  "open": {
+    "meaning": "to open",
+    "translation": "The shop opens at nine."
+  },
+  "closed": {
+    "meaning": "to close",
+    "translation": "The shop closes at six."
+  },
+  "tomorrow": {
+    "meaning": "tomorrow",
+    "translation": "I am working tomorrow."
+  },
+  "when": {
+    "meaning": "when",
+    "translation": "When are you coming?"
+  },
+  "monday": {
+    "meaning": "Monday",
+    "translation": "I start on Monday."
+  },
+  "week": {
+    "meaning": "week",
+    "translation": "I am staying here for a week."
   }
 }

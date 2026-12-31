@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "What time is it?",
+  "setting": "Mei has a train to catch, and her phone has just died. She asks Amina for the time.",
+  "scene": {
+    "1": "Excuse me, what time is it?",
+    "2": "It's eight o'clock.",
+    "3": "What time does the train leave?",
+    "4": "At half past eight.",
+    "5": "I'm late!",
+    "6": "No, you have thirty minutes."
+  },
+  "phrases": {
+    "what-time": { "meaning": "What time is it?" },
+    "h2": {
+      "meaning": "It's eight o'clock.",
+      "note": "Yes, really: \"saa mbili\" is hour two, and it means eight o'clock. See the pattern on the next page."
+    },
+    "h3": { "meaning": "What time does the train leave?" },
+    "h4": { "meaning": "At half past eight." },
+    "h5": { "meaning": "I'm late!" }
+  },
+  "pattern": {
+    "title": "Swahili time starts at sunrise",
+    "explanation": "The day begins around six in the morning, so seven o'clock is the first hour: \"saa moja\". Take away six from your clock, or add six: eight is \"saa mbili\". Always check when you make an appointment!",
+    "examples": { "1": "seven in the morning", "2": "eight in the morning", "3": "twelve noon", "4": "eight in the evening" }
+  },
+  "practice": {
+    "3": "What time does the train leave?",
+    "4": "It's eight o'clock.",
+    "5": "At half past eight."
+  },
+  "mission": "Each time you look at the clock today, say the time aloud before you put your phone away."
+}

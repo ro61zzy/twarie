@@ -1,0 +1,40 @@
+{
+  "id": "one-to-ten",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Njeri", "text": "How many eggs do you want?" },
+    { "id": "2", "speaker": "Mei", "text": "Ten, please." },
+    { "id": "3", "speaker": "Njeri", "text": "One, two, three, four, five…" },
+    { "id": "4", "speaker": "Mei", "text": "Six, seven, eight, nine, ten!" },
+    { "id": "5", "speaker": "Njeri", "text": "You count well!" },
+    { "id": "6", "speaker": "Mei", "text": "One more, please." }
+  ],
+  "phrases": [
+    { "id": "n1", "text": "How many eggs do you want?" },
+    { "id": "n3", "text": "One, two, three, four, five…" },
+    { "id": "n4", "text": "Six, seven, eight, nine, ten!" },
+    { "id": "n5", "text": "You count well!" },
+    { "id": "n6", "text": "One more, please." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "two eggs" },
+    { "id": "2", "text": "three people" },
+    { "id": "3", "text": "four days" },
+    { "id": "4", "text": "ten shillings" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "n6", "options": ["n5", "n6", "n1"] },
+    { "id": "2", "type": "listen", "phrase": "n1", "options": ["n1", "n3", "n5"] },
+    { "id": "3", "type": "order", "words": ["Six,", "seven,", "eight,", "nine,", "ten!"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "How ___ eggs do you want?",
+      "answer": "many",
+      "options": ["many", "more", "much"]
+    },
+    { "id": "5", "type": "fill", "text": "One ___, please.", "answer": "more", "options": ["many", "well", "more"] },
+    { "id": "6", "type": "say", "phrase": "n3" }
+  ],
+  "words": ["two", "three", "four", "five", "ten", "egg"]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "too-expensive",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Mfuko huu ni bei gani?" },
+    { "id": "2", "speaker": "Njeri", "text": "Shilingi elfu moja." },
+    { "id": "3", "speaker": "Mei", "text": "Hiyo ni ghali sana!" },
+    { "id": "4", "speaker": "Njeri", "text": "Bei yako ni gani?" },
+    { "id": "5", "speaker": "Mei", "text": "Mia saba." },
+    { "id": "6", "speaker": "Njeri", "text": "Mia nane, bei ya mwisho." },
+    { "id": "7", "speaker": "Mei", "text": "Sawa, nitauchukua." }
+  ],
+  "phrases": [
+    { "id": "p1", "text": "Mfuko huu ni bei gani?" },
+    { "id": "p3", "text": "Hiyo ni ghali sana!" },
+    { "id": "lower", "text": "Unaweza kupunguza kidogo?" },
+    { "id": "last-price", "text": "bei ya mwisho" },
+    { "id": "p7", "text": "Sawa, nitauchukua." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ni ghali." },
+    { "id": "2", "text": "Ni ghali sana." },
+    { "id": "3", "text": "Ni kubwa sana." },
+    { "id": "4", "text": "Ni ndogo sana." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "p3", "options": ["p7", "p3", "p1"] },
+    { "id": "2", "type": "listen", "phrase": "lower", "options": ["lower", "last-price", "p1"] },
+    { "id": "3", "type": "order", "words": ["Mfuko", "huu", "ni", "bei", "gani?"] },
+    { "id": "4", "type": "fill", "text": "Hiyo ni ___ sana!", "answer": "ghali", "options": ["bei", "ghali", "mfuko"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Sawa, ___.",
+      "answer": "nitauchukua",
+      "options": ["ghali", "nitauchukua", "mwisho"]
+    },
+    { "id": "6", "type": "say", "phrase": "p3" }
+  ],
+  "words": ["mfuko", "ghali", "kubwa", "ndogo", "kuchukua"]
+}

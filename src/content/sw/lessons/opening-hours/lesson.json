@@ -1,0 +1,48 @@
+{
+  "id": "opening-hours",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Benki imefunguliwa?" },
+    { "id": "2", "speaker": "Juma", "text": "Hapana, leo imefungwa." },
+    { "id": "3", "speaker": "Mei", "text": "Itafunguliwa lini?" },
+    { "id": "4", "speaker": "Juma", "text": "Kesho, Jumatatu, saa tatu." },
+    { "id": "5", "speaker": "Mei", "text": "Na Jumamosi?" },
+    { "id": "6", "speaker": "Juma", "text": "Asubuhi tu." },
+    { "id": "7", "speaker": "Mei", "text": "Tutaonana kesho!" }
+  ],
+  "phrases": [
+    { "id": "o1", "text": "Benki imefunguliwa?" },
+    { "id": "closed-today", "text": "Leo imefungwa." },
+    { "id": "o3", "text": "Itafunguliwa lini?" },
+    { "id": "o4", "text": "Kesho, Jumatatu, saa tatu." },
+    { "id": "o6", "text": "Asubuhi tu." },
+    { "id": "o7", "text": "Tutaonana kesho!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Jumatatu" },
+    { "id": "2", "text": "Ijumaa" },
+    { "id": "3", "text": "Jumamosi" },
+    { "id": "4", "text": "Jumapili" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "closed-today", "options": ["o1", "closed-today", "o6"] },
+    { "id": "2", "type": "listen", "phrase": "o7", "options": ["o7", "o3", "o4"] },
+    { "id": "3", "type": "order", "words": ["Kesho,", "Jumatatu,", "saa", "tatu."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Benki ___?",
+      "answer": "imefunguliwa",
+      "options": ["lini", "kesho", "imefunguliwa"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Tutaonana ___!",
+      "answer": "kesho",
+      "options": ["lini", "kesho", "imefungwa"]
+    },
+    { "id": "6", "type": "say", "phrase": "o3" }
+  ],
+  "words": ["kufungua", "kufunga", "kesho", "lini", "jumatatu", "wiki"]
+}

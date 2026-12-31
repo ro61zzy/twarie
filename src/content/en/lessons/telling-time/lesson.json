@@ -1,0 +1,40 @@
+{
+  "id": "telling-time",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Excuse me, what time is it?" },
+    { "id": "2", "speaker": "Amina", "text": "It's eight o'clock." },
+    { "id": "3", "speaker": "Mei", "text": "What time does the train leave?" },
+    { "id": "4", "speaker": "Amina", "text": "At half past eight." },
+    { "id": "5", "speaker": "Mei", "text": "I'm late!" },
+    { "id": "6", "speaker": "Amina", "text": "No, you have thirty minutes." }
+  ],
+  "phrases": [
+    { "id": "what-time", "text": "What time is it?" },
+    { "id": "h2", "text": "It's eight o'clock." },
+    { "id": "h3", "text": "What time does the train leave?" },
+    { "id": "h4", "text": "At half past eight." },
+    { "id": "h5", "text": "I'm late!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "seven in the morning" },
+    { "id": "2", "text": "eight in the morning" },
+    { "id": "3", "text": "twelve noon" },
+    { "id": "4", "text": "eight in the evening" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "h4", "options": ["h2", "h4", "h5"] },
+    { "id": "2", "type": "listen", "phrase": "h3", "options": ["h3", "what-time", "h5"] },
+    { "id": "3", "type": "order", "words": ["What", "time", "does", "the", "train", "leave?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "It's eight ___.",
+      "answer": "o'clock",
+      "options": ["o'clock", "late", "time"]
+    },
+    { "id": "5", "type": "fill", "text": "At ___ past eight.", "answer": "half", "options": ["half", "late", "time"] },
+    { "id": "6", "type": "say", "phrase": "what-time" }
+  ],
+  "words": ["time", "train", "morning", "evening", "late", "half"]
+}

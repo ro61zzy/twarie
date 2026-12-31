@@ -9,7 +9,11 @@
   "stage": "before-you-go",
   "lessons": ["taking-a-taxi", "where-is-it", "left-and-right", "on-the-bus", "arriving"]
 },
-  { "id": "money-and-time", "stage": "before-you-go", "lessons": [] },
+  {
+  "id": "money-and-time",
+  "stage": "before-you-go",
+  "lessons": ["one-to-ten", "too-expensive", "paying", "telling-time", "opening-hours"]
+},
   { "id": "food", "stage": "settling-in", "lessons": [] },
   { "id": "introducing-yourself", "stage": "settling-in", "lessons": [] },
   { "id": "home", "stage": "settling-in", "lessons": [] },

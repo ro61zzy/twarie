@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Compter jusqu'à dix",
+  "setting": "Mei achète des œufs à Njeri, et elles les comptent ensemble.",
+  "scene": {
+    "1": "Combien d'œufs voulez-vous ?",
+    "2": "Dix, s'il vous plaît.",
+    "3": "Un, deux, trois, quatre, cinq…",
+    "4": "Six, sept, huit, neuf, dix !",
+    "5": "Vous comptez bien !",
+    "6": "Encore un, s'il vous plaît."
+  },
+  "phrases": {
+    "n1": { "meaning": "Combien d'œufs voulez-vous ?" },
+    "n3": { "meaning": "Un, deux, trois, quatre, cinq…" },
+    "n4": {
+      "meaning": "Six, sept, huit, neuf, dix !",
+      "note": "Les Chinois comptent jusqu'à dix d'une seule main. Demandez qu'on vous montre le six : on dirait un téléphone."
+    },
+    "n5": { "meaning": "Vous comptez bien !" },
+    "n6": { "meaning": "Encore un, s'il vous plaît." }
+  },
+  "pattern": {
+    "title": "Nombre, gè, chose",
+    "explanation": "Mettez « gè » entre le nombre et la plupart des choses : « sān gè rén ». Les jours n'en ont pas besoin. Et deux choses se disent « liǎng », pas « èr ».",
+    "examples": { "1": "deux œufs", "2": "trois personnes", "3": "quatre jours", "4": "dix shillings" }
+  },
+  "practice": {
+    "3": "Six, sept, huit, neuf, dix !",
+    "4": "Combien d'œufs voulez-vous ?",
+    "5": "Encore un, s'il vous plaît."
+  },
+  "mission": "Aujourd'hui, comptez tout : les marches, les voitures, les tasses. À dix, recommencez à un."
+}

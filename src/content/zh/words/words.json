@@ -418,5 +418,201 @@
     "reading": "mìmǎ",
     "example": "我忘了密码。",
     "exampleReading": "Wǒ wàng le mìmǎ."
+  },
+  {
+    "id": "two",
+    "word": "二",
+    "reading": "èr",
+    "example": "今天是二月二号。",
+    "exampleReading": "Jīntiān shì èr yuè èr hào."
+  },
+  {
+    "id": "three",
+    "word": "三",
+    "reading": "sān",
+    "example": "我有三个朋友。",
+    "exampleReading": "Wǒ yǒu sān gè péngyou."
+  },
+  {
+    "id": "four",
+    "word": "四",
+    "reading": "sì",
+    "example": "我住四楼。",
+    "exampleReading": "Wǒ zhù sì lóu."
+  },
+  {
+    "id": "five",
+    "word": "五",
+    "reading": "wǔ",
+    "example": "请等五分钟。",
+    "exampleReading": "Qǐng děng wǔ fēnzhōng."
+  },
+  {
+    "id": "ten",
+    "word": "十",
+    "reading": "shí",
+    "example": "请数到十。",
+    "exampleReading": "Qǐng shǔ dào shí."
+  },
+  {
+    "id": "egg",
+    "word": "鸡蛋",
+    "reading": "jīdàn",
+    "example": "我每天早上吃一个鸡蛋。",
+    "exampleReading": "Wǒ měi tiān zǎoshang chī yí gè jīdàn."
+  },
+  {
+    "id": "bag",
+    "word": "包",
+    "reading": "bāo",
+    "example": "我的包很重。",
+    "exampleReading": "Wǒ de bāo hěn zhòng."
+  },
+  {
+    "id": "expensive",
+    "word": "贵",
+    "reading": "guì",
+    "example": "这个手机很贵。",
+    "exampleReading": "Zhège shǒujī hěn guì."
+  },
+  {
+    "id": "big",
+    "word": "大",
+    "reading": "dà",
+    "example": "房子很大。",
+    "exampleReading": "Fángzi hěn dà."
+  },
+  {
+    "id": "small",
+    "word": "小",
+    "reading": "xiǎo",
+    "example": "房间很小。",
+    "exampleReading": "Fángjiān hěn xiǎo."
+  },
+  {
+    "id": "take",
+    "word": "拿",
+    "reading": "ná",
+    "example": "请拿这个。",
+    "exampleReading": "Qǐng ná zhège."
+  },
+  {
+    "id": "money",
+    "word": "钱",
+    "reading": "qián",
+    "example": "我没有钱。",
+    "exampleReading": "Wǒ méiyǒu qián."
+  },
+  {
+    "id": "pay",
+    "word": "付款",
+    "reading": "fùkuǎn",
+    "example": "在哪里付款？",
+    "exampleReading": "Zài nǎlǐ fùkuǎn?"
+  },
+  {
+    "id": "phone",
+    "word": "手机",
+    "reading": "shǒujī",
+    "example": "我的手机是新的。",
+    "exampleReading": "Wǒ de shǒujī shì xīn de."
+  },
+  {
+    "id": "card",
+    "word": "卡",
+    "reading": "kǎ",
+    "example": "我有一张卡。",
+    "exampleReading": "Wǒ yǒu yì zhāng kǎ."
+  },
+  {
+    "id": "receipt",
+    "word": "收据",
+    "reading": "shōujù",
+    "example": "请给我收据。",
+    "exampleReading": "Qǐng gěi wǒ shōujù."
+  },
+  {
+    "id": "time",
+    "word": "时间",
+    "reading": "shíjiān",
+    "example": "我没有时间。",
+    "exampleReading": "Wǒ méiyǒu shíjiān."
+  },
+  {
+    "id": "train",
+    "word": "火车",
+    "reading": "huǒchē",
+    "example": "火车很快。",
+    "exampleReading": "Huǒchē hěn kuài."
+  },
+  {
+    "id": "morning",
+    "word": "早上",
+    "reading": "zǎoshang",
+    "example": "我早上喝咖啡。",
+    "exampleReading": "Wǒ zǎoshang hē kāfēi."
+  },
+  {
+    "id": "evening",
+    "word": "晚上",
+    "reading": "wǎnshang",
+    "example": "晚上我们一起吃饭。",
+    "exampleReading": "Wǎnshang wǒmen yìqǐ chīfàn."
+  },
+  {
+    "id": "late",
+    "word": "迟到",
+    "reading": "chídào",
+    "example": "他总是迟到。",
+    "exampleReading": "Tā zǒngshì chídào."
+  },
+  {
+    "id": "half",
+    "word": "半",
+    "reading": "bàn",
+    "example": "现在三点半。",
+    "exampleReading": "Xiànzài sān diǎn bàn."
+  },
+  {
+    "id": "open",
+    "word": "开门",
+    "reading": "kāi mén",
+    "example": "商店九点开门。",
+    "exampleReading": "Shāngdiàn jiǔ diǎn kāi mén."
+  },
+  {
+    "id": "closed",
+    "word": "关门",
+    "reading": "guān mén",
+    "example": "商店六点关门。",
+    "exampleReading": "Shāngdiàn liù diǎn guān mén."
+  },
+  {
+    "id": "tomorrow",
+    "word": "明天",
+    "reading": "míngtiān",
+    "example": "我明天工作。",
+    "exampleReading": "Wǒ míngtiān gōngzuò."
+  },
+  {
+    "id": "when",
+    "word": "什么时候",
+    "reading": "shénme shíhou",
+    "example": "你什么时候来？",
+    "exampleReading": "Nǐ shénme shíhou lái?"
+  },
+  {
+    "id": "monday",
+    "word": "星期一",
+    "reading": "xīngqīyī",
+    "example": "我星期一开始。",
+    "exampleReading": "Wǒ xīngqīyī kāishǐ."
+  },
+  {
+    "id": "week",
+    "word": "星期",
+    "reading": "xīngqī",
+    "example": "我在这里住一个星期。",
+    "exampleReading": "Wǒ zài zhèlǐ zhù yí gè xīngqī."
   }
 ]
