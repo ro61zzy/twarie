@@ -15,11 +15,12 @@ import {
   ScenePart,
   type LessonPartProps,
 } from '@/features/lessons/lesson-parts';
+import { RolePlayPart } from '@/features/lessons/role-play-part';
 import { useFinishedLessons } from '@/features/lessons/use-finished-lessons';
 import { useSeenWords } from '@/features/lessons/use-seen-words';
 import { stopSpeaking } from '@/services/speech';
 
-const PARTS = [ScenePart, PhrasesPart, PatternPart, PracticePart, MissionPart];
+const PARTS = [ScenePart, PhrasesPart, PatternPart, PracticePart, RolePlayPart, MissionPart];
 
 export default function LessonScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();

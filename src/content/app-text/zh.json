@@ -47,5 +47,13 @@
   "tryAgain": "不太对，再试一次。",
   "undo": "撤销",
   "chooseMeaning": "选出意思",
-  "noVoice": "你的设备没有这种语言的语音。你可以阅读全部内容，但暂时无法在这里听发音。"
+  "noVoice": "你的设备没有这种语言的语音。你可以阅读全部内容，但暂时无法在这里听发音。",
+  "rolePlay": "轮到你说了",
+  "chooseRole": "你想扮演谁？其他人由应用来扮演。",
+  "playTogether": "身边有人吗？每人选一个角色，轮流拿手机。",
+  "yourTurn": "轮到你了。这句话怎么说？",
+  "checkLine": "我说了，给我看",
+  "nextLine": "下一句",
+  "sceneFinished": "你刚刚完成了一整段对话！",
+  "changeRole": "换一个角色"
 }

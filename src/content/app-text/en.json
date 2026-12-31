@@ -47,5 +47,13 @@
   "tryAgain": "Not quite. Try again.",
   "undo": "Undo",
   "chooseMeaning": "Choose the meaning",
-  "noVoice": "Your device has no voice for this language. You can read everything, but not hear it here yet."
+  "noVoice": "Your device has no voice for this language. You can read everything, but not hear it here yet.",
+  "rolePlay": "Your turn to talk",
+  "chooseRole": "Who do you want to be? The app plays everyone else.",
+  "playTogether": "Is someone with you? Take a role each and pass the phone.",
+  "yourTurn": "Your turn. How do you say this?",
+  "checkLine": "I said it, show me",
+  "nextLine": "Next line",
+  "sceneFinished": "You just had a whole conversation!",
+  "changeRole": "Play someone else"
 }

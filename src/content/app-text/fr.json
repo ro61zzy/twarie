@@ -47,5 +47,13 @@
   "tryAgain": "Pas tout à fait. Réessayez.",
   "undo": "Annuler",
   "chooseMeaning": "Choisissez le sens",
-  "noVoice": "Votre appareil n'a pas de voix pour cette langue. Vous pouvez tout lire, mais pas encore l'écouter ici."
+  "noVoice": "Votre appareil n'a pas de voix pour cette langue. Vous pouvez tout lire, mais pas encore l'écouter ici.",
+  "rolePlay": "À vous de parler",
+  "chooseRole": "Qui voulez-vous être ? L'application joue les autres.",
+  "playTogether": "Vous n'êtes pas seul ? Prenez chacun un rôle et passez-vous le téléphone.",
+  "yourTurn": "À vous. Comment dites-vous ceci ?",
+  "checkLine": "Je l'ai dit, montrez-moi",
+  "nextLine": "Ligne suivante",
+  "sceneFinished": "Vous venez d'avoir une vraie conversation !",
+  "changeRole": "Jouer un autre rôle"
 }

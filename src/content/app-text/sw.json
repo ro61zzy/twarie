@@ -47,5 +47,13 @@
   "tryAgain": "Bado kidogo. Jaribu tena.",
   "undo": "Tendua",
   "chooseMeaning": "Chagua maana",
-  "noVoice": "Kifaa chako hakina sauti ya lugha hii. Unaweza kusoma kila kitu, lakini bado huwezi kusikiliza hapa."
+  "noVoice": "Kifaa chako hakina sauti ya lugha hii. Unaweza kusoma kila kitu, lakini bado huwezi kusikiliza hapa.",
+  "rolePlay": "Zamu yako kuongea",
+  "chooseRole": "Unataka kuwa nani? Programu itaigiza wengine wote.",
+  "playTogether": "Uko na mtu? Kila mmoja achague mhusika, kisha mpokezane simu.",
+  "yourTurn": "Zamu yako. Utasemaje hivi?",
+  "checkLine": "Nimesema, nionyeshe",
+  "nextLine": "Mstari unaofuata",
+  "sceneFinished": "Umefanya mazungumzo kamili!",
+  "changeRole": "Igiza mtu mwingine"
 }
