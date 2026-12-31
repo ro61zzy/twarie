@@ -236,5 +236,187 @@
     "reading": "zhèlǐ",
     "example": "我住在这里。",
     "exampleReading": "Wǒ zhù zài zhèlǐ."
+  },
+  {
+    "id": "taxi",
+    "word": "出租车",
+    "reading": "chūzūchē",
+    "example": "出租车在外面。",
+    "exampleReading": "Chūzūchē zài wàimiàn."
+  },
+  {
+    "id": "address",
+    "word": "地址",
+    "reading": "dìzhǐ",
+    "example": "你的地址是什么？",
+    "exampleReading": "Nǐ de dìzhǐ shì shénme?"
+  },
+  {
+    "id": "minute",
+    "word": "分钟",
+    "reading": "fēnzhōng",
+    "example": "等一分钟。",
+    "exampleReading": "Děng yì fēnzhōng."
+  },
+  {
+    "id": "stop",
+    "word": "停",
+    "reading": "tíng",
+    "example": "请在这里停。",
+    "exampleReading": "Qǐng zài zhèlǐ tíng."
+  },
+  {
+    "id": "wait",
+    "word": "等",
+    "reading": "děng",
+    "example": "我在等车。",
+    "exampleReading": "Wǒ zài děng chē."
+  },
+  {
+    "id": "station",
+    "word": "车站",
+    "reading": "chēzhàn",
+    "example": "车站很大。",
+    "exampleReading": "Chēzhàn hěn dà."
+  },
+  {
+    "id": "near",
+    "word": "附近",
+    "reading": "fùjìn",
+    "example": "我住在市场附近。",
+    "exampleReading": "Wǒ zhù zài shìchǎng fùjìn."
+  },
+  {
+    "id": "far",
+    "word": "远",
+    "reading": "yuǎn",
+    "example": "机场很远。",
+    "exampleReading": "Jīchǎng hěn yuǎn."
+  },
+  {
+    "id": "bank",
+    "word": "银行",
+    "reading": "yínháng",
+    "example": "银行关门了。",
+    "exampleReading": "Yínháng guān mén le."
+  },
+  {
+    "id": "come",
+    "word": "来",
+    "reading": "lái",
+    "example": "请来这里。",
+    "exampleReading": "Qǐng lái zhèlǐ."
+  },
+  {
+    "id": "market",
+    "word": "市场",
+    "reading": "shìchǎng",
+    "example": "我们去市场。",
+    "exampleReading": "Wǒmen qù shìchǎng."
+  },
+  {
+    "id": "left",
+    "word": "左边",
+    "reading": "zuǒbian",
+    "example": "我的房子在左边。",
+    "exampleReading": "Wǒ de fángzi zài zuǒbian."
+  },
+  {
+    "id": "right",
+    "word": "右边",
+    "reading": "yòubian",
+    "example": "银行在右边。",
+    "exampleReading": "Yínháng zài yòubian."
+  },
+  {
+    "id": "straight",
+    "word": "一直",
+    "reading": "yìzhí",
+    "example": "一直走。",
+    "exampleReading": "Yìzhí zǒu."
+  },
+  {
+    "id": "then",
+    "word": "然后",
+    "reading": "ránhòu",
+    "example": "先喝茶，然后工作。",
+    "exampleReading": "Xiān hē chá, ránhòu gōngzuò."
+  },
+  {
+    "id": "school",
+    "word": "学校",
+    "reading": "xuéxiào",
+    "example": "学校很近。",
+    "exampleReading": "Xuéxiào hěn jìn."
+  },
+  {
+    "id": "bus",
+    "word": "公共汽车",
+    "reading": "gōnggòng qìchē",
+    "example": "公共汽车满了。",
+    "exampleReading": "Gōnggòng qìchē mǎn le."
+  },
+  {
+    "id": "town",
+    "word": "市中心",
+    "reading": "shì zhōngxīn",
+    "example": "我在市中心工作。",
+    "exampleReading": "Wǒ zài shì zhōngxīn gōngzuò."
+  },
+  {
+    "id": "fare",
+    "word": "车票",
+    "reading": "chēpiào",
+    "example": "车票五十先令。",
+    "exampleReading": "Chēpiào wǔshí xiānlìng."
+  },
+  {
+    "id": "get-off",
+    "word": "下车",
+    "reading": "xià chē",
+    "example": "我在学校下车。",
+    "exampleReading": "Wǒ zài xuéxiào xià chē."
+  },
+  {
+    "id": "tell",
+    "word": "告诉",
+    "reading": "gàosu",
+    "example": "告诉我你的名字。",
+    "exampleReading": "Gàosu wǒ nǐ de míngzi."
+  },
+  {
+    "id": "key",
+    "word": "钥匙",
+    "reading": "yàoshi",
+    "example": "我的钥匙丢了。",
+    "exampleReading": "Wǒ de yàoshi diū le."
+  },
+  {
+    "id": "room",
+    "word": "房间",
+    "reading": "fángjiān",
+    "example": "房间很干净。",
+    "exampleReading": "Fángjiān hěn gānjìng."
+  },
+  {
+    "id": "name",
+    "word": "名字",
+    "reading": "míngzi",
+    "example": "她的名字是梅。",
+    "exampleReading": "Tā de míngzi shì Méi."
+  },
+  {
+    "id": "booking",
+    "word": "预订",
+    "reading": "yùdìng",
+    "example": "我的预订是三天。",
+    "exampleReading": "Wǒ de yùdìng shì sān tiān."
+  },
+  {
+    "id": "password",
+    "word": "密码",
+    "reading": "mìmǎ",
+    "example": "我忘了密码。",
+    "exampleReading": "Wǒ wàng le mìmǎ."
   }
 ]

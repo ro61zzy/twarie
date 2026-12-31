@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "Kushoto, kulia, moja kwa moja",
+  "setting": "Mei anataka kununua mboga lakini hajui soko liko wapi. Amina anajua njia.",
+  "scene": {
+    "1": "Nitafikaje sokoni?",
+    "2": "Nenda moja kwa moja.",
+    "3": "Kisha pinda kushoto kwenye shule.",
+    "4": "Kushoto au kulia?",
+    "5": "Kushoto. Soko liko upande wa kulia.",
+    "6": "Moja kwa moja, kisha kushoto. Asante!"
+  },
+  "phrases": {
+    "d1": { "meaning": "Nitafikaje sokoni?" },
+    "d2": {
+      "meaning": "Nenda moja kwa moja.",
+      "note": "Mei anarudia maelekezo mwishoni. Fanya hivyo pia, ili uwe na uhakika."
+    },
+    "turn-left": { "meaning": "Pinda kushoto." },
+    "turn-right": { "meaning": "Pinda kulia." },
+    "d4": { "meaning": "Kushoto au kulia?" }
+  },
+  "pattern": {
+    "title": "Turn left, on the left",
+    "explanation": "Kugeuka: \"turn left\". Mahali kitu kilipo: \"on the left\", yaani \"upande wa kushoto\". Usisahau \"on the\".",
+    "examples": {
+      "1": "Pinda kushoto.",
+      "2": "Pinda kulia.",
+      "3": "Soko liko upande wa kushoto.",
+      "4": "Soko liko upande wa kulia."
+    }
+  },
+  "practice": {
+    "3": "Kisha pinda kushoto kwenye shule.",
+    "4": "Nenda moja kwa moja.",
+    "5": "Kushoto au kulia?"
+  },
+  "mission": "Ukitembea mahali tena, jipe maelekezo kwa sauti: moja kwa moja, kushoto, kulia."
+}

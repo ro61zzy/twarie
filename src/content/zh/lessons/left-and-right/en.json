@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Left, right, straight on",
+  "setting": "Mei wants to buy vegetables but can't find the market. Amina knows the way.",
+  "scene": {
+    "1": "How do I get to the market?",
+    "2": "Go straight on.",
+    "3": "Then turn left at the school.",
+    "4": "Left or right?",
+    "5": "Left. The market is on the right.",
+    "6": "Straight on, then left. Thank you!"
+  },
+  "phrases": {
+    "d1": { "meaning": "How do I get to the market?", "note": "Word for word: \"go market, how walk?\"" },
+    "d2": { "meaning": "Go straight on." },
+    "turn-left": { "meaning": "Turn left." },
+    "turn-right": { "meaning": "Turn right." },
+    "d4": { "meaning": "Left or right?" }
+  },
+  "pattern": {
+    "title": "Turning, and being there",
+    "explanation": "To turn, add \"zhuǎn\": \"zuǒ zhuǎn\". For where something is, use \"zài … bian\": \"zài zuǒbian\", at the left side.",
+    "examples": { "1": "Turn left.", "2": "Turn right.", "3": "The market is on the left.", "4": "The market is on the right." }
+  },
+  "practice": {
+    "3": "Then turn left at the school.",
+    "4": "Go straight on.",
+    "5": "Left or right?"
+  },
+  "mission": "Give yourself directions out loud the next time you walk somewhere: straight on, left, right."
+}

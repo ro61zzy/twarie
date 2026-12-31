@@ -168,5 +168,135 @@
     "id": "hapa",
     "word": "hapa",
     "example": "Ninaishi hapa."
+  },
+  {
+    "id": "teksi",
+    "word": "teksi",
+    "example": "Teksi iko nje."
+  },
+  {
+    "id": "anwani",
+    "word": "anwani",
+    "example": "Anwani yako ni gani?"
+  },
+  {
+    "id": "dakika",
+    "word": "dakika",
+    "example": "Subiri dakika moja."
+  },
+  {
+    "id": "kusimama",
+    "word": "kusimama",
+    "example": "Tafadhali simama hapa."
+  },
+  {
+    "id": "kusubiri",
+    "word": "kusubiri",
+    "example": "Ninasubiri basi."
+  },
+  {
+    "id": "kituo",
+    "word": "kituo",
+    "example": "Kituo ni kikubwa."
+  },
+  {
+    "id": "karibu-na",
+    "word": "karibu na",
+    "example": "Ninaishi karibu na soko."
+  },
+  {
+    "id": "mbali",
+    "word": "mbali",
+    "example": "Uwanja wa ndege ni mbali."
+  },
+  {
+    "id": "benki",
+    "word": "benki",
+    "example": "Benki imefungwa."
+  },
+  {
+    "id": "kuja",
+    "word": "kuja",
+    "example": "Njoo hapa, tafadhali."
+  },
+  {
+    "id": "soko",
+    "word": "soko",
+    "example": "Soko ni kubwa."
+  },
+  {
+    "id": "kushoto",
+    "word": "kushoto",
+    "example": "Nyumba yangu iko kushoto."
+  },
+  {
+    "id": "kulia",
+    "word": "kulia",
+    "example": "Benki iko kulia."
+  },
+  {
+    "id": "moja-kwa-moja",
+    "word": "moja kwa moja",
+    "example": "Nenda moja kwa moja."
+  },
+  {
+    "id": "kisha",
+    "word": "kisha",
+    "example": "Kwanza chai, kisha kazi."
+  },
+  {
+    "id": "shule",
+    "word": "shule",
+    "example": "Shule iko karibu."
+  },
+  {
+    "id": "basi",
+    "word": "basi",
+    "example": "Basi limejaa."
+  },
+  {
+    "id": "mji",
+    "word": "mji",
+    "example": "Mji huu ni mkubwa."
+  },
+  {
+    "id": "nauli",
+    "word": "nauli",
+    "example": "Nauli ni shilingi hamsini."
+  },
+  {
+    "id": "kushuka",
+    "word": "kushuka",
+    "example": "Ninashuka kwenye shule."
+  },
+  {
+    "id": "kuambia",
+    "word": "kuambia",
+    "example": "Niambie jina lako."
+  },
+  {
+    "id": "ufunguo",
+    "word": "ufunguo",
+    "example": "Nimepoteza ufunguo wangu."
+  },
+  {
+    "id": "chumba",
+    "word": "chumba",
+    "example": "Chumba ni safi."
+  },
+  {
+    "id": "jina",
+    "word": "jina",
+    "example": "Jina lake ni Mei."
+  },
+  {
+    "id": "nafasi",
+    "word": "nafasi",
+    "example": "Kuna nafasi leo?"
+  },
+  {
+    "id": "nenosiri",
+    "word": "nenosiri",
+    "example": "Nimesahau nenosiri."
   }
 ]

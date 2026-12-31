@@ -1,0 +1,40 @@
+{
+  "id": "taking-a-taxi",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Habari za asubuhi. Anwani hii, tafadhali." },
+    { "id": "2", "speaker": "Juma", "text": "Sawa. Ingia." },
+    { "id": "3", "speaker": "Mei", "text": "Ni pesa ngapi?" },
+    { "id": "4", "speaker": "Juma", "text": "Shilingi mia nane." },
+    { "id": "5", "speaker": "Mei", "text": "Inachukua muda gani?" },
+    { "id": "6", "speaker": "Juma", "text": "Dakika ishirini." },
+    { "id": "7", "speaker": "Mei", "text": "Simama hapa, tafadhali." }
+  ],
+  "phrases": [
+    { "id": "address", "text": "Anwani hii, tafadhali." },
+    { "id": "t3", "text": "Ni pesa ngapi?" },
+    { "id": "t5", "text": "Inachukua muda gani?" },
+    { "id": "t6", "text": "Dakika ishirini." },
+    { "id": "t7", "text": "Simama hapa, tafadhali." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Simama hapa, tafadhali." },
+    { "id": "2", "text": "Subiri hapa, tafadhali." },
+    { "id": "3", "text": "Nenda polepole, tafadhali." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "t5", "options": ["t3", "t5", "address"] },
+    { "id": "2", "type": "listen", "phrase": "t7", "options": ["t7", "t6", "t5"] },
+    { "id": "3", "type": "order", "words": ["Simama", "hapa,", "tafadhali."] },
+    { "id": "4", "type": "fill", "text": "Inachukua ___ gani?", "answer": "muda", "options": ["bei", "hapa", "muda"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "___ ishirini.",
+      "answer": "Dakika",
+      "options": ["Dakika", "Simama", "Anwani"]
+    },
+    { "id": "6", "type": "say", "phrase": "t7" }
+  ],
+  "words": ["teksi", "anwani", "dakika", "kusimama", "kusubiri"]
+}

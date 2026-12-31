@@ -1,0 +1,46 @@
+{
+  "id": "taking-a-taxi",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Good morning. To this address, please." },
+    { "id": "2", "speaker": "Juma", "text": "Of course. Get in." },
+    { "id": "3", "speaker": "Mei", "text": "How much is it?" },
+    { "id": "4", "speaker": "Juma", "text": "Eight hundred shillings." },
+    { "id": "5", "speaker": "Mei", "text": "How long does it take?" },
+    { "id": "6", "speaker": "Juma", "text": "Twenty minutes." },
+    { "id": "7", "speaker": "Mei", "text": "Stop here, please." }
+  ],
+  "phrases": [
+    { "id": "address", "text": "To this address, please." },
+    { "id": "t3", "text": "How much is it?" },
+    { "id": "t5", "text": "How long does it take?" },
+    { "id": "t6", "text": "Twenty minutes." },
+    { "id": "t7", "text": "Stop here, please." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Stop here, please." },
+    { "id": "2", "text": "Wait here, please." },
+    { "id": "3", "text": "Go slowly, please." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "t5", "options": ["t3", "t5", "address"] },
+    { "id": "2", "type": "listen", "phrase": "t7", "options": ["t7", "t6", "t5"] },
+    { "id": "3", "type": "order", "words": ["Stop", "here,", "please."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "How ___ does it take?",
+      "answer": "long",
+      "options": ["long", "please", "much"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Twenty ___.",
+      "answer": "minutes",
+      "options": ["please", "minutes", "address"]
+    },
+    { "id": "6", "type": "say", "phrase": "t7" }
+  ],
+  "words": ["taxi", "address", "minute", "stop", "wait"]
+}

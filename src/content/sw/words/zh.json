@@ -134,5 +134,109 @@
   "hapa": {
     "meaning": "这里",
     "translation": "我住在这里。"
+  },
+  "teksi": {
+    "meaning": "出租车",
+    "translation": "出租车在外面。"
+  },
+  "anwani": {
+    "meaning": "地址",
+    "translation": "你的地址是什么？"
+  },
+  "dakika": {
+    "meaning": "分钟",
+    "translation": "等一分钟。"
+  },
+  "kusimama": {
+    "meaning": "停",
+    "translation": "请在这里停。"
+  },
+  "kusubiri": {
+    "meaning": "等",
+    "translation": "我在等车。"
+  },
+  "kituo": {
+    "meaning": "车站",
+    "translation": "车站很大。"
+  },
+  "karibu-na": {
+    "meaning": "附近",
+    "translation": "我住在市场附近。"
+  },
+  "mbali": {
+    "meaning": "远",
+    "translation": "机场很远。"
+  },
+  "benki": {
+    "meaning": "银行",
+    "translation": "银行关门了。"
+  },
+  "kuja": {
+    "meaning": "来",
+    "translation": "请来这里。"
+  },
+  "soko": {
+    "meaning": "市场",
+    "translation": "市场很大。"
+  },
+  "kushoto": {
+    "meaning": "左边",
+    "translation": "我的房子在左边。"
+  },
+  "kulia": {
+    "meaning": "右边",
+    "translation": "银行在右边。"
+  },
+  "moja-kwa-moja": {
+    "meaning": "一直",
+    "translation": "一直走。"
+  },
+  "kisha": {
+    "meaning": "然后",
+    "translation": "先喝茶，然后工作。"
+  },
+  "shule": {
+    "meaning": "学校",
+    "translation": "学校很近。"
+  },
+  "basi": {
+    "meaning": "公共汽车",
+    "translation": "公共汽车满了。"
+  },
+  "mji": {
+    "meaning": "城镇",
+    "translation": "这座城很大。"
+  },
+  "nauli": {
+    "meaning": "车票",
+    "translation": "车票五十先令。"
+  },
+  "kushuka": {
+    "meaning": "下车",
+    "translation": "我在学校下车。"
+  },
+  "kuambia": {
+    "meaning": "告诉",
+    "translation": "告诉我你的名字。"
+  },
+  "ufunguo": {
+    "meaning": "钥匙",
+    "translation": "我的钥匙丢了。"
+  },
+  "chumba": {
+    "meaning": "房间",
+    "translation": "房间很干净。"
+  },
+  "jina": {
+    "meaning": "名字",
+    "translation": "她的名字是梅。"
+  },
+  "nafasi": {
+    "meaning": "空位，预订",
+    "translation": "今天有空位吗？"
+  },
+  "nenosiri": {
+    "meaning": "密码",
+    "translation": "我忘了密码。"
   }
 }

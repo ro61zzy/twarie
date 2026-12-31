@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "I have a booking",
+  "setting": "Wanjiku reaches the guesthouse where she will spend her first days. Sophie is at the desk.",
+  "scene": {
+    "1": "Hello. I have a booking.",
+    "2": "What is your name?",
+    "3": "My name is Wanjiku.",
+    "4": "For how many days?",
+    "5": "Three days.",
+    "6": "Here is your key. Room four.",
+    "7": "What is the Wi-Fi password?"
+  },
+  "phrases": {
+    "booking": { "meaning": "I have a booking." },
+    "a2": { "meaning": "What is your name?" },
+    "a3": { "meaning": "My name is Wanjiku.", "note": "Word for word: \"I call myself Wanjiku\"." },
+    "a5": { "meaning": "Three days." },
+    "your-key": { "meaning": "Here is your key." },
+    "a7": { "meaning": "What is the Wi-Fi password?" }
+  },
+  "pattern": {
+    "title": "Mon, ma, votre",
+    "explanation": "\"My\" is \"mon\" or \"ma\", depending on the thing: \"mon nom\", \"ma clé\". With strangers, \"your\" is always \"votre\" for one thing.",
+    "examples": { "1": "my key", "2": "your key", "3": "my name", "4": "your name" }
+  },
+  "practice": {
+    "3": "What is your name?",
+    "4": "My name is Wanjiku.",
+    "5": "Three days."
+  },
+  "mission": "Practise arriving: say hello, say your name, and say how many days you are staying. Do it until it feels boring."
+}

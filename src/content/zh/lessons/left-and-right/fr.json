@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "À gauche, à droite, tout droit",
+  "setting": "Mei veut acheter des légumes, mais elle ne trouve pas le marché. Amina connaît le chemin.",
+  "scene": {
+    "1": "Comment aller au marché ?",
+    "2": "Allez tout droit.",
+    "3": "Puis tournez à gauche à l'école.",
+    "4": "À gauche ou à droite ?",
+    "5": "À gauche. Le marché est à droite.",
+    "6": "Tout droit, puis à gauche. Merci !"
+  },
+  "phrases": {
+    "d1": { "meaning": "Comment aller au marché ?", "note": "Mot à mot : « aller marché, comment marcher ? »" },
+    "d2": { "meaning": "Allez tout droit." },
+    "turn-left": { "meaning": "Tournez à gauche." },
+    "turn-right": { "meaning": "Tournez à droite." },
+    "d4": { "meaning": "À gauche ou à droite ?" }
+  },
+  "pattern": {
+    "title": "Tourner, et se trouver",
+    "explanation": "Pour tourner, ajoutez « zhuǎn » : « zuǒ zhuǎn ». Pour situer, dites « zài … bian » : « zài zuǒbian ».",
+    "examples": {
+      "1": "Tournez à gauche.",
+      "2": "Tournez à droite.",
+      "3": "Le marché est à gauche.",
+      "4": "Le marché est à droite."
+    }
+  },
+  "practice": {
+    "3": "Puis tournez à gauche à l'école.",
+    "4": "Allez tout droit.",
+    "5": "À gauche ou à droite ?"
+  },
+  "mission": "La prochaine fois que vous marchez quelque part, guidez-vous à voix haute : tout droit, à gauche, à droite."
+}

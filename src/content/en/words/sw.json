@@ -134,5 +134,109 @@
   "here": {
     "meaning": "hapa",
     "translation": "Ninaishi hapa."
+  },
+  "taxi": {
+    "meaning": "teksi",
+    "translation": "Teksi iko nje."
+  },
+  "address": {
+    "meaning": "anwani",
+    "translation": "Anwani yako ni gani?"
+  },
+  "minute": {
+    "meaning": "dakika",
+    "translation": "Subiri dakika moja."
+  },
+  "stop": {
+    "meaning": "kusimama",
+    "translation": "Tafadhali simama hapa."
+  },
+  "wait": {
+    "meaning": "kusubiri",
+    "translation": "Ninasubiri basi."
+  },
+  "station": {
+    "meaning": "kituo",
+    "translation": "Kituo ni kikubwa."
+  },
+  "near": {
+    "meaning": "karibu na",
+    "translation": "Ninaishi karibu na soko."
+  },
+  "far": {
+    "meaning": "mbali",
+    "translation": "Uwanja wa ndege ni mbali."
+  },
+  "bank": {
+    "meaning": "benki",
+    "translation": "Benki imefungwa."
+  },
+  "come": {
+    "meaning": "kuja",
+    "translation": "Njoo hapa, tafadhali."
+  },
+  "market": {
+    "meaning": "soko",
+    "translation": "Tunaenda sokoni."
+  },
+  "left": {
+    "meaning": "kushoto",
+    "translation": "Nyumba yangu iko kushoto."
+  },
+  "right": {
+    "meaning": "kulia",
+    "translation": "Benki iko kulia."
+  },
+  "straight": {
+    "meaning": "moja kwa moja",
+    "translation": "Nenda moja kwa moja."
+  },
+  "then": {
+    "meaning": "kisha",
+    "translation": "Kwanza chai, kisha kazi."
+  },
+  "school": {
+    "meaning": "shule",
+    "translation": "Shule iko karibu."
+  },
+  "bus": {
+    "meaning": "basi",
+    "translation": "Basi limejaa."
+  },
+  "town": {
+    "meaning": "mji, mjini",
+    "translation": "Ninafanya kazi mjini."
+  },
+  "fare": {
+    "meaning": "nauli",
+    "translation": "Nauli ni shilingi hamsini."
+  },
+  "get-off": {
+    "meaning": "kushuka",
+    "translation": "Ninashuka kwenye shule."
+  },
+  "tell": {
+    "meaning": "kuambia",
+    "translation": "Niambie jina lako."
+  },
+  "key": {
+    "meaning": "ufunguo",
+    "translation": "Nimepoteza ufunguo wangu."
+  },
+  "room": {
+    "meaning": "chumba",
+    "translation": "Chumba ni safi."
+  },
+  "name": {
+    "meaning": "jina",
+    "translation": "Jina lake ni Mei."
+  },
+  "booking": {
+    "meaning": "nafasi iliyowekwa",
+    "translation": "Nimeweka nafasi ya siku tatu."
+  },
+  "password": {
+    "meaning": "nenosiri",
+    "translation": "Nimesahau nenosiri."
   }
 }

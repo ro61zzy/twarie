@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "On the bus",
+  "setting": "Mei takes a matatu, a shared minibus, for the first time. Juma collects the money.",
+  "scene": {
+    "1": "Does this bus go to town?",
+    "2": "Yes, get on!",
+    "3": "How much is the fare?",
+    "4": "Fifty shillings.",
+    "5": "Please tell me where to get off.",
+    "6": "This is your stop.",
+    "7": "Thank you. I'm getting off here."
+  },
+  "phrases": {
+    "b1": { "meaning": "Does this bus go to town?" },
+    "b2": { "meaning": "Yes, get on!" },
+    "b3": { "meaning": "How much is the fare?" },
+    "b5": { "meaning": "Please tell me where to get off." },
+    "b6": { "meaning": "This is your stop." },
+    "getting-off": { "meaning": "I'm getting off here.", "note": "On a matatu, people also just call out \"Shukisha!\" (let me off)." }
+  },
+  "pattern": {
+    "title": "The front of the verb matches",
+    "explanation": "\"Ninapanda\" is I get on. For the bus, the front changes to \"li-\": \"linaenda\", it goes. \"-na-\" still means now.",
+    "examples": { "1": "The bus goes to town.", "2": "Does the bus go to town?", "3": "I'm getting on.", "4": "I'm getting off." }
+  },
+  "practice": {
+    "3": "Please tell me where to get off.",
+    "4": "Does this bus go to town?",
+    "5": "How much is the fare?"
+  },
+  "mission": "On your next trip, whisper what is happening: I'm getting on, I'm getting off here."
+}

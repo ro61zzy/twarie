@@ -1,0 +1,46 @@
+{
+  "id": "arriving",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "你好。我有预订。", "reading": "Nǐ hǎo. Wǒ yǒu yùdìng." },
+    { "id": "2", "speaker": "Wanjiru", "text": "你叫什么名字？", "reading": "Nǐ jiào shénme míngzi?" },
+    { "id": "3", "speaker": "Mei", "text": "我叫梅。", "reading": "Wǒ jiào Méi." },
+    { "id": "4", "speaker": "Wanjiru", "text": "住几天？", "reading": "Zhù jǐ tiān?" },
+    { "id": "5", "speaker": "Mei", "text": "三天。", "reading": "Sān tiān." },
+    { "id": "6", "speaker": "Wanjiru", "text": "这是你的钥匙。四号房间。", "reading": "Zhè shì nǐ de yàoshi. Sì hào fángjiān." },
+    { "id": "7", "speaker": "Mei", "text": "Wi-Fi 密码是什么？", "reading": "Wi-Fi mìmǎ shì shénme?" }
+  ],
+  "phrases": [
+    { "id": "booking", "text": "我有预订。", "reading": "Wǒ yǒu yùdìng." },
+    { "id": "a2", "text": "你叫什么名字？", "reading": "Nǐ jiào shénme míngzi?" },
+    { "id": "a3", "text": "我叫梅。", "reading": "Wǒ jiào Méi." },
+    { "id": "a5", "text": "三天。", "reading": "Sān tiān." },
+    { "id": "your-key", "text": "这是你的钥匙。", "reading": "Zhè shì nǐ de yàoshi." },
+    { "id": "a7", "text": "Wi-Fi 密码是什么？", "reading": "Wi-Fi mìmǎ shì shénme?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我的钥匙", "reading": "wǒ de yàoshi" },
+    { "id": "2", "text": "你的钥匙", "reading": "nǐ de yàoshi" },
+    { "id": "3", "text": "我的名字", "reading": "wǒ de míngzi" },
+    { "id": "4", "text": "你的名字", "reading": "nǐ de míngzi" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "your-key", "options": ["your-key", "booking", "a2"] },
+    { "id": "2", "type": "listen", "phrase": "a5", "options": ["a7", "a5", "a3"] },
+    { "id": "3", "type": "order", "words": ["你", "叫", "什么", "名字？"] },
+    { "id": "4", "type": "fill", "text": "我___梅。", "reading": "Wǒ ___ Méi.", "answer": "叫", "options": ["有", "的", "叫"] },
+    { "id": "5", "type": "fill", "text": "___天。", "reading": "___ tiān.", "answer": "三", "options": ["几", "三", "的"] },
+    { "id": "6", "type": "say", "phrase": "booking" }
+  ],
+  "readings": {
+    "你": "nǐ",
+    "叫": "jiào",
+    "什么": "shénme",
+    "名字？": "míngzi?",
+    "有": "yǒu",
+    "的": "de",
+    "三": "sān",
+    "几": "jǐ"
+  },
+  "words": ["key", "room", "name", "booking", "password"]
+}

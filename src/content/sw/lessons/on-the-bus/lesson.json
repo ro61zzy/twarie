@@ -1,0 +1,48 @@
+{
+  "id": "on-the-bus",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Basi hili linaenda mjini?" },
+    { "id": "2", "speaker": "Juma", "text": "Ndiyo, panda!" },
+    { "id": "3", "speaker": "Mei", "text": "Nauli ni pesa ngapi?" },
+    { "id": "4", "speaker": "Juma", "text": "Shilingi hamsini." },
+    { "id": "5", "speaker": "Mei", "text": "Tafadhali niambie pa kushuka." },
+    { "id": "6", "speaker": "Juma", "text": "Hiki ndicho kituo chako." },
+    { "id": "7", "speaker": "Mei", "text": "Asante. Ninashuka hapa." }
+  ],
+  "phrases": [
+    { "id": "b1", "text": "Basi hili linaenda mjini?" },
+    { "id": "b2", "text": "Ndiyo, panda!" },
+    { "id": "b3", "text": "Nauli ni pesa ngapi?" },
+    { "id": "b5", "text": "Tafadhali niambie pa kushuka." },
+    { "id": "b6", "text": "Hiki ndicho kituo chako." },
+    { "id": "getting-off", "text": "Ninashuka hapa." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Basi linaenda mjini." },
+    { "id": "2", "text": "Basi linaenda mjini?" },
+    { "id": "3", "text": "Ninapanda." },
+    { "id": "4", "text": "Ninashuka." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "b3", "options": ["b1", "b3", "b6"] },
+    { "id": "2", "type": "listen", "phrase": "getting-off", "options": ["getting-off", "b5", "b1"] },
+    { "id": "3", "type": "order", "words": ["Tafadhali", "niambie", "pa", "kushuka."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Basi hili ___ mjini?",
+      "answer": "linaenda",
+      "options": ["linaenda", "hapa", "ninashuka"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "___ ni pesa ngapi?",
+      "answer": "Nauli",
+      "options": ["Nauli", "Kituo", "Mjini"]
+    },
+    { "id": "6", "type": "say", "phrase": "b1" }
+  ],
+  "words": ["basi", "mji", "nauli", "kushuka", "kuambia"]
+}

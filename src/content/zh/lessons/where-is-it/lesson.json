@@ -1,0 +1,59 @@
+{
+  "id": "where-is-it",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "请问，车站在哪里？", "reading": "Qǐngwèn, chēzhàn zài nǎlǐ?" },
+    { "id": "2", "speaker": "Amina", "text": "在那边，银行附近。", "reading": "Zài nàbiān, yínháng fùjìn." },
+    { "id": "3", "speaker": "Mei", "text": "远吗？", "reading": "Yuǎn ma?" },
+    { "id": "4", "speaker": "Amina", "text": "不远，走路五分钟。", "reading": "Bù yuǎn, zǒulù wǔ fēnzhōng." },
+    { "id": "5", "speaker": "Mei", "text": "我迷路了。你能带我去吗？", "reading": "Wǒ mílù le. Nǐ néng dài wǒ qù ma?" },
+    { "id": "6", "speaker": "Amina", "text": "可以，跟我来。", "reading": "Kěyǐ, gēn wǒ lái." }
+  ],
+  "phrases": [
+    { "id": "w1", "text": "请问，车站在哪里？", "reading": "Qǐngwèn, chēzhàn zài nǎlǐ?" },
+    { "id": "w3", "text": "远吗？", "reading": "Yuǎn ma?" },
+    { "id": "lost", "text": "我迷路了。", "reading": "Wǒ mílù le." },
+    { "id": "near-the-bank", "text": "银行附近", "reading": "yínháng fùjìn" },
+    { "id": "on-foot", "text": "走路五分钟", "reading": "zǒulù wǔ fēnzhōng" },
+    { "id": "w6", "text": "可以，跟我来。", "reading": "Kěyǐ, gēn wǒ lái." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "银行在哪里？", "reading": "Yínháng zài nǎlǐ?" },
+    { "id": "2", "text": "医院在哪里？", "reading": "Yīyuàn zài nǎlǐ?" },
+    { "id": "3", "text": "厕所在哪里？", "reading": "Cèsuǒ zài nǎlǐ?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "lost", "options": ["lost", "w3", "w6"] },
+    { "id": "2", "type": "listen", "phrase": "near-the-bank", "options": ["on-foot", "near-the-bank", "w1"] },
+    { "id": "3", "type": "order", "words": ["在", "那边，", "银行", "附近。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "请问，车站在___？",
+      "reading": "Qǐngwèn, chēzhàn zài ___?",
+      "answer": "哪里",
+      "options": ["哪里", "那边", "附近"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "可以，___我来。",
+      "reading": "Kěyǐ, ___ wǒ lái.",
+      "answer": "跟",
+      "options": ["在", "远", "跟"]
+    },
+    { "id": "6", "type": "say", "phrase": "w1" }
+  ],
+  "readings": {
+    "在": "zài",
+    "那边，": "nàbiān,",
+    "银行": "yínháng",
+    "附近。": "fùjìn.",
+    "哪里": "nǎlǐ",
+    "那边": "nàbiān",
+    "附近": "fùjìn",
+    "跟": "gēn",
+    "远": "yuǎn"
+  },
+  "words": ["station", "near", "far", "bank", "come"]
+}

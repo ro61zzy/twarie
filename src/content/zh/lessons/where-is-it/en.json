@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Where is the station?",
+  "setting": "Mei is lost in Nairobi and looking for the station. She asks Amina, who is walking by.",
+  "scene": {
+    "1": "Excuse me, where is the station?",
+    "2": "It's over there, near the bank.",
+    "3": "Is it far?",
+    "4": "No, it's five minutes on foot.",
+    "5": "I'm lost. Can you take me there?",
+    "6": "Yes, come with me."
+  },
+  "phrases": {
+    "w1": {
+      "meaning": "Excuse me, where is the station?",
+      "note": "\"Qǐngwèn\" means \"may I ask\". Use it before any question to a stranger."
+    },
+    "w3": { "meaning": "Is it far?" },
+    "lost": { "meaning": "I'm lost." },
+    "near-the-bank": { "meaning": "near the bank" },
+    "on-foot": { "meaning": "five minutes on foot" },
+    "w6": { "meaning": "Yes, come with me." }
+  },
+  "pattern": {
+    "title": "The place comes first",
+    "explanation": "Say the place, then \"zài nǎlǐ?\" (is at where?). It never changes, so one phrase finds you anything.",
+    "examples": { "1": "Where is the bank?", "2": "Where is the hospital?", "3": "Where is the toilet?" }
+  },
+  "practice": {
+    "3": "It's over there, near the bank.",
+    "4": "Excuse me, where is the station?",
+    "5": "Yes, come with me."
+  },
+  "mission": "On your next walk, pick three places and ask yourself where each one is, aloud. Answer with \"near\" or \"far\"."
+}

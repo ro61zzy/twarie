@@ -134,5 +134,109 @@
   "here": {
     "meaning": "ici",
     "translation": "J'habite ici."
+  },
+  "taxi": {
+    "meaning": "taxi",
+    "translation": "Le taxi est dehors."
+  },
+  "address": {
+    "meaning": "adresse",
+    "translation": "Quelle est votre adresse ?"
+  },
+  "minute": {
+    "meaning": "minute",
+    "translation": "Attendez une minute."
+  },
+  "stop": {
+    "meaning": "s'arrêter",
+    "translation": "Arrêtez-vous ici, s'il vous plaît."
+  },
+  "wait": {
+    "meaning": "attendre",
+    "translation": "J'attends le bus."
+  },
+  "station": {
+    "meaning": "gare",
+    "translation": "La gare est grande."
+  },
+  "near": {
+    "meaning": "près de",
+    "translation": "J'habite près du marché."
+  },
+  "far": {
+    "meaning": "loin",
+    "translation": "L'aéroport est loin."
+  },
+  "bank": {
+    "meaning": "banque",
+    "translation": "La banque est fermée."
+  },
+  "come": {
+    "meaning": "venir",
+    "translation": "Venez ici, s'il vous plaît."
+  },
+  "market": {
+    "meaning": "marché",
+    "translation": "On va au marché."
+  },
+  "left": {
+    "meaning": "gauche",
+    "translation": "Ma maison est à gauche."
+  },
+  "right": {
+    "meaning": "droite",
+    "translation": "La banque est à droite."
+  },
+  "straight": {
+    "meaning": "tout droit",
+    "translation": "Allez tout droit."
+  },
+  "then": {
+    "meaning": "puis",
+    "translation": "D'abord le thé, puis le travail."
+  },
+  "school": {
+    "meaning": "école",
+    "translation": "L'école est tout près."
+  },
+  "bus": {
+    "meaning": "bus",
+    "translation": "Le bus est plein."
+  },
+  "town": {
+    "meaning": "ville",
+    "translation": "Je travaille en ville."
+  },
+  "fare": {
+    "meaning": "prix du trajet",
+    "translation": "Le trajet coûte cinquante shillings."
+  },
+  "get-off": {
+    "meaning": "descendre",
+    "translation": "Je descends à l'école."
+  },
+  "tell": {
+    "meaning": "dire",
+    "translation": "Dites-moi votre nom."
+  },
+  "key": {
+    "meaning": "clé",
+    "translation": "J'ai perdu ma clé."
+  },
+  "room": {
+    "meaning": "chambre",
+    "translation": "La chambre est propre."
+  },
+  "name": {
+    "meaning": "nom",
+    "translation": "Elle s'appelle Mei."
+  },
+  "booking": {
+    "meaning": "réservation",
+    "translation": "Ma réservation est pour trois jours."
+  },
+  "password": {
+    "meaning": "mot de passe",
+    "translation": "J'ai oublié le mot de passe."
   }
 }

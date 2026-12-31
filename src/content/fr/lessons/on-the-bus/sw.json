@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "Kwenye basi",
+  "setting": "Wanjiku anapanda basi Paris kwa mara ya kwanza. Luc ndiye dereva.",
+  "scene": {
+    "1": "Basi hili linaenda mjini?",
+    "2": "Ndiyo, panda!",
+    "3": "Nauli ni pesa ngapi?",
+    "4": "Yuro mbili.",
+    "5": "Tafadhali niambie pa kushuka.",
+    "6": "Hiki ndicho kituo chako.",
+    "7": "Asante. Ninashuka hapa."
+  },
+  "phrases": {
+    "b1": { "meaning": "Basi hili linaenda mjini?" },
+    "b2": { "meaning": "Ndiyo, panda!" },
+    "b3": { "meaning": "Nauli ni pesa ngapi?" },
+    "b5": {
+      "meaning": "Tafadhali niambie pa kushuka.",
+      "note": "Mwambie dereva \"bonjour\" unapopanda. Kila mtu hufanya hivyo."
+    },
+    "b6": { "meaning": "Hiki ndicho kituo chako." },
+    "getting-off": { "meaning": "Ninashuka hapa." }
+  },
+  "pattern": {
+    "title": "Je na le bus",
+    "explanation": "\"Je monte\", \"je descends\". Lakini kitenzi cha kwenda ni tofauti: \"je vais\", \"le bus va\". Kuuliza, pandisha sauti tu.",
+    "examples": { "1": "Basi linaenda mjini.", "2": "Basi linaenda mjini?", "3": "Ninapanda.", "4": "Ninashuka." }
+  },
+  "practice": {
+    "3": "Tafadhali niambie pa kushuka.",
+    "4": "Basi hili linaenda mjini?",
+    "5": "Nauli ni pesa ngapi?"
+  },
+  "mission": "Kwenye safari yako ijayo, nong'ona kinachotokea: ninapanda, ninashuka hapa."
+}

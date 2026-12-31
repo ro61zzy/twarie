@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "À gauche, à droite, tout droit",
+  "setting": "Mei veut acheter des légumes, mais elle ne trouve pas le marché. Amina connaît le chemin.",
+  "scene": {
+    "1": "Comment aller au marché ?",
+    "2": "Allez tout droit.",
+    "3": "Puis tournez à gauche à l'école.",
+    "4": "À gauche ou à droite ?",
+    "5": "À gauche. Le marché est à droite.",
+    "6": "Tout droit, puis à gauche. Merci !"
+  },
+  "phrases": {
+    "d1": { "meaning": "Comment aller au marché ?" },
+    "d2": { "meaning": "Allez tout droit.", "note": "À la fin, Mei répète le chemin. Faites pareil pour être sûr." },
+    "turn-left": { "meaning": "Tournez à gauche." },
+    "turn-right": { "meaning": "Tournez à droite." },
+    "d4": { "meaning": "À gauche ou à droite ?" }
+  },
+  "pattern": {
+    "title": "Turn left, on the left",
+    "explanation": "L'anglais distingue le mouvement, « turn left », et la position, « on the left ». Le français dit « à gauche » pour les deux.",
+    "examples": {
+      "1": "Tournez à gauche.",
+      "2": "Tournez à droite.",
+      "3": "Le marché est à gauche.",
+      "4": "Le marché est à droite."
+    }
+  },
+  "practice": {
+    "3": "Puis tournez à gauche à l'école.",
+    "4": "Allez tout droit.",
+    "5": "À gauche ou à droite ?"
+  },
+  "mission": "La prochaine fois que vous marchez quelque part, guidez-vous à voix haute : tout droit, à gauche, à droite."
+}

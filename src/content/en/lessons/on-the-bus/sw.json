@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "Kwenye basi",
+  "setting": "Mei anapanda matatu kwa mara ya kwanza. Juma ndiye anayekusanya nauli.",
+  "scene": {
+    "1": "Basi hili linaenda mjini?",
+    "2": "Ndiyo, panda!",
+    "3": "Nauli ni pesa ngapi?",
+    "4": "Shilingi hamsini.",
+    "5": "Tafadhali niambie pa kushuka.",
+    "6": "Hiki ndicho kituo chako.",
+    "7": "Asante. Ninashuka hapa."
+  },
+  "phrases": {
+    "b1": { "meaning": "Basi hili linaenda mjini?" },
+    "b2": { "meaning": "Ndiyo, panda!" },
+    "b3": { "meaning": "Nauli ni pesa ngapi?" },
+    "b5": { "meaning": "Tafadhali niambie pa kushuka." },
+    "b6": { "meaning": "Hiki ndicho kituo chako." },
+    "getting-off": {
+      "meaning": "Ninashuka hapa.",
+      "note": "\"Get on\" ni kupanda, \"get off\" ni kushuka. Neno dogo ndilo hubadilisha maana."
+    }
+  },
+  "pattern": {
+    "title": "Herufi s inayohama",
+    "explanation": "\"The bus goes\", lakini \"Does the bus go?\". Kwa kitu kimoja, kitenzi huongeza \"s\". Ukiuliza, \"s\" huhamia kwenye \"does\".",
+    "examples": { "1": "Basi linaenda mjini.", "2": "Basi linaenda mjini?", "3": "Ninapanda.", "4": "Ninashuka." }
+  },
+  "practice": {
+    "3": "Tafadhali niambie pa kushuka.",
+    "4": "Basi hili linaenda mjini?",
+    "5": "Nauli ni pesa ngapi?"
+  },
+  "mission": "Kwenye safari yako ijayo, nong'ona kinachotokea: ninapanda, ninashuka hapa."
+}

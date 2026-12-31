@@ -1,6 +1,14 @@
 [
-  { "id": "first-words", "stage": "before-you-go", "lessons": ["greetings", "polite-words", "not-understanding", "speaking-languages", "asking-words"] },
-  { "id": "finding-your-way", "stage": "before-you-go", "lessons": [] },
+  {
+  "id": "first-words",
+  "stage": "before-you-go",
+  "lessons": ["greetings", "polite-words", "not-understanding", "speaking-languages", "asking-words"]
+},
+  {
+  "id": "finding-your-way",
+  "stage": "before-you-go",
+  "lessons": ["taking-a-taxi", "where-is-it", "left-and-right", "on-the-bus", "arriving"]
+},
   { "id": "money-and-time", "stage": "before-you-go", "lessons": [] },
   { "id": "food", "stage": "settling-in", "lessons": [] },
   { "id": "introducing-yourself", "stage": "settling-in", "lessons": [] },

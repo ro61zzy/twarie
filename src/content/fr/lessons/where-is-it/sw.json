@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Kituo kiko wapi?",
+  "setting": "Wanjiku amepotea Paris na anatafuta kituo. Anamuuliza Claire, anayepita njiani.",
+  "scene": {
+    "1": "Samahani, kituo kiko wapi?",
+    "2": "Kiko pale, karibu na benki.",
+    "3": "Ni mbali?",
+    "4": "Hapana, ni dakika tano kwa miguu.",
+    "5": "Nimepotea. Unaweza kunipeleka?",
+    "6": "Ndiyo, twende pamoja."
+  },
+  "phrases": {
+    "w1": { "meaning": "Samahani, kituo kiko wapi?" },
+    "w3": { "meaning": "Ni mbali?" },
+    "lost": { "meaning": "Nimepotea.", "note": "Mwanamume huandika \"perdu\". Matamshi ni yale yale." },
+    "near-the-bank": { "meaning": "karibu na benki" },
+    "on-foot": { "meaning": "dakika tano kwa miguu" },
+    "w6": { "meaning": "Ndiyo, twende pamoja." }
+  },
+  "pattern": {
+    "title": "Où est…?",
+    "explanation": "\"Où\" ni wapi, na huja mwanzoni. Kwa choo, Kifaransa hutumia wingi: \"Où sont les toilettes ?\"",
+    "examples": { "1": "Benki iko wapi?", "2": "Hospitali iko wapi?", "3": "Choo kiko wapi?" }
+  },
+  "practice": {
+    "3": "Kiko pale, karibu na benki.",
+    "4": "Samahani, kituo kiko wapi?",
+    "5": "Ndiyo, twende pamoja."
+  },
+  "mission": "Ukitembea tena, chagua sehemu tatu na ujiulize kwa sauti ziko wapi. Jibu kama ni karibu au mbali."
+}

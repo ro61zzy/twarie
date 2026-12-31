@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "On the bus",
+  "setting": "Mei takes a matatu, a shared minibus, for the first time. Juma collects the money.",
+  "scene": {
+    "1": "Does this bus go to town?",
+    "2": "Yes, get on!",
+    "3": "How much is the fare?",
+    "4": "Fifty shillings.",
+    "5": "Please tell me where to get off.",
+    "6": "This is your stop.",
+    "7": "Thank you. I'm getting off here."
+  },
+  "phrases": {
+    "b1": { "meaning": "Does this bus go to town?" },
+    "b2": { "meaning": "Yes, get on!", "note": "\"Ba\" at the end makes it friendly: go on, get in." },
+    "b3": { "meaning": "How much is the fare?" },
+    "b5": { "meaning": "Please tell me where to get off." },
+    "b6": { "meaning": "This is your stop." },
+    "getting-off": { "meaning": "I'm getting off here." }
+  },
+  "pattern": {
+    "title": "Up and down",
+    "explanation": "\"Shàng\" is up and \"xià\" is down. Up the vehicle is get on, down the vehicle is get off. You will meet both words everywhere.",
+    "examples": { "1": "The bus goes to town.", "2": "Does the bus go to town?", "3": "I'm getting on.", "4": "I'm getting off." }
+  },
+  "practice": {
+    "3": "Please tell me where to get off.",
+    "4": "Does this bus go to town?",
+    "5": "How much is the fare?"
+  },
+  "mission": "On your next trip, whisper what is happening: I'm getting on, I'm getting off here."
+}

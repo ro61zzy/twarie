@@ -1,0 +1,40 @@
+{
+  "id": "where-is-it",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Excuse me, where is the station?" },
+    { "id": "2", "speaker": "Amina", "text": "It's over there, near the bank." },
+    { "id": "3", "speaker": "Mei", "text": "Is it far?" },
+    { "id": "4", "speaker": "Amina", "text": "No, it's five minutes on foot." },
+    { "id": "5", "speaker": "Mei", "text": "I'm lost. Can you take me there?" },
+    { "id": "6", "speaker": "Amina", "text": "Yes, come with me." }
+  ],
+  "phrases": [
+    { "id": "w1", "text": "Excuse me, where is the station?" },
+    { "id": "w3", "text": "Is it far?" },
+    { "id": "lost", "text": "I'm lost." },
+    { "id": "near-the-bank", "text": "near the bank" },
+    { "id": "on-foot", "text": "five minutes on foot" },
+    { "id": "w6", "text": "Yes, come with me." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Where is the bank?" },
+    { "id": "2", "text": "Where is the hospital?" },
+    { "id": "3", "text": "Where is the toilet?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "lost", "options": ["lost", "w3", "w6"] },
+    { "id": "2", "type": "listen", "phrase": "near-the-bank", "options": ["on-foot", "near-the-bank", "w1"] },
+    { "id": "3", "type": "order", "words": ["It's", "over", "there,", "near", "the", "bank."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Excuse me, where is the ___?",
+      "answer": "station",
+      "options": ["foot", "station", "minutes"]
+    },
+    { "id": "5", "type": "fill", "text": "Yes, come ___ me.", "answer": "with", "options": ["far", "with", "near"] },
+    { "id": "6", "type": "say", "phrase": "w1" }
+  ],
+  "words": ["station", "near", "far", "bank", "come"]
+}

@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "J'ai une réservation",
+  "setting": "Mei arrive à la maison d'hôtes où elle passera ses premiers jours. Wanjiru est à l'accueil.",
+  "scene": {
+    "1": "Bonjour. J'ai une réservation.",
+    "2": "Quel est votre nom ?",
+    "3": "Je m'appelle Mei.",
+    "4": "Pour combien de jours ?",
+    "5": "Trois jours.",
+    "6": "Voici votre clé. Chambre quatre.",
+    "7": "Quel est le mot de passe du Wi-Fi ?"
+  },
+  "phrases": {
+    "booking": { "meaning": "J'ai une réservation." },
+    "a2": {
+      "meaning": "Quel est votre nom ?",
+      "note": "Un nom, c'est une personne : le swahili demande « qui », pas « quel »."
+    },
+    "a3": { "meaning": "Je m'appelle Mei." },
+    "a5": { "meaning": "Trois jours." },
+    "your-key": { "meaning": "Voici votre clé." },
+    "a7": { "meaning": "Quel est le mot de passe du Wi-Fi ?" }
+  },
+  "pattern": {
+    "title": "Mon et ton viennent après",
+    "explanation": "D'abord la chose : « jina langu », nom mon. « -angu » (mon) et « -ako » (ton) restent, et la première lettre suit la chose.",
+    "examples": { "1": "ma clé", "2": "votre clé", "3": "mon nom", "4": "votre nom" }
+  },
+  "practice": {
+    "3": "Quel est votre nom ?",
+    "4": "Je m'appelle Mei.",
+    "5": "Trois jours."
+  },
+  "mission": "Entraînez-vous à arriver : saluez, dites votre nom et le nombre de jours. Répétez jusqu'à ce que ce soit facile."
+}

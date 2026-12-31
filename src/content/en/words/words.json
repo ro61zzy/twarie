@@ -168,5 +168,135 @@
     "id": "here",
     "word": "here",
     "example": "I live here."
+  },
+  {
+    "id": "taxi",
+    "word": "taxi",
+    "example": "The taxi is outside."
+  },
+  {
+    "id": "address",
+    "word": "address",
+    "example": "What is your address?"
+  },
+  {
+    "id": "minute",
+    "word": "minute",
+    "example": "Wait one minute."
+  },
+  {
+    "id": "stop",
+    "word": "stop",
+    "example": "Stop here, please."
+  },
+  {
+    "id": "wait",
+    "word": "wait",
+    "example": "I am waiting for the bus."
+  },
+  {
+    "id": "station",
+    "word": "station",
+    "example": "The station is big."
+  },
+  {
+    "id": "near",
+    "word": "near",
+    "example": "I live near the market."
+  },
+  {
+    "id": "far",
+    "word": "far",
+    "example": "The airport is far."
+  },
+  {
+    "id": "bank",
+    "word": "bank",
+    "example": "The bank is closed."
+  },
+  {
+    "id": "come",
+    "word": "come",
+    "example": "Come here, please."
+  },
+  {
+    "id": "market",
+    "word": "market",
+    "example": "We are going to the market."
+  },
+  {
+    "id": "left",
+    "word": "left",
+    "example": "My house is on the left."
+  },
+  {
+    "id": "right",
+    "word": "right",
+    "example": "The bank is on the right."
+  },
+  {
+    "id": "straight",
+    "word": "straight",
+    "example": "Go straight on."
+  },
+  {
+    "id": "then",
+    "word": "then",
+    "example": "First tea, then work."
+  },
+  {
+    "id": "school",
+    "word": "school",
+    "example": "The school is near."
+  },
+  {
+    "id": "bus",
+    "word": "bus",
+    "example": "The bus is full."
+  },
+  {
+    "id": "town",
+    "word": "town",
+    "example": "I work in town."
+  },
+  {
+    "id": "fare",
+    "word": "fare",
+    "example": "The fare is fifty shillings."
+  },
+  {
+    "id": "get-off",
+    "word": "get off",
+    "example": "I get off at the school."
+  },
+  {
+    "id": "tell",
+    "word": "tell",
+    "example": "Tell me your name."
+  },
+  {
+    "id": "key",
+    "word": "key",
+    "example": "I have lost my key."
+  },
+  {
+    "id": "room",
+    "word": "room",
+    "example": "The room is clean."
+  },
+  {
+    "id": "name",
+    "word": "name",
+    "example": "Her name is Mei."
+  },
+  {
+    "id": "booking",
+    "word": "booking",
+    "example": "My booking is for three days."
+  },
+  {
+    "id": "password",
+    "word": "password",
+    "example": "I forgot the password."
   }
 ]

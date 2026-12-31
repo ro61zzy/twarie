@@ -1,0 +1,40 @@
+{
+  "id": "left-and-right",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Nitafikaje sokoni?" },
+    { "id": "2", "speaker": "Amina", "text": "Nenda moja kwa moja." },
+    { "id": "3", "speaker": "Amina", "text": "Kisha pinda kushoto kwenye shule." },
+    { "id": "4", "speaker": "Mei", "text": "Kushoto au kulia?" },
+    { "id": "5", "speaker": "Amina", "text": "Kushoto. Soko liko upande wa kulia." },
+    { "id": "6", "speaker": "Mei", "text": "Moja kwa moja, kisha kushoto. Asante!" }
+  ],
+  "phrases": [
+    { "id": "d1", "text": "Nitafikaje sokoni?" },
+    { "id": "d2", "text": "Nenda moja kwa moja." },
+    { "id": "turn-left", "text": "Pinda kushoto." },
+    { "id": "turn-right", "text": "Pinda kulia." },
+    { "id": "d4", "text": "Kushoto au kulia?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Pinda kushoto." },
+    { "id": "2", "text": "Pinda kulia." },
+    { "id": "3", "text": "Soko liko upande wa kushoto." },
+    { "id": "4", "text": "Soko liko upande wa kulia." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "turn-right", "options": ["turn-left", "turn-right", "d2"] },
+    { "id": "2", "type": "listen", "phrase": "d2", "options": ["d2", "d1", "turn-left"] },
+    { "id": "3", "type": "order", "words": ["Kisha", "pinda", "kushoto", "kwenye", "shule."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "___ moja kwa moja.",
+      "answer": "Nenda",
+      "options": ["Nenda", "Kisha", "Soko"]
+    },
+    { "id": "5", "type": "fill", "text": "Kushoto au ___?", "answer": "kulia", "options": ["sokoni", "kulia", "kisha"] },
+    { "id": "6", "type": "say", "phrase": "d1" }
+  ],
+  "words": ["soko", "kushoto", "kulia", "moja-kwa-moja", "kisha", "shule"]
+}

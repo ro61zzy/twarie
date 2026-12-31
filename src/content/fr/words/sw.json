@@ -118,5 +118,49 @@
   "mais": {
     "meaning": "lakini",
     "translation": "Lakini wewe ni nani?"
+  },
+  "aller": {
+    "meaning": "kwenda",
+    "translation": "Ninaenda naye."
+  },
+  "vouloir": {
+    "meaning": "kutaka",
+    "translation": "Unataka kufanya nini?"
+  },
+  "ou": {
+    "meaning": "wapi",
+    "translation": "Unatoka wapi?"
+  },
+  "venir": {
+    "meaning": "kuja",
+    "translation": "Unakuja nami?"
+  },
+  "une-rue": {
+    "meaning": "barabara, mtaa",
+    "translation": "Ninaupenda mtaa huu."
+  },
+  "une-ecole": {
+    "meaning": "shule",
+    "translation": "Hii ni shule yangu."
+  },
+  "une-ville": {
+    "meaning": "mji, jiji",
+    "translation": "Ninaupenda mji wako."
+  },
+  "une-cle": {
+    "meaning": "ufunguo",
+    "translation": "Ufunguo wangu uko wapi?"
+  },
+  "une-chambre": {
+    "meaning": "chumba cha kulala",
+    "translation": "Chumba chako kiko wapi?"
+  },
+  "un-nom": {
+    "meaning": "jina",
+    "translation": "Jina lako ni nani?"
+  },
+  "avoir": {
+    "meaning": "kuwa na",
+    "translation": "Nina marafiki watano."
   }
 }

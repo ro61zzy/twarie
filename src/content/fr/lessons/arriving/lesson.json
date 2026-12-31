@@ -1,0 +1,42 @@
+{
+  "id": "arriving",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Bonjour. J'ai une réservation." },
+    { "id": "2", "speaker": "Sophie", "text": "Quel est votre nom ?" },
+    { "id": "3", "speaker": "Wanjiku", "text": "Je m'appelle Wanjiku." },
+    { "id": "4", "speaker": "Sophie", "text": "Pour combien de jours ?" },
+    { "id": "5", "speaker": "Wanjiku", "text": "Trois jours." },
+    { "id": "6", "speaker": "Sophie", "text": "Voici votre clé. Chambre quatre." },
+    { "id": "7", "speaker": "Wanjiku", "text": "Quel est le mot de passe du Wi-Fi ?" }
+  ],
+  "phrases": [
+    { "id": "booking", "text": "J'ai une réservation." },
+    { "id": "a2", "text": "Quel est votre nom ?" },
+    { "id": "a3", "text": "Je m'appelle Wanjiku." },
+    { "id": "a5", "text": "Trois jours." },
+    { "id": "your-key", "text": "Voici votre clé." },
+    { "id": "a7", "text": "Quel est le mot de passe du Wi-Fi ?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "ma clé" },
+    { "id": "2", "text": "votre clé" },
+    { "id": "3", "text": "mon nom" },
+    { "id": "4", "text": "votre nom" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "your-key", "options": ["your-key", "booking", "a2"] },
+    { "id": "2", "type": "listen", "phrase": "a5", "options": ["a7", "a5", "a3"] },
+    { "id": "3", "type": "order", "words": ["Quel", "est", "votre", "nom ?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Je ___ Wanjiku.",
+      "answer": "m'appelle",
+      "options": ["ai", "m'appelle", "est"]
+    },
+    { "id": "5", "type": "fill", "text": "Trois ___.", "answer": "jours", "options": ["noms", "clés", "jours"] },
+    { "id": "6", "type": "say", "phrase": "booking" }
+  ],
+  "words": ["une-cle", "une-chambre", "un-nom", "avoir"]
+}

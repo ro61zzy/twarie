@@ -134,5 +134,109 @@
   "here": {
     "meaning": "here",
     "translation": "I live here."
+  },
+  "taxi": {
+    "meaning": "taxi",
+    "translation": "The taxi is outside."
+  },
+  "address": {
+    "meaning": "address",
+    "translation": "What is your address?"
+  },
+  "minute": {
+    "meaning": "minute",
+    "translation": "Wait one minute."
+  },
+  "stop": {
+    "meaning": "stop",
+    "translation": "Stop here, please."
+  },
+  "wait": {
+    "meaning": "to wait",
+    "translation": "I am waiting for the bus."
+  },
+  "station": {
+    "meaning": "station",
+    "translation": "The station is big."
+  },
+  "near": {
+    "meaning": "near",
+    "translation": "I live near the market."
+  },
+  "far": {
+    "meaning": "far",
+    "translation": "The airport is far."
+  },
+  "bank": {
+    "meaning": "bank",
+    "translation": "The bank has closed."
+  },
+  "come": {
+    "meaning": "come",
+    "translation": "Come here, please."
+  },
+  "market": {
+    "meaning": "market",
+    "translation": "We are going to the market."
+  },
+  "left": {
+    "meaning": "left",
+    "translation": "My house is on the left."
+  },
+  "right": {
+    "meaning": "right",
+    "translation": "The bank is on the right."
+  },
+  "straight": {
+    "meaning": "straight",
+    "translation": "Go straight on."
+  },
+  "then": {
+    "meaning": "then",
+    "translation": "First tea, then work."
+  },
+  "school": {
+    "meaning": "school",
+    "translation": "The school is near."
+  },
+  "bus": {
+    "meaning": "bus",
+    "translation": "The bus is full."
+  },
+  "town": {
+    "meaning": "town centre",
+    "translation": "I work in the town centre."
+  },
+  "fare": {
+    "meaning": "ticket",
+    "translation": "The ticket is fifty shillings."
+  },
+  "get-off": {
+    "meaning": "get off",
+    "translation": "I get off at the school."
+  },
+  "tell": {
+    "meaning": "tell",
+    "translation": "Tell me your name."
+  },
+  "key": {
+    "meaning": "key",
+    "translation": "My key is lost."
+  },
+  "room": {
+    "meaning": "room",
+    "translation": "The room is clean."
+  },
+  "name": {
+    "meaning": "name",
+    "translation": "Her name is Mei."
+  },
+  "booking": {
+    "meaning": "booking",
+    "translation": "My booking is for three days."
+  },
+  "password": {
+    "meaning": "password",
+    "translation": "I forgot the password."
   }
 }

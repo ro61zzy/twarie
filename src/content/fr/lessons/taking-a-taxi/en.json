@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Take a taxi",
+  "setting": "Wanjiku is on her way to her new home. She gets into a taxi and shows the driver, Luc, an address.",
+  "scene": {
+    "1": "Good morning. To this address, please.",
+    "2": "Of course. Get in.",
+    "3": "How much is it?",
+    "4": "Twenty euros.",
+    "5": "How long does it take?",
+    "6": "Twenty minutes.",
+    "7": "Stop here, please."
+  },
+  "phrases": {
+    "address": { "meaning": "To this address, please." },
+    "t3": {
+      "meaning": "How much is it?",
+      "note": "Official taxis in Paris have a meter. You can still ask for an idea of the price."
+    },
+    "t5": { "meaning": "How long does it take?" },
+    "t6": { "meaning": "Twenty minutes." },
+    "t7": { "meaning": "Stop here, please." }
+  },
+  "pattern": {
+    "title": "Ask someone to do something",
+    "explanation": "With strangers, the verb ends in \"-ez\": \"attendez\", \"allez\". It sounds like \"ay\". Add \"s'il vous plaît\" and it is polite.",
+    "examples": { "1": "Stop here, please.", "2": "Wait here, please.", "3": "Go slowly, please." }
+  },
+  "practice": {
+    "3": "Stop here, please.",
+    "4": "How long does it take?",
+    "5": "Twenty minutes."
+  },
+  "mission": "Write down your own address and practise showing it to a driver: say hello, give the address, ask the price."
+}

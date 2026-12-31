@@ -118,5 +118,49 @@
   "mais": {
     "meaning": "但是",
     "translation": "可是您是谁？"
+  },
+  "aller": {
+    "meaning": "去",
+    "translation": "我和她一起去。"
+  },
+  "vouloir": {
+    "meaning": "想要",
+    "translation": "你想做什么？"
+  },
+  "ou": {
+    "meaning": "哪里",
+    "translation": "你来自哪里？"
+  },
+  "venir": {
+    "meaning": "来",
+    "translation": "你和我一起来吗？"
+  },
+  "une-rue": {
+    "meaning": "街道",
+    "translation": "我喜欢这条街。"
+  },
+  "une-ecole": {
+    "meaning": "学校",
+    "translation": "这是我的学校。"
+  },
+  "une-ville": {
+    "meaning": "城市",
+    "translation": "我喜欢你的城市。"
+  },
+  "une-cle": {
+    "meaning": "钥匙",
+    "translation": "我的钥匙在哪里？"
+  },
+  "une-chambre": {
+    "meaning": "房间，卧室",
+    "translation": "你的房间在哪里？"
+  },
+  "un-nom": {
+    "meaning": "名字",
+    "translation": "你叫什么名字？"
+  },
+  "avoir": {
+    "meaning": "有",
+    "translation": "我有五个朋友。"
   }
 }

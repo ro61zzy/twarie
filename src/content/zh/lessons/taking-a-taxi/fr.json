@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "Prendre un taxi",
+  "setting": "Mei va à son nouveau logement. Dans un taxi, elle montre une adresse au chauffeur, Juma.",
+  "scene": {
+    "1": "Bonjour. À cette adresse, s'il vous plaît.",
+    "2": "D'accord. Montez.",
+    "3": "C'est combien ?",
+    "4": "Huit cents shillings.",
+    "5": "Ça prend combien de temps ?",
+    "6": "Vingt minutes.",
+    "7": "Arrêtez-vous ici, s'il vous plaît."
+  },
+  "phrases": {
+    "address": { "meaning": "À cette adresse, s'il vous plaît." },
+    "t3": { "meaning": "C'est combien ?" },
+    "t5": { "meaning": "Ça prend combien de temps ?" },
+    "t6": { "meaning": "Vingt minutes." },
+    "t7": { "meaning": "Arrêtez-vous ici, s'il vous plaît.", "note": "« Qǐng » au début rend toute demande polie." }
+  },
+  "pattern": {
+    "title": "Demander une action",
+    "explanation": "Commencez par « qǐng », puis le lieu, puis l'action : « s'il vous plaît, ici, arrêter ». Le lieu vient avant l'action.",
+    "examples": {
+      "1": "Arrêtez-vous ici, s'il vous plaît.",
+      "2": "Attendez ici, s'il vous plaît.",
+      "3": "Allez doucement, s'il vous plaît."
+    }
+  },
+  "practice": {
+    "3": "Arrêtez-vous ici, s'il vous plaît.",
+    "4": "Ça prend combien de temps ?",
+    "5": "Vingt minutes."
+  },
+  "mission": "Écrivez votre adresse et entraînez-vous à la montrer à un chauffeur : saluez, donnez l'adresse, demandez le prix."
+}

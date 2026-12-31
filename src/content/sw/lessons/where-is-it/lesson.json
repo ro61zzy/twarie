@@ -1,0 +1,46 @@
+{
+  "id": "where-is-it",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Samahani, kituo kiko wapi?" },
+    { "id": "2", "speaker": "Amina", "text": "Kiko pale, karibu na benki." },
+    { "id": "3", "speaker": "Mei", "text": "Ni mbali?" },
+    { "id": "4", "speaker": "Amina", "text": "Hapana, ni dakika tano kwa miguu." },
+    { "id": "5", "speaker": "Mei", "text": "Nimepotea. Unaweza kunipeleka?" },
+    { "id": "6", "speaker": "Amina", "text": "Ndiyo, twende pamoja." }
+  ],
+  "phrases": [
+    { "id": "w1", "text": "Samahani, kituo kiko wapi?" },
+    { "id": "w3", "text": "Ni mbali?" },
+    { "id": "lost", "text": "Nimepotea." },
+    { "id": "near-the-bank", "text": "karibu na benki" },
+    { "id": "on-foot", "text": "dakika tano kwa miguu" },
+    { "id": "w6", "text": "Ndiyo, twende pamoja." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Benki iko wapi?" },
+    { "id": "2", "text": "Hospitali iko wapi?" },
+    { "id": "3", "text": "Choo kiko wapi?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "lost", "options": ["lost", "w3", "w6"] },
+    { "id": "2", "type": "listen", "phrase": "near-the-bank", "options": ["on-foot", "near-the-bank", "w1"] },
+    { "id": "3", "type": "order", "words": ["Kiko", "pale,", "karibu", "na", "benki."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Samahani, kituo kiko ___?",
+      "answer": "wapi",
+      "options": ["pamoja", "wapi", "mbali"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Ndiyo, twende ___.",
+      "answer": "pamoja",
+      "options": ["pale", "mbali", "pamoja"]
+    },
+    { "id": "6", "type": "say", "phrase": "w1" }
+  ],
+  "words": ["kituo", "karibu-na", "mbali", "benki", "kuja"]
+}

@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Nimeweka nafasi",
+  "setting": "Mei anafika kwenye nyumba ya wageni atakapokaa siku zake za kwanza. Wanjiru yuko mapokezi.",
+  "scene": {
+    "1": "Habari. Nimeweka nafasi.",
+    "2": "Jina lako ni nani?",
+    "3": "Jina langu ni Mei.",
+    "4": "Kwa siku ngapi?",
+    "5": "Siku tatu.",
+    "6": "Ufunguo wako huu hapa. Chumba cha nne.",
+    "7": "Nenosiri la Wi-Fi ni lipi?"
+  },
+  "phrases": {
+    "booking": { "meaning": "Nimeweka nafasi." },
+    "a2": { "meaning": "Jina lako ni nani?" },
+    "a3": { "meaning": "Jina langu ni Mei.", "note": "Kwa Kichina, jina la ukoo huja kwanza: Lǐ Méi ni Mei wa ukoo wa Lǐ." },
+    "a5": { "meaning": "Siku tatu." },
+    "your-key": { "meaning": "Ufunguo wako huu hapa." },
+    "a7": { "meaning": "Nenosiri la Wi-Fi ni lipi?" }
+  },
+  "pattern": {
+    "title": "Ongeza de",
+    "explanation": "\"Wǒ\" ni mimi. Ongeza \"de\" na inakuwa yangu: \"wǒ de\". Inafanya kazi kwa mtu yeyote, hata kwa majina.",
+    "examples": { "1": "ufunguo wangu", "2": "ufunguo wako", "3": "jina langu", "4": "jina lako" }
+  },
+  "practice": {
+    "3": "Jina lako ni nani?",
+    "4": "Jina langu ni Mei.",
+    "5": "Siku tatu."
+  },
+  "mission": "Fanya mazoezi ya kufika: salimia, taja jina lako, na useme utakaa siku ngapi. Rudia hadi iwe rahisi."
+}

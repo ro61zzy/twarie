@@ -1,0 +1,50 @@
+{
+  "id": "left-and-right",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "去市场怎么走？", "reading": "Qù shìchǎng zěnme zǒu?" },
+    { "id": "2", "speaker": "Amina", "text": "一直走。", "reading": "Yìzhí zǒu." },
+    { "id": "3", "speaker": "Amina", "text": "然后在学校左转。", "reading": "Ránhòu zài xuéxiào zuǒ zhuǎn." },
+    { "id": "4", "speaker": "Mei", "text": "左转还是右转？", "reading": "Zuǒ zhuǎn háishi yòu zhuǎn?" },
+    { "id": "5", "speaker": "Amina", "text": "左转。市场在右边。", "reading": "Zuǒ zhuǎn. Shìchǎng zài yòubian." },
+    { "id": "6", "speaker": "Mei", "text": "一直走，然后左转。谢谢！", "reading": "Yìzhí zǒu, ránhòu zuǒ zhuǎn. Xièxie!" }
+  ],
+  "phrases": [
+    { "id": "d1", "text": "去市场怎么走？", "reading": "Qù shìchǎng zěnme zǒu?" },
+    { "id": "d2", "text": "一直走。", "reading": "Yìzhí zǒu." },
+    { "id": "turn-left", "text": "左转。", "reading": "Zuǒ zhuǎn." },
+    { "id": "turn-right", "text": "右转。", "reading": "Yòu zhuǎn." },
+    { "id": "d4", "text": "左转还是右转？", "reading": "Zuǒ zhuǎn háishi yòu zhuǎn?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "左转。", "reading": "Zuǒ zhuǎn." },
+    { "id": "2", "text": "右转。", "reading": "Yòu zhuǎn." },
+    { "id": "3", "text": "市场在左边。", "reading": "Shìchǎng zài zuǒbian." },
+    { "id": "4", "text": "市场在右边。", "reading": "Shìchǎng zài yòubian." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "turn-right", "options": ["turn-left", "turn-right", "d2"] },
+    { "id": "2", "type": "listen", "phrase": "d2", "options": ["d2", "d1", "turn-left"] },
+    { "id": "3", "type": "order", "words": ["然后", "在", "学校", "左转。"] },
+    { "id": "4", "type": "fill", "text": "___走。", "reading": "___ zǒu.", "answer": "一直", "options": ["一直", "市场", "学校"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "左转还是___？",
+      "reading": "Zuǒ zhuǎn háishi ___?",
+      "answer": "右转",
+      "options": ["右转", "市场", "然后"]
+    },
+    { "id": "6", "type": "say", "phrase": "d1" }
+  ],
+  "readings": {
+    "然后": "ránhòu",
+    "在": "zài",
+    "学校": "xuéxiào",
+    "左转。": "zuǒ zhuǎn.",
+    "一直": "yìzhí",
+    "市场": "shìchǎng",
+    "右转": "yòu zhuǎn"
+  },
+  "words": ["market", "left", "right", "straight", "then", "school"]
+}

@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Nimeweka nafasi",
+  "setting": "Wanjiku anafika kwenye nyumba ya wageni atakapokaa siku zake za kwanza. Sophie yuko mapokezi.",
+  "scene": {
+    "1": "Habari. Nimeweka nafasi.",
+    "2": "Jina lako ni nani?",
+    "3": "Jina langu ni Wanjiku.",
+    "4": "Kwa siku ngapi?",
+    "5": "Siku tatu.",
+    "6": "Ufunguo wako huu hapa. Chumba cha nne.",
+    "7": "Nenosiri la Wi-Fi ni lipi?"
+  },
+  "phrases": {
+    "booking": { "meaning": "Nimeweka nafasi." },
+    "a2": { "meaning": "Jina lako ni nani?" },
+    "a3": { "meaning": "Jina langu ni Wanjiku.", "note": "Neno kwa neno: \"ninajiita Wanjiku\"." },
+    "a5": { "meaning": "Siku tatu." },
+    "your-key": { "meaning": "Ufunguo wako huu hapa." },
+    "a7": { "meaning": "Nenosiri la Wi-Fi ni lipi?" }
+  },
+  "pattern": {
+    "title": "Mon, ma, votre",
+    "explanation": "\"Yangu\" ni \"mon\" au \"ma\", kulingana na kitu: \"mon nom\", \"ma clé\". Kwa mtu usiyemjua, \"votre\" haibadiliki.",
+    "examples": { "1": "ufunguo wangu", "2": "ufunguo wako", "3": "jina langu", "4": "jina lako" }
+  },
+  "practice": {
+    "3": "Jina lako ni nani?",
+    "4": "Jina langu ni Wanjiku.",
+    "5": "Siku tatu."
+  },
+  "mission": "Fanya mazoezi ya kufika: salimia, taja jina lako, na useme utakaa siku ngapi. Rudia hadi iwe rahisi."
+}

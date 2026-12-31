@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Dans le bus",
+  "setting": "Mei prend un matatu, un minibus partagé, pour la première fois. Juma encaisse l'argent.",
+  "scene": {
+    "1": "Ce bus va au centre-ville ?",
+    "2": "Oui, montez !",
+    "3": "Combien coûte le ticket ?",
+    "4": "Cinquante shillings.",
+    "5": "Dites-moi où descendre, s'il vous plaît.",
+    "6": "C'est votre arrêt.",
+    "7": "Merci. Je descends ici."
+  },
+  "phrases": {
+    "b1": { "meaning": "Ce bus va au centre-ville ?" },
+    "b2": { "meaning": "Oui, montez !" },
+    "b3": { "meaning": "Combien coûte le ticket ?" },
+    "b5": { "meaning": "Dites-moi où descendre, s'il vous plaît." },
+    "b6": { "meaning": "C'est votre arrêt." },
+    "getting-off": { "meaning": "Je descends ici.", "note": "Dans un matatu, on crie aussi « Shukisha ! » (laissez-moi descendre)." }
+  },
+  "pattern": {
+    "title": "Le début du verbe s'accorde",
+    "explanation": "« Ninapanda » : je monte. Pour le bus, le début devient « li- » : « linaenda », il va. « -na- » indique toujours le présent.",
+    "examples": { "1": "Le bus va au centre-ville.", "2": "Le bus va au centre-ville ?", "3": "Je monte.", "4": "Je descends." }
+  },
+  "practice": {
+    "3": "Dites-moi où descendre, s'il vous plaît.",
+    "4": "Ce bus va au centre-ville ?",
+    "5": "Combien coûte le ticket ?"
+  },
+  "mission": "Pendant votre prochain trajet, murmurez ce qui se passe : je monte, je descends ici."
+}

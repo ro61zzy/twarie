@@ -1,0 +1,48 @@
+{
+  "id": "on-the-bus",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Ce bus va au centre-ville ?" },
+    { "id": "2", "speaker": "Luc", "text": "Oui, montez !" },
+    { "id": "3", "speaker": "Wanjiku", "text": "Combien coûte le ticket ?" },
+    { "id": "4", "speaker": "Luc", "text": "Deux euros." },
+    { "id": "5", "speaker": "Wanjiku", "text": "Dites-moi où descendre, s'il vous plaît." },
+    { "id": "6", "speaker": "Luc", "text": "C'est votre arrêt." },
+    { "id": "7", "speaker": "Wanjiku", "text": "Merci. Je descends ici." }
+  ],
+  "phrases": [
+    { "id": "b1", "text": "Ce bus va au centre-ville ?" },
+    { "id": "b2", "text": "Oui, montez !" },
+    { "id": "b3", "text": "Combien coûte le ticket ?" },
+    { "id": "b5", "text": "Dites-moi où descendre, s'il vous plaît." },
+    { "id": "b6", "text": "C'est votre arrêt." },
+    { "id": "getting-off", "text": "Je descends ici." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Le bus va au centre-ville." },
+    { "id": "2", "text": "Le bus va au centre-ville ?" },
+    { "id": "3", "text": "Je monte." },
+    { "id": "4", "text": "Je descends." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "b3", "options": ["b1", "b3", "b6"] },
+    { "id": "2", "type": "listen", "phrase": "getting-off", "options": ["getting-off", "b5", "b1"] },
+    { "id": "3", "type": "order", "words": ["Dites-moi", "où", "descendre,", "s'il", "vous", "plaît."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Ce bus ___ au centre-ville ?",
+      "answer": "va",
+      "options": ["aller", "vais", "va"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Combien coûte le ___ ?",
+      "answer": "ticket",
+      "options": ["arrêt", "ticket", "centre-ville"]
+    },
+    { "id": "6", "type": "say", "phrase": "b1" }
+  ],
+  "words": ["une-ville"]
+}

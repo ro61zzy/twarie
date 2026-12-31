@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Kuchukua teksi",
+  "setting": "Mei anaelekea kwenye makazi yake mapya. Anaingia kwenye teksi na kumwonyesha dereva, Juma, anwani.",
+  "scene": {
+    "1": "Habari za asubuhi. Anwani hii, tafadhali.",
+    "2": "Sawa. Ingia.",
+    "3": "Ni pesa ngapi?",
+    "4": "Shilingi mia nane.",
+    "5": "Inachukua muda gani?",
+    "6": "Dakika ishirini.",
+    "7": "Simama hapa, tafadhali."
+  },
+  "phrases": {
+    "address": { "meaning": "Anwani hii, tafadhali." },
+    "t3": { "meaning": "Ni pesa ngapi?" },
+    "t5": { "meaning": "Inachukua muda gani?" },
+    "t6": { "meaning": "Dakika ishirini." },
+    "t7": { "meaning": "Simama hapa, tafadhali.", "note": "\"Qǐng\" mwanzoni hufanya agizo lolote liwe la heshima." }
+  },
+  "pattern": {
+    "title": "Kuagiza kwa heshima",
+    "explanation": "Anza na \"qǐng\", kisha mahali, kisha kitendo: \"tafadhali, hapa, simama\". Mahali huja kabla ya kitendo.",
+    "examples": { "1": "Simama hapa, tafadhali.", "2": "Subiri hapa, tafadhali.", "3": "Nenda polepole, tafadhali." }
+  },
+  "practice": {
+    "3": "Simama hapa, tafadhali.",
+    "4": "Inachukua muda gani?",
+    "5": "Dakika ishirini."
+  },
+  "mission": "Andika anwani yako na ufanye mazoezi ya kumwonyesha dereva: msalimie, mpe anwani, uliza bei."
+}

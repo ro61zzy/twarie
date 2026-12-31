@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Où est la gare ?",
+  "setting": "Mei est perdue à Nairobi et cherche la gare. Elle demande à Amina, qui passe par là.",
+  "scene": {
+    "1": "Excusez-moi, où est la gare ?",
+    "2": "Elle est là-bas, près de la banque.",
+    "3": "C'est loin ?",
+    "4": "Non, c'est à cinq minutes à pied.",
+    "5": "Je suis perdue. Vous pouvez m'y emmener ?",
+    "6": "Oui, venez avec moi."
+  },
+  "phrases": {
+    "w1": {
+      "meaning": "Excusez-moi, où est la gare ?",
+      "note": "« Qǐngwèn » veut dire « puis-je demander ». Utilisez-le avant toute question."
+    },
+    "w3": { "meaning": "C'est loin ?" },
+    "lost": { "meaning": "Je suis perdue." },
+    "near-the-bank": { "meaning": "près de la banque" },
+    "on-foot": { "meaning": "cinq minutes à pied" },
+    "w6": { "meaning": "Oui, venez avec moi." }
+  },
+  "pattern": {
+    "title": "Le lieu d'abord",
+    "explanation": "Dites le lieu, puis « zài nǎlǐ ? » (est où ?). Cela ne change jamais.",
+    "examples": { "1": "Où est la banque ?", "2": "Où est l'hôpital ?", "3": "Où sont les toilettes ?" }
+  },
+  "practice": {
+    "3": "Elle est là-bas, près de la banque.",
+    "4": "Excusez-moi, où est la gare ?",
+    "5": "Oui, venez avec moi."
+  },
+  "mission": "Pendant votre prochaine promenade, choisissez trois lieux et demandez à voix haute où ils sont. Répondez par « près » ou « loin »."
+}

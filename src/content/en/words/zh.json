@@ -134,5 +134,109 @@
   "here": {
     "meaning": "这里",
     "translation": "我住在这里。"
+  },
+  "taxi": {
+    "meaning": "出租车",
+    "translation": "出租车在外面。"
+  },
+  "address": {
+    "meaning": "地址",
+    "translation": "你的地址是什么？"
+  },
+  "minute": {
+    "meaning": "分钟",
+    "translation": "等一分钟。"
+  },
+  "stop": {
+    "meaning": "停",
+    "translation": "请在这里停。"
+  },
+  "wait": {
+    "meaning": "等",
+    "translation": "我在等车。"
+  },
+  "station": {
+    "meaning": "车站",
+    "translation": "车站很大。"
+  },
+  "near": {
+    "meaning": "附近",
+    "translation": "我住在市场附近。"
+  },
+  "far": {
+    "meaning": "远",
+    "translation": "机场很远。"
+  },
+  "bank": {
+    "meaning": "银行",
+    "translation": "银行关门了。"
+  },
+  "come": {
+    "meaning": "来",
+    "translation": "请来这里。"
+  },
+  "market": {
+    "meaning": "市场",
+    "translation": "我们去市场。"
+  },
+  "left": {
+    "meaning": "左边",
+    "translation": "我的房子在左边。"
+  },
+  "right": {
+    "meaning": "右边",
+    "translation": "银行在右边。"
+  },
+  "straight": {
+    "meaning": "一直",
+    "translation": "一直走。"
+  },
+  "then": {
+    "meaning": "然后",
+    "translation": "先喝茶，然后工作。"
+  },
+  "school": {
+    "meaning": "学校",
+    "translation": "学校很近。"
+  },
+  "bus": {
+    "meaning": "公共汽车",
+    "translation": "公共汽车满了。"
+  },
+  "town": {
+    "meaning": "市中心",
+    "translation": "我在市中心工作。"
+  },
+  "fare": {
+    "meaning": "车票",
+    "translation": "车票五十先令。"
+  },
+  "get-off": {
+    "meaning": "下车",
+    "translation": "我在学校下车。"
+  },
+  "tell": {
+    "meaning": "告诉",
+    "translation": "告诉我你的名字。"
+  },
+  "key": {
+    "meaning": "钥匙",
+    "translation": "我的钥匙丢了。"
+  },
+  "room": {
+    "meaning": "房间",
+    "translation": "房间很干净。"
+  },
+  "name": {
+    "meaning": "名字",
+    "translation": "她的名字是梅。"
+  },
+  "booking": {
+    "meaning": "预订",
+    "translation": "我的预订是三天。"
+  },
+  "password": {
+    "meaning": "密码",
+    "translation": "我忘了密码。"
   }
 }

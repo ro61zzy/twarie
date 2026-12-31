@@ -1,0 +1,57 @@
+{
+  "id": "taking-a-taxi",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "早上好。请到这个地址。", "reading": "Zǎoshang hǎo. Qǐng dào zhège dìzhǐ." },
+    { "id": "2", "speaker": "Juma", "text": "好的。请上车。", "reading": "Hǎo de. Qǐng shàng chē." },
+    { "id": "3", "speaker": "Mei", "text": "多少钱？", "reading": "Duōshao qián?" },
+    { "id": "4", "speaker": "Juma", "text": "八百先令。", "reading": "Bābǎi xiānlìng." },
+    { "id": "5", "speaker": "Mei", "text": "要多长时间？", "reading": "Yào duō cháng shíjiān?" },
+    { "id": "6", "speaker": "Juma", "text": "二十分钟。", "reading": "Èrshí fēnzhōng." },
+    { "id": "7", "speaker": "Mei", "text": "请在这里停。", "reading": "Qǐng zài zhèlǐ tíng." }
+  ],
+  "phrases": [
+    { "id": "address", "text": "请到这个地址。", "reading": "Qǐng dào zhège dìzhǐ." },
+    { "id": "t3", "text": "多少钱？", "reading": "Duōshao qián?" },
+    { "id": "t5", "text": "要多长时间？", "reading": "Yào duō cháng shíjiān?" },
+    { "id": "t6", "text": "二十分钟。", "reading": "Èrshí fēnzhōng." },
+    { "id": "t7", "text": "请在这里停。", "reading": "Qǐng zài zhèlǐ tíng." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "请在这里停。", "reading": "Qǐng zài zhèlǐ tíng." },
+    { "id": "2", "text": "请在这里等。", "reading": "Qǐng zài zhèlǐ děng." },
+    { "id": "3", "text": "请开慢一点。", "reading": "Qǐng kāi màn yìdiǎn." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "t5", "options": ["t3", "t5", "address"] },
+    { "id": "2", "type": "listen", "phrase": "t7", "options": ["t7", "t6", "t5"] },
+    { "id": "3", "type": "order", "words": ["请", "在", "这里", "停。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "要多长___？",
+      "reading": "Yào duō cháng ___?",
+      "answer": "时间",
+      "options": ["分钟", "地址", "时间"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "二十___。",
+      "reading": "Èrshí ___.",
+      "answer": "分钟",
+      "options": ["分钟", "这里", "地址"]
+    },
+    { "id": "6", "type": "say", "phrase": "t7" }
+  ],
+  "readings": {
+    "请": "qǐng",
+    "在": "zài",
+    "这里": "zhèlǐ",
+    "停。": "tíng.",
+    "时间": "shíjiān",
+    "地址": "dìzhǐ",
+    "分钟": "fēnzhōng"
+  },
+  "words": ["taxi", "address", "minute", "stop", "wait"]
+}

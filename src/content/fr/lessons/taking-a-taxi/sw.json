@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Kuchukua teksi",
+  "setting": "Wanjiku anaelekea kwenye makazi yake mapya. Anaingia kwenye teksi na kumwonyesha dereva, Luc, anwani.",
+  "scene": {
+    "1": "Habari za asubuhi. Anwani hii, tafadhali.",
+    "2": "Sawa. Ingia.",
+    "3": "Ni pesa ngapi?",
+    "4": "Yuro ishirini.",
+    "5": "Inachukua muda gani?",
+    "6": "Dakika ishirini.",
+    "7": "Simama hapa, tafadhali."
+  },
+  "phrases": {
+    "address": { "meaning": "Anwani hii, tafadhali." },
+    "t3": { "meaning": "Ni pesa ngapi?", "note": "Teksi rasmi za Paris zina mita. Bado unaweza kuuliza makadirio ya bei." },
+    "t5": { "meaning": "Inachukua muda gani?" },
+    "t6": { "meaning": "Dakika ishirini." },
+    "t7": { "meaning": "Simama hapa, tafadhali." }
+  },
+  "pattern": {
+    "title": "Kuagiza kwa heshima",
+    "explanation": "Kwa mtu usiyemjua, kitenzi huishia na \"-ez\": \"attendez\", \"allez\". Hutamkwa kama \"e\". Ongeza \"s'il vous plaît\" kwa heshima.",
+    "examples": { "1": "Simama hapa, tafadhali.", "2": "Subiri hapa, tafadhali.", "3": "Nenda polepole, tafadhali." }
+  },
+  "practice": {
+    "3": "Simama hapa, tafadhali.",
+    "4": "Inachukua muda gani?",
+    "5": "Dakika ishirini."
+  },
+  "mission": "Andika anwani yako na ufanye mazoezi ya kumwonyesha dereva: msalimie, mpe anwani, uliza bei."
+}

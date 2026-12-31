@@ -1,0 +1,36 @@
+{
+  "id": "arriving",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Hello. I have a booking." },
+    { "id": "2", "speaker": "Wanjiru", "text": "What is your name?" },
+    { "id": "3", "speaker": "Mei", "text": "My name is Mei." },
+    { "id": "4", "speaker": "Wanjiru", "text": "For how many days?" },
+    { "id": "5", "speaker": "Mei", "text": "Three days." },
+    { "id": "6", "speaker": "Wanjiru", "text": "Here is your key. Room four." },
+    { "id": "7", "speaker": "Mei", "text": "What is the Wi-Fi password?" }
+  ],
+  "phrases": [
+    { "id": "booking", "text": "I have a booking." },
+    { "id": "a2", "text": "What is your name?" },
+    { "id": "a3", "text": "My name is Mei." },
+    { "id": "a5", "text": "Three days." },
+    { "id": "your-key", "text": "Here is your key." },
+    { "id": "a7", "text": "What is the Wi-Fi password?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "my key" },
+    { "id": "2", "text": "your key" },
+    { "id": "3", "text": "my name" },
+    { "id": "4", "text": "your name" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "your-key", "options": ["your-key", "booking", "a2"] },
+    { "id": "2", "type": "listen", "phrase": "a5", "options": ["a7", "a5", "a3"] },
+    { "id": "3", "type": "order", "words": ["What", "is", "your", "name?"] },
+    { "id": "4", "type": "fill", "text": "My ___ is Mei.", "answer": "name", "options": ["key", "name", "room"] },
+    { "id": "5", "type": "fill", "text": "Three ___.", "answer": "days", "options": ["keys", "days", "names"] },
+    { "id": "6", "type": "say", "phrase": "booking" }
+  ],
+  "words": ["key", "room", "name", "booking", "password"]
+}

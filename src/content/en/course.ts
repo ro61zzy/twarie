@@ -5,6 +5,10 @@ import chapters from '../kenya/chapters/chapters.json';
 import chaptersFr from '../kenya/chapters/fr.json';
 import chaptersSw from '../kenya/chapters/sw.json';
 import chaptersZh from '../kenya/chapters/zh.json';
+import arrivingFr from './lessons/arriving/fr.json';
+import arriving from './lessons/arriving/lesson.json';
+import arrivingSw from './lessons/arriving/sw.json';
+import arrivingZh from './lessons/arriving/zh.json';
 import askingWordsFr from './lessons/asking-words/fr.json';
 import askingWords from './lessons/asking-words/lesson.json';
 import askingWordsSw from './lessons/asking-words/sw.json';
@@ -13,10 +17,18 @@ import greetingsFr from './lessons/greetings/fr.json';
 import greetings from './lessons/greetings/lesson.json';
 import greetingsSw from './lessons/greetings/sw.json';
 import greetingsZh from './lessons/greetings/zh.json';
+import leftAndRightFr from './lessons/left-and-right/fr.json';
+import leftAndRight from './lessons/left-and-right/lesson.json';
+import leftAndRightSw from './lessons/left-and-right/sw.json';
+import leftAndRightZh from './lessons/left-and-right/zh.json';
 import notUnderstandingFr from './lessons/not-understanding/fr.json';
 import notUnderstanding from './lessons/not-understanding/lesson.json';
 import notUnderstandingSw from './lessons/not-understanding/sw.json';
 import notUnderstandingZh from './lessons/not-understanding/zh.json';
+import onTheBusFr from './lessons/on-the-bus/fr.json';
+import onTheBus from './lessons/on-the-bus/lesson.json';
+import onTheBusSw from './lessons/on-the-bus/sw.json';
+import onTheBusZh from './lessons/on-the-bus/zh.json';
 import politeWordsFr from './lessons/polite-words/fr.json';
 import politeWords from './lessons/polite-words/lesson.json';
 import politeWordsSw from './lessons/polite-words/sw.json';
@@ -25,6 +37,14 @@ import speakingLanguagesFr from './lessons/speaking-languages/fr.json';
 import speakingLanguages from './lessons/speaking-languages/lesson.json';
 import speakingLanguagesSw from './lessons/speaking-languages/sw.json';
 import speakingLanguagesZh from './lessons/speaking-languages/zh.json';
+import takingATaxiFr from './lessons/taking-a-taxi/fr.json';
+import takingATaxi from './lessons/taking-a-taxi/lesson.json';
+import takingATaxiSw from './lessons/taking-a-taxi/sw.json';
+import takingATaxiZh from './lessons/taking-a-taxi/zh.json';
+import whereIsItFr from './lessons/where-is-it/fr.json';
+import whereIsIt from './lessons/where-is-it/lesson.json';
+import whereIsItSw from './lessons/where-is-it/sw.json';
+import whereIsItZh from './lessons/where-is-it/zh.json';
 import wordsFr from './words/fr.json';
 import wordsSw from './words/sw.json';
 import words from './words/words.json';
@@ -56,6 +76,26 @@ export const english: Course = {
     {
       lesson: askingWords as Lesson,
       explanations: { fr: askingWordsFr, sw: askingWordsSw, zh: askingWordsZh },
+    },
+    {
+      lesson: takingATaxi as Lesson,
+      explanations: { fr: takingATaxiFr, sw: takingATaxiSw, zh: takingATaxiZh },
+    },
+    {
+      lesson: whereIsIt as Lesson,
+      explanations: { fr: whereIsItFr, sw: whereIsItSw, zh: whereIsItZh },
+    },
+    {
+      lesson: leftAndRight as Lesson,
+      explanations: { fr: leftAndRightFr, sw: leftAndRightSw, zh: leftAndRightZh },
+    },
+    {
+      lesson: onTheBus as Lesson,
+      explanations: { fr: onTheBusFr, sw: onTheBusSw, zh: onTheBusZh },
+    },
+    {
+      lesson: arriving as Lesson,
+      explanations: { fr: arrivingFr, sw: arrivingSw, zh: arrivingZh },
     },
   ],
 };

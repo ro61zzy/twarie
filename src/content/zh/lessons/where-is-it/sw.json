@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Kituo kiko wapi?",
+  "setting": "Mei amepotea Nairobi na anatafuta kituo. Anamuuliza Amina, anayepita njiani.",
+  "scene": {
+    "1": "Samahani, kituo kiko wapi?",
+    "2": "Kiko pale, karibu na benki.",
+    "3": "Ni mbali?",
+    "4": "Hapana, ni dakika tano kwa miguu.",
+    "5": "Nimepotea. Unaweza kunipeleka?",
+    "6": "Ndiyo, twende pamoja."
+  },
+  "phrases": {
+    "w1": {
+      "meaning": "Samahani, kituo kiko wapi?",
+      "note": "\"Qǐngwèn\" ni \"naomba kuuliza\". Itumie kabla ya kumuuliza mtu usiyemjua."
+    },
+    "w3": { "meaning": "Ni mbali?" },
+    "lost": { "meaning": "Nimepotea." },
+    "near-the-bank": { "meaning": "karibu na benki" },
+    "on-foot": { "meaning": "dakika tano kwa miguu" },
+    "w6": { "meaning": "Ndiyo, twende pamoja." }
+  },
+  "pattern": {
+    "title": "Mahali huja kwanza",
+    "explanation": "Kama Kiswahili: taja mahali, kisha \"zài nǎlǐ?\" (iko wapi?). Haibadiliki kamwe.",
+    "examples": { "1": "Benki iko wapi?", "2": "Hospitali iko wapi?", "3": "Choo kiko wapi?" }
+  },
+  "practice": {
+    "3": "Kiko pale, karibu na benki.",
+    "4": "Samahani, kituo kiko wapi?",
+    "5": "Ndiyo, twende pamoja."
+  },
+  "mission": "Ukitembea tena, chagua sehemu tatu na ujiulize kwa sauti ziko wapi. Jibu kama ni karibu au mbali."
+}

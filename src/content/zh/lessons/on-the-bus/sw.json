@@ -1,0 +1,33 @@
+{
+  "draft": true,
+  "title": "Kwenye basi",
+  "setting": "Mei anapanda matatu kwa mara ya kwanza. Juma ndiye anayekusanya nauli.",
+  "scene": {
+    "1": "Basi hili linaenda mjini?",
+    "2": "Ndiyo, panda!",
+    "3": "Nauli ni pesa ngapi?",
+    "4": "Shilingi hamsini.",
+    "5": "Tafadhali niambie pa kushuka.",
+    "6": "Hiki ndicho kituo chako.",
+    "7": "Asante. Ninashuka hapa."
+  },
+  "phrases": {
+    "b1": { "meaning": "Basi hili linaenda mjini?" },
+    "b2": { "meaning": "Ndiyo, panda!", "note": "\"Ba\" mwishoni hufanya maneno yawe ya kirafiki." },
+    "b3": { "meaning": "Nauli ni pesa ngapi?" },
+    "b5": { "meaning": "Tafadhali niambie pa kushuka." },
+    "b6": { "meaning": "Hiki ndicho kituo chako." },
+    "getting-off": { "meaning": "Ninashuka hapa." }
+  },
+  "pattern": {
+    "title": "Juu na chini",
+    "explanation": "\"Shàng\" ni juu na \"xià\" ni chini. Juu ya gari ni kupanda, chini ya gari ni kushuka. Utakutana nayo kila mahali.",
+    "examples": { "1": "Basi linaenda mjini.", "2": "Basi linaenda mjini?", "3": "Ninapanda.", "4": "Ninashuka." }
+  },
+  "practice": {
+    "3": "Tafadhali niambie pa kushuka.",
+    "4": "Basi hili linaenda mjini?",
+    "5": "Nauli ni pesa ngapi?"
+  },
+  "mission": "Kwenye safari yako ijayo, nong'ona kinachotokea: ninapanda, ninashuka hapa."
+}

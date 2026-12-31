@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "On the bus",
+  "setting": "Wanjiku takes the bus in Paris for the first time. Luc is driving.",
+  "scene": {
+    "1": "Does this bus go to town?",
+    "2": "Yes, get on!",
+    "3": "How much is the fare?",
+    "4": "Two euros.",
+    "5": "Please tell me where to get off.",
+    "6": "This is your stop.",
+    "7": "Thank you. I'm getting off here."
+  },
+  "phrases": {
+    "b1": { "meaning": "Does this bus go to town?" },
+    "b2": { "meaning": "Yes, get on!" },
+    "b3": { "meaning": "How much is the fare?" },
+    "b5": {
+      "meaning": "Please tell me where to get off.",
+      "note": "Say \"bonjour\" to the driver when you get on. Everyone does."
+    },
+    "b6": { "meaning": "This is your stop." },
+    "getting-off": { "meaning": "I'm getting off here." }
+  },
+  "pattern": {
+    "title": "Je and le bus",
+    "explanation": "\"Je monte\", \"je descends\", but going is irregular: \"je vais\", \"le bus va\". To ask, just raise your voice.",
+    "examples": { "1": "The bus goes to town.", "2": "Does the bus go to town?", "3": "I'm getting on.", "4": "I'm getting off." }
+  },
+  "practice": {
+    "3": "Please tell me where to get off.",
+    "4": "Does this bus go to town?",
+    "5": "How much is the fare?"
+  },
+  "mission": "On your next trip, whisper what is happening: I'm getting on, I'm getting off here."
+}

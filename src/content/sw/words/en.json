@@ -134,5 +134,109 @@
   "hapa": {
     "meaning": "here",
     "translation": "I live here."
+  },
+  "teksi": {
+    "meaning": "taxi",
+    "translation": "The taxi is outside."
+  },
+  "anwani": {
+    "meaning": "address",
+    "translation": "What is your address?"
+  },
+  "dakika": {
+    "meaning": "minute",
+    "translation": "Wait one minute."
+  },
+  "kusimama": {
+    "meaning": "stop",
+    "translation": "Stop here, please."
+  },
+  "kusubiri": {
+    "meaning": "wait",
+    "translation": "I am waiting for the bus."
+  },
+  "kituo": {
+    "meaning": "station",
+    "translation": "The station is big."
+  },
+  "karibu-na": {
+    "meaning": "near",
+    "translation": "I live near the market."
+  },
+  "mbali": {
+    "meaning": "far",
+    "translation": "The airport is far."
+  },
+  "benki": {
+    "meaning": "bank",
+    "translation": "The bank is closed."
+  },
+  "kuja": {
+    "meaning": "come",
+    "translation": "Come here, please."
+  },
+  "soko": {
+    "meaning": "market",
+    "translation": "The market is big."
+  },
+  "kushoto": {
+    "meaning": "left",
+    "translation": "My house is on the left."
+  },
+  "kulia": {
+    "meaning": "right",
+    "translation": "The bank is on the right."
+  },
+  "moja-kwa-moja": {
+    "meaning": "straight",
+    "translation": "Go straight on."
+  },
+  "kisha": {
+    "meaning": "then",
+    "translation": "First tea, then work."
+  },
+  "shule": {
+    "meaning": "school",
+    "translation": "The school is near."
+  },
+  "basi": {
+    "meaning": "bus",
+    "translation": "The bus is full."
+  },
+  "mji": {
+    "meaning": "town",
+    "translation": "This town is big."
+  },
+  "nauli": {
+    "meaning": "fare",
+    "translation": "The fare is fifty shillings."
+  },
+  "kushuka": {
+    "meaning": "get off",
+    "translation": "I get off at the school."
+  },
+  "kuambia": {
+    "meaning": "tell",
+    "translation": "Tell me your name."
+  },
+  "ufunguo": {
+    "meaning": "key",
+    "translation": "I have lost my key."
+  },
+  "chumba": {
+    "meaning": "room",
+    "translation": "The room is clean."
+  },
+  "jina": {
+    "meaning": "name",
+    "translation": "Her name is Mei."
+  },
+  "nafasi": {
+    "meaning": "place, booking",
+    "translation": "Is there a place free today?"
+  },
+  "nenosiri": {
+    "meaning": "password",
+    "translation": "I forgot the password."
   }
 }

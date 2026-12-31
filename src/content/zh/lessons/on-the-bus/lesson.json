@@ -1,0 +1,61 @@
+{
+  "id": "on-the-bus",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "这辆车去市中心吗？", "reading": "Zhè liàng chē qù shì zhōngxīn ma?" },
+    { "id": "2", "speaker": "Juma", "text": "去，上车吧！", "reading": "Qù, shàng chē ba!" },
+    { "id": "3", "speaker": "Mei", "text": "车票多少钱？", "reading": "Chēpiào duōshao qián?" },
+    { "id": "4", "speaker": "Juma", "text": "五十先令。", "reading": "Wǔshí xiānlìng." },
+    { "id": "5", "speaker": "Mei", "text": "到站请告诉我。", "reading": "Dào zhàn qǐng gàosu wǒ." },
+    { "id": "6", "speaker": "Juma", "text": "你到站了。", "reading": "Nǐ dào zhàn le." },
+    { "id": "7", "speaker": "Mei", "text": "谢谢。我在这里下车。", "reading": "Xièxie. Wǒ zài zhèlǐ xià chē." }
+  ],
+  "phrases": [
+    { "id": "b1", "text": "这辆车去市中心吗？", "reading": "Zhè liàng chē qù shì zhōngxīn ma?" },
+    { "id": "b2", "text": "去，上车吧！", "reading": "Qù, shàng chē ba!" },
+    { "id": "b3", "text": "车票多少钱？", "reading": "Chēpiào duōshao qián?" },
+    { "id": "b5", "text": "到站请告诉我。", "reading": "Dào zhàn qǐng gàosu wǒ." },
+    { "id": "b6", "text": "你到站了。", "reading": "Nǐ dào zhàn le." },
+    { "id": "getting-off", "text": "我在这里下车。", "reading": "Wǒ zài zhèlǐ xià chē." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "这辆车去市中心。", "reading": "Zhè liàng chē qù shì zhōngxīn." },
+    { "id": "2", "text": "这辆车去市中心吗？", "reading": "Zhè liàng chē qù shì zhōngxīn ma?" },
+    { "id": "3", "text": "我上车。", "reading": "Wǒ shàng chē." },
+    { "id": "4", "text": "我下车。", "reading": "Wǒ xià chē." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "b3", "options": ["b1", "b3", "b6"] },
+    { "id": "2", "type": "listen", "phrase": "getting-off", "options": ["getting-off", "b5", "b1"] },
+    { "id": "3", "type": "order", "words": ["到站", "请", "告诉", "我。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "这辆车___市中心吗？",
+      "reading": "Zhè liàng chē ___ shì zhōngxīn ma?",
+      "answer": "去",
+      "options": ["到站", "去", "下车"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "___多少钱？",
+      "reading": "___ duōshao qián?",
+      "answer": "车票",
+      "options": ["这里", "市中心", "车票"]
+    },
+    { "id": "6", "type": "say", "phrase": "b1" }
+  ],
+  "readings": {
+    "到站": "dào zhàn",
+    "请": "qǐng",
+    "告诉": "gàosu",
+    "我。": "wǒ.",
+    "去": "qù",
+    "下车": "xià chē",
+    "车票": "chēpiào",
+    "市中心": "shì zhōngxīn",
+    "这里": "zhèlǐ"
+  },
+  "words": ["bus", "town", "fare", "get-off", "tell"]
+}
