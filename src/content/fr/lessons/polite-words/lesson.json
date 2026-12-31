@@ -1,0 +1,36 @@
+{
+  "id": "polite-words",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Karim", "text": "Bonjour ! Un café ?" },
+    { "id": "2", "speaker": "Wanjiku", "text": "Non, merci. De l'eau, s'il vous plaît." },
+    { "id": "3", "speaker": "Karim", "text": "Voilà." },
+    { "id": "4", "speaker": "Wanjiku", "text": "Merci beaucoup !" },
+    { "id": "5", "speaker": "Karim", "text": "Je vous en prie." },
+    { "id": "6", "speaker": "Wanjiku", "text": "Pardon, madame." },
+    { "id": "7", "speaker": "Claire", "text": "Pas de problème." }
+  ],
+  "phrases": [
+    { "id": "un-cafe", "text": "Un café, s'il vous plaît." },
+    { "id": "non-merci", "text": "Non, merci." },
+    { "id": "voila", "text": "Voilà." },
+    { "id": "merci-beaucoup", "text": "Merci beaucoup !" },
+    { "id": "je-vous-en-prie", "text": "Je vous en prie." },
+    { "id": "pardon", "text": "Pardon." },
+    { "id": "pas-de-probleme", "text": "Pas de problème." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Un café, s'il vous plaît." },
+    { "id": "2", "text": "De l'eau, s'il vous plaît." },
+    { "id": "3", "text": "L'addition, s'il vous plaît." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "je-vous-en-prie", "options": ["merci-beaucoup", "pardon", "je-vous-en-prie"] },
+    { "id": "2", "type": "listen", "phrase": "non-merci", "options": ["non-merci", "merci-beaucoup", "pas-de-probleme"] },
+    { "id": "3", "type": "order", "words": ["De", "l'eau,", "s'il", "vous", "plaît."] },
+    { "id": "4", "type": "fill", "text": "Merci ___ !", "answer": "beaucoup", "options": ["pardon", "voilà", "beaucoup"] },
+    { "id": "5", "type": "fill", "text": "Un café, s'il vous ___.", "answer": "plaît", "options": ["prie", "plaît", "allez"] },
+    { "id": "6", "type": "say", "phrase": "un-cafe" }
+  ],
+  "words": ["non", "s-il-vous-plait", "pardon", "l-eau", "le-cafe", "beaucoup"]
+}

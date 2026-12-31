@@ -1,0 +1,53 @@
+{
+  "draft": true,
+  "title": "Please and thank you",
+  "setting": "You are halfway through the flight. Karim comes past with the drinks. A little later, you need to get past Claire to stretch your legs.",
+  "scene": {
+    "1": "Hello! A coffee?",
+    "2": "No, thank you. Some water, please.",
+    "3": "Here you are.",
+    "4": "Thank you very much!",
+    "5": "You're welcome.",
+    "6": "Excuse me, madam.",
+    "7": "No problem."
+  },
+  "phrases": {
+    "un-cafe": {
+      "meaning": "A coffee, please.",
+      "note": "With a friend, say \"s'il te plaît\" instead."
+    },
+    "non-merci": {
+      "meaning": "No, thank you.",
+      "note": "\"Merci\" alone, with a shake of the head, can also mean no. If you want something, say \"oui\"."
+    },
+    "voila": {
+      "meaning": "Here you are.",
+      "note": "You will hear it all day. It can also mean \"that's it\"."
+    },
+    "merci-beaucoup": { "meaning": "Thank you very much!" },
+    "je-vous-en-prie": {
+      "meaning": "You're welcome.",
+      "note": "Polite. With friends, people say \"de rien\"."
+    },
+    "pardon": {
+      "meaning": "Excuse me.",
+      "note": "For getting past someone, or if you bump into them."
+    },
+    "pas-de-probleme": { "meaning": "No problem." }
+  },
+  "pattern": {
+    "title": "Name it, then say please",
+    "explanation": "To ask for something, you don't need a full sentence. Say what you want, then \"s'il vous plaît\". It works in cafés, shops and restaurants.",
+    "examples": {
+      "1": "A coffee, please.",
+      "2": "Some water, please.",
+      "3": "The bill, please."
+    }
+  },
+  "practice": {
+    "3": "Some water, please.",
+    "4": "Thank you very much!",
+    "5": "A coffee, please."
+  },
+  "mission": "The next time you want a drink, ask for it in French first, even if you are alone in the kitchen: \"De l'eau, s'il vous plaît.\""
+}

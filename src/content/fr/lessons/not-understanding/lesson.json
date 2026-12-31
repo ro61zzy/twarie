@@ -1,0 +1,38 @@
+{
+  "id": "not-understanding",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Agent", "text": "Bonjour. Votre passeport, s'il vous plaît." },
+    { "id": "2", "speaker": "Wanjiku", "text": "Bonjour. Voilà." },
+    { "id": "3", "speaker": "Agent", "text": "Vous restez combien de temps ?" },
+    { "id": "4", "speaker": "Wanjiku", "text": "Pardon, je ne comprends pas. Vous pouvez répéter ?" },
+    { "id": "5", "speaker": "Agent", "text": "Vous restez combien de temps en France ?" },
+    { "id": "6", "speaker": "Wanjiku", "text": "Plus lentement, s'il vous plaît." },
+    { "id": "7", "speaker": "Agent", "text": "En France… combien de temps ?" },
+    { "id": "8", "speaker": "Wanjiku", "text": "Ah ! Un an." },
+    { "id": "9", "speaker": "Agent", "text": "Merci. Bienvenue en France !" }
+  ],
+  "phrases": [
+    { "id": "je-ne-comprends-pas", "text": "Je ne comprends pas." },
+    { "id": "vous-pouvez-repeter", "text": "Vous pouvez répéter ?" },
+    { "id": "plus-lentement", "text": "Plus lentement, s'il vous plaît." },
+    { "id": "combien-de-temps", "text": "Combien de temps ?" },
+    { "id": "un-an", "text": "Un an." },
+    { "id": "bienvenue", "text": "Bienvenue !" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Je comprends." },
+    { "id": "2", "text": "Je ne comprends pas." },
+    { "id": "3", "text": "Je sais." },
+    { "id": "4", "text": "Je ne sais pas." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "plus-lentement", "options": ["vous-pouvez-repeter", "plus-lentement", "je-ne-comprends-pas"] },
+    { "id": "2", "type": "listen", "phrase": "combien-de-temps", "options": ["un-an", "bienvenue", "combien-de-temps"] },
+    { "id": "3", "type": "order", "words": ["Je", "ne", "comprends", "pas."] },
+    { "id": "4", "type": "fill", "text": "Je ne sais ___.", "answer": "pas", "options": ["pas", "bien", "non"] },
+    { "id": "5", "type": "fill", "text": "Vous ___ répéter ?", "answer": "pouvez", "options": ["comprends", "restez", "pouvez"] },
+    { "id": "6", "type": "say", "phrase": "vous-pouvez-repeter" }
+  ],
+  "words": ["je", "ne-pas", "comprendre", "pouvoir", "combien", "savoir"]
+}

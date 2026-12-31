@@ -1,0 +1,49 @@
+{
+  "draft": true,
+  "title": "I don't understand",
+  "setting": "You have landed in Paris. At passport control, the officer asks you something, and it goes by too fast.",
+  "scene": {
+    "1": "Hello. Your passport, please.",
+    "2": "Hello. Here you are.",
+    "3": "How long are you staying?",
+    "4": "Sorry, I don't understand. Can you repeat that?",
+    "5": "How long are you staying in France?",
+    "6": "More slowly, please.",
+    "7": "In France… how long?",
+    "8": "Ah! One year.",
+    "9": "Thank you. Welcome to France!"
+  },
+  "phrases": {
+    "je-ne-comprends-pas": {
+      "meaning": "I don't understand.",
+      "note": "Nobody minds hearing this. It is better than nodding and guessing."
+    },
+    "vous-pouvez-repeter": { "meaning": "Can you repeat that?" },
+    "plus-lentement": {
+      "meaning": "More slowly, please.",
+      "note": "People often speed up again after a sentence. Just ask once more."
+    },
+    "combien-de-temps": {
+      "meaning": "How long?",
+      "note": "Word for word: \"how much time\"."
+    },
+    "un-an": { "meaning": "One year." },
+    "bienvenue": { "meaning": "Welcome!" }
+  },
+  "pattern": {
+    "title": "Say no with ne … pas",
+    "explanation": "To make a sentence negative, put \"ne\" before the verb and \"pas\" after it. When people speak fast, \"ne\" often disappears, so listen for \"pas\".",
+    "examples": {
+      "1": "I understand.",
+      "2": "I don't understand.",
+      "3": "I know.",
+      "4": "I don't know."
+    }
+  },
+  "practice": {
+    "3": "I don't understand.",
+    "4": "I don't know.",
+    "5": "Can you repeat that?"
+  },
+  "mission": "Play a French song or video for one minute. Each time you get lost, say \"Je ne comprends pas\" aloud. Then count the words you did catch."
+}

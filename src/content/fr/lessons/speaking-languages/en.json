@@ -1,0 +1,47 @@
+{
+  "draft": true,
+  "title": "Do you speak English?",
+  "setting": "You need help finding your train, so you walk up to the information desk at the airport. Nadia works there.",
+  "scene": {
+    "1": "Hello, madam. Do you speak English?",
+    "2": "No, sorry. But I can speak slowly!",
+    "3": "Thank you! I speak a little French.",
+    "4": "You speak very well!",
+    "5": "Thank you, that's kind. I'm learning.",
+    "6": "And do you speak English?",
+    "7": "Yes, I speak English and Swahili."
+  },
+  "phrases": {
+    "vous-parlez-anglais": {
+      "meaning": "Do you speak English?",
+      "note": "Say \"bonjour\" first. People are much more willing to help."
+    },
+    "desolee": {
+      "meaning": "Sorry.",
+      "note": "A woman writes \"désolée\", a man writes \"désolé\". They sound the same."
+    },
+    "je-parle-un-peu-francais": { "meaning": "I speak a little French." },
+    "j-apprends": {
+      "meaning": "I'm learning.",
+      "note": "People often slow down when they hear this."
+    },
+    "c-est-gentil": { "meaning": "That's kind." },
+    "je-parle-swahili": { "meaning": "I speak Swahili." }
+  },
+  "pattern": {
+    "title": "I speak, you speak",
+    "explanation": "The end of the verb changes with the person: \"je parle\", but \"vous parlez\". The \"-e\" is silent, and \"-ez\" sounds like \"ay\". Many verbs work this way.",
+    "examples": {
+      "1": "I speak French.",
+      "2": "Do you speak French?",
+      "3": "I speak Swahili.",
+      "4": "Do you speak Swahili?"
+    }
+  },
+  "practice": {
+    "3": "I speak a little French.",
+    "4": "Do you speak English?",
+    "5": "I speak Swahili."
+  },
+  "mission": "Say aloud which languages you speak, starting with \"Je parle…\". Finish with \"et un peu français\". It's true now."
+}

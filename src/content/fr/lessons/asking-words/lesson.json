@@ -1,0 +1,37 @@
+{
+  "id": "asking-words",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Bonjour, monsieur. C'est quoi, ça ?" },
+    { "id": "2", "speaker": "Hugo", "text": "C'est un pain au chocolat." },
+    { "id": "3", "speaker": "Wanjiku", "text": "C'est bon ?" },
+    { "id": "4", "speaker": "Hugo", "text": "Oui, c'est très bon !" },
+    { "id": "5", "speaker": "Wanjiku", "text": "Et ça, comment ça s'appelle ?" },
+    { "id": "6", "speaker": "Hugo", "text": "C'est un croissant." },
+    { "id": "7", "speaker": "Wanjiku", "text": "Un croissant et un café, s'il vous plaît." },
+    { "id": "8", "speaker": "Hugo", "text": "Voilà. Bonne journée !" }
+  ],
+  "phrases": [
+    { "id": "c-est-quoi", "text": "C'est quoi, ça ?" },
+    { "id": "comment-ca-s-appelle", "text": "Comment ça s'appelle ?" },
+    { "id": "comment-on-dit", "text": "Comment on dit ça en français ?" },
+    { "id": "c-est-bon", "text": "C'est bon ?" },
+    { "id": "c-est-tres-bon", "text": "C'est très bon !" },
+    { "id": "bonjour-monsieur", "text": "Bonjour, monsieur." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "C'est un café." },
+    { "id": "2", "text": "C'est bon." },
+    { "id": "3", "text": "C'est ici." },
+    { "id": "4", "text": "C'est quoi ?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "comment-ca-s-appelle", "options": ["comment-ca-s-appelle", "c-est-bon", "bonjour-monsieur"] },
+    { "id": "2", "type": "listen", "phrase": "c-est-tres-bon", "options": ["c-est-quoi", "c-est-tres-bon", "comment-on-dit"] },
+    { "id": "3", "type": "order", "words": ["Comment", "on", "dit", "ça", "en", "français ?"] },
+    { "id": "4", "type": "fill", "text": "C'est ___, ça ?", "answer": "quoi", "options": ["comment", "et", "quoi"] },
+    { "id": "5", "type": "fill", "text": "Oui, c'est très ___ !", "answer": "bon", "options": ["ici", "bon", "pain"] },
+    { "id": "6", "type": "say", "phrase": "c-est-quoi" }
+  ],
+  "words": ["quoi", "comment", "bon", "un-une", "le-pain", "ici"]
+}

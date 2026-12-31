@@ -4,8 +4,16 @@ import type { Word, WordTexts } from '@/features/lessons/words';
 
 import frenchChapters from './fr/chapters/chapters.json';
 import frenchChaptersEn from './fr/chapters/en.json';
+import askingWords from './fr/lessons/asking-words/lesson.json';
+import askingWordsEn from './fr/lessons/asking-words/en.json';
 import greetings from './fr/lessons/greetings/lesson.json';
 import greetingsEn from './fr/lessons/greetings/en.json';
+import notUnderstanding from './fr/lessons/not-understanding/lesson.json';
+import notUnderstandingEn from './fr/lessons/not-understanding/en.json';
+import politeWords from './fr/lessons/polite-words/lesson.json';
+import politeWordsEn from './fr/lessons/polite-words/en.json';
+import speakingLanguages from './fr/lessons/speaking-languages/lesson.json';
+import speakingLanguagesEn from './fr/lessons/speaking-languages/en.json';
 import frenchWordsEn from './fr/words/en.json';
 import frenchWords from './fr/words/words.json';
 
@@ -32,6 +40,12 @@ export const courses: Record<string, Course> = {
     wordTexts: { en: frenchWordsEn },
     chapters: frenchChapters,
     chapterTexts: { en: frenchChaptersEn },
-    lessons: [{ lesson: greetings as Lesson, explanations: { en: greetingsEn } }],
+    lessons: [
+      { lesson: greetings as Lesson, explanations: { en: greetingsEn } },
+      { lesson: politeWords as Lesson, explanations: { en: politeWordsEn } },
+      { lesson: notUnderstanding as Lesson, explanations: { en: notUnderstandingEn } },
+      { lesson: speakingLanguages as Lesson, explanations: { en: speakingLanguagesEn } },
+      { lesson: askingWords as Lesson, explanations: { en: askingWordsEn } },
+    ],
   },
 };

@@ -1,0 +1,51 @@
+{
+  "draft": true,
+  "title": "What's this called?",
+  "setting": "Your train leaves in twenty minutes and you are hungry. At the airport café, you point at things you can't name yet. Hugo is serving.",
+  "scene": {
+    "1": "Hello, sir. What's this?",
+    "2": "It's a pain au chocolat, a chocolate pastry.",
+    "3": "Is it good?",
+    "4": "Yes, it's very good!",
+    "5": "And this, what's it called?",
+    "6": "It's a croissant.",
+    "7": "A croissant and a coffee, please.",
+    "8": "Here you are. Have a nice day!"
+  },
+  "phrases": {
+    "c-est-quoi": {
+      "meaning": "What's this?",
+      "note": "Point and ask. Every answer teaches you a new word."
+    },
+    "comment-ca-s-appelle": { "meaning": "What's it called?" },
+    "comment-on-dit": {
+      "meaning": "How do you say this in French?",
+      "note": "You can also put a word you know in the middle: \"Comment on dit … en français ?\""
+    },
+    "c-est-bon": {
+      "meaning": "Is it good?",
+      "note": "People also say \"C'est bon\" to mean \"It's fine\" or \"That's all set\"."
+    },
+    "c-est-tres-bon": { "meaning": "It's very good!" },
+    "bonjour-monsieur": {
+      "meaning": "Hello, sir.",
+      "note": "\"Monsieur\" for a man, \"madame\" for a woman. It is normal and polite with strangers."
+    }
+  },
+  "pattern": {
+    "title": "One small word: c'est",
+    "explanation": "\"C'est\" means \"it is\" or \"this is\". Add a thing, a description or a place, and you have a full sentence.",
+    "examples": {
+      "1": "It's a coffee.",
+      "2": "It's good.",
+      "3": "It's here.",
+      "4": "What is it?"
+    }
+  },
+  "practice": {
+    "3": "How do you say this in French?",
+    "4": "What's this?",
+    "5": "Yes, it's very good!"
+  },
+  "mission": "Point at five things around you and ask \"C'est quoi, ça ?\" Look up the ones you can't answer, then say \"C'est un…\" or \"C'est une…\" for each."
+}
