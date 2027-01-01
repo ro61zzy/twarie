@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "Enchanté !",
+  "setting": "Un voisin fait une fête. Mei ne connaît personne, puis Amina lui dit bonjour.",
+  "scene": {
+    "1": "Bonjour, moi, c'est Amina. Et vous ?",
+    "2": "Je m'appelle Mei. Enchantée.",
+    "3": "C'est votre première fois ici ?",
+    "4": "Oui, je suis arrivée la semaine dernière.",
+    "5": "Bienvenue à Nairobi !",
+    "6": "Merci, les gens sont très gentils ici."
+  },
+  "phrases": {
+    "nice-to-meet": { "meaning": "Enchantée." },
+    "and-you": {
+      "meaning": "Et vous ?",
+      "note": "« Ne » renvoie la question. Il marche avec tout : « píngguǒ ne ? », et la pomme ?"
+    },
+    "m3": { "meaning": "C'est votre première fois ici ?" },
+    "arrived": { "meaning": "Je suis arrivée la semaine dernière." },
+    "m5": { "meaning": "Bienvenue à Nairobi !" }
+  },
+  "pattern": {
+    "title": "Jiào ne change jamais",
+    "explanation": "« Jiào » : s'appeler, identique pour tout le monde. Il et elle se prononcent pareil, « tā ». Seuls les caractères changent : 他 et 她.",
+    "examples": {
+      "1": "Je m'appelle Mei.",
+      "2": "Vous vous appelez Amina.",
+      "3": "Elle s'appelle Njeri.",
+      "4": "Il s'appelle Juma."
+    }
+  },
+  "practice": {
+    "3": "C'est votre première fois ici ?",
+    "4": "C'est votre première fois ici ?",
+    "5": "Je suis arrivée la semaine dernière."
+  },
+  "mission": "Devant un miroir, présentez-vous : bonjour, votre nom, enchanté. Souriez, cela change la voix."
+}

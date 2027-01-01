@@ -1,0 +1,46 @@
+{
+  "id": "my-country",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Claire", "text": "Vous venez de quel pays ?" },
+    { "id": "2", "speaker": "Wanjiku", "text": "Je viens du Kenya." },
+    { "id": "3", "speaker": "Claire", "text": "De quelle ville ?" },
+    { "id": "4", "speaker": "Wanjiku", "text": "Kisumu. C'est une ville au bord d'un lac." },
+    { "id": "5", "speaker": "Claire", "text": "Votre pays vous manque ?" },
+    { "id": "6", "speaker": "Wanjiku", "text": "Parfois. Mais je me plais ici." }
+  ],
+  "phrases": [
+    { "id": "c1", "text": "Vous venez de quel pays ?" },
+    { "id": "c2", "text": "Je viens du Kenya." },
+    { "id": "c3", "text": "De quelle ville ?" },
+    { "id": "c5", "text": "Votre pays vous manque ?" },
+    { "id": "i-like-it-here", "text": "Je me plais ici." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Je viens du Kenya." },
+    { "id": "2", "text": "Je viens de Chine." },
+    { "id": "3", "text": "Je viens du Cameroun." },
+    { "id": "4", "text": "Je viens de France." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "c1", "options": ["c1", "c3", "c5"] },
+    { "id": "2", "type": "listen", "phrase": "i-like-it-here", "options": ["c2", "i-like-it-here", "c5"] },
+    { "id": "3", "type": "order", "words": ["Parfois.", "Mais", "je", "me", "plais", "ici."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Vous venez de quel ___ ?",
+      "answer": "pays",
+      "options": ["pays", "parfois", "ici"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Votre pays vous ___ ?",
+      "answer": "manque",
+      "options": ["ville", "venez", "manque"]
+    },
+    { "id": "6", "type": "say", "phrase": "c2" }
+  ],
+  "words": ["un-pays", "beau", "pourquoi", "parce-que", "voir"]
+}

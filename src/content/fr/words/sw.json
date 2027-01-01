@@ -290,5 +290,113 @@
   "difficile": {
     "meaning": "ngumu",
     "translation": "Maisha ni magumu."
+  },
+  "tu": {
+    "meaning": "wewe",
+    "translation": "Wewe huelewi."
+  },
+  "il": {
+    "meaning": "yeye (mwanamume)",
+    "translation": "Yeye ni mrefu sana."
+  },
+  "elle": {
+    "meaning": "yeye (mwanamke)",
+    "translation": "Yeye anapenda kahawa."
+  },
+  "nous": {
+    "meaning": "sisi",
+    "translation": "Je, uko pamoja nasi?"
+  },
+  "etre": {
+    "meaning": "kuwa",
+    "translation": "Wewe ni rafiki yangu."
+  },
+  "ils-elles": {
+    "meaning": "wao",
+    "translation": "Wana mkate."
+  },
+  "qui": {
+    "meaning": "nani",
+    "translation": "Hii ni ya nani?"
+  },
+  "un-homme": {
+    "meaning": "mwanamume",
+    "translation": "Mimi ni mwanamume."
+  },
+  "une-femme": {
+    "meaning": "mwanamke",
+    "translation": "Mimi ni mwanamke."
+  },
+  "un-enfant": {
+    "meaning": "mtoto",
+    "translation": "Nina mtoto mmoja."
+  },
+  "un-ami": {
+    "meaning": "rafiki",
+    "translation": "Huyu ni rafiki yangu."
+  },
+  "une-famille": {
+    "meaning": "familia",
+    "translation": "Nina familia."
+  },
+  "pourquoi": {
+    "meaning": "kwa nini",
+    "translation": "Kwa nini uko hapa?"
+  },
+  "une-maison": {
+    "meaning": "nyumba",
+    "translation": "Ninaona nyumba."
+  },
+  "une-porte": {
+    "meaning": "mlango",
+    "translation": "Nifunge mlango?"
+  },
+  "voir": {
+    "meaning": "kuona",
+    "translation": "Ninataka kukuona."
+  },
+  "sur": {
+    "meaning": "juu ya",
+    "translation": "Ninakutegemea."
+  },
+  "une-mere": {
+    "meaning": "mama",
+    "translation": "Huyu ni mama yangu."
+  },
+  "un-pere": {
+    "meaning": "baba",
+    "translation": "Baba yako yuko wapi?"
+  },
+  "une-soeur": {
+    "meaning": "dada",
+    "translation": "Nina dada."
+  },
+  "un-frere": {
+    "meaning": "kaka",
+    "translation": "Nina kaka."
+  },
+  "une-nuit": {
+    "meaning": "usiku",
+    "translation": "Usiku mwema nyote!"
+  },
+  "le-travail": {
+    "meaning": "kazi",
+    "translation": "Ninapenda kazi yangu."
+  },
+  "un-pays": {
+    "meaning": "nchi",
+    "translation": "Nchi yako ni nzuri."
+  },
+  "beau": {
+    "meaning": "nzuri, mzuri",
+    "translation": "Wewe ni mzuri sana."
+  },
+  "heureux": {
+    "meaning": "mwenye furaha",
+    "translation": "Nina furaha sana."
+  },
+  "parce-que": {
+    "meaning": "kwa sababu",
+    "translation": "Kwa sababu ninakupenda."
   }
 }

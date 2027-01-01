@@ -450,5 +450,117 @@
   "yesterday": {
     "meaning": "昨天",
     "translation": "我昨天到的。"
+  },
+  "first": {
+    "meaning": "第一",
+    "translation": "今天是我的第一天。"
+  },
+  "friend": {
+    "meaning": "朋友",
+    "translation": "阿米娜是我的朋友。"
+  },
+  "arrive": {
+    "meaning": "到",
+    "translation": "火车九点到。"
+  },
+  "happy": {
+    "meaning": "高兴",
+    "translation": "我今天很高兴。"
+  },
+  "person": {
+    "meaning": "人",
+    "translation": "有一个人在等。"
+  },
+  "country": {
+    "meaning": "国家",
+    "translation": "我的国家很美。"
+  },
+  "city": {
+    "meaning": "城市",
+    "translation": "内罗毕是个大城市。"
+  },
+  "home": {
+    "meaning": "家",
+    "translation": "我在家。"
+  },
+  "but": {
+    "meaning": "但是",
+    "translation": "很小，但是很好。"
+  },
+  "sometimes": {
+    "meaning": "有时候",
+    "translation": "我有时候走路去上班。"
+  },
+  "work": {
+    "meaning": "工作",
+    "translation": "我有很多工作。"
+  },
+  "driver": {
+    "meaning": "司机",
+    "translation": "司机在等。"
+  },
+  "student": {
+    "meaning": "学生",
+    "translation": "学生在看书。"
+  },
+  "teacher": {
+    "meaning": "老师",
+    "translation": "我的老师说得很慢。"
+  },
+  "office": {
+    "meaning": "办公室",
+    "translation": "办公室九点开门。"
+  },
+  "many": {
+    "meaning": "很多",
+    "translation": "很多人住在这里。"
+  },
+  "family": {
+    "meaning": "家庭",
+    "translation": "我的家庭很大。"
+  },
+  "brother": {
+    "meaning": "哥哥，弟弟",
+    "translation": "我哥哥是老师。"
+  },
+  "sister": {
+    "meaning": "姐姐，妹妹",
+    "translation": "我妹妹是学生。"
+  },
+  "child": {
+    "meaning": "孩子",
+    "translation": "孩子很高兴。"
+  },
+  "married": {
+    "meaning": "结婚",
+    "translation": "他们结婚了。"
+  },
+  "not-yet": {
+    "meaning": "还没有",
+    "translation": "你吃了吗？还没有。"
+  },
+  "like": {
+    "meaning": "喜欢",
+    "translation": "我喜欢这个城市。"
+  },
+  "cook": {
+    "meaning": "做饭",
+    "translation": "我每天晚上做饭。"
+  },
+  "walk": {
+    "meaning": "散步",
+    "translation": "我们早上散步。"
+  },
+  "music": {
+    "meaning": "音乐",
+    "translation": "这音乐很好听。"
+  },
+  "together": {
+    "meaning": "一起",
+    "translation": "我们一起学习。"
+  },
+  "read": {
+    "meaning": "看书",
+    "translation": "我晚上看书。"
   }
 }

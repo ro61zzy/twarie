@@ -1,0 +1,47 @@
+{
+  "id": "my-family",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Claire", "text": "Vous avez des frères et sœurs ?" },
+    { "id": "2", "speaker": "Wanjiku", "text": "J'ai un frère et une sœur." },
+    { "id": "3", "speaker": "Claire", "text": "Vous êtes mariée ?" },
+    { "id": "4", "speaker": "Wanjiku", "text": "Pas encore. Et vous ?" },
+    { "id": "5", "speaker": "Claire", "text": "Oui, et j'ai deux enfants." },
+    { "id": "6", "speaker": "Wanjiku", "text": "Comment s'appellent-ils ?" }
+  ],
+  "phrases": [
+    { "id": "g1", "text": "Vous avez des frères et sœurs ?" },
+    { "id": "g2", "text": "J'ai un frère et une sœur." },
+    { "id": "g3", "text": "Vous êtes mariée ?" },
+    { "id": "not-yet", "text": "Pas encore." },
+    { "id": "two-children", "text": "J'ai deux enfants." },
+    { "id": "g6", "text": "Comment s'appellent-ils ?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "J'ai une sœur." },
+    { "id": "2", "text": "J'ai deux enfants." },
+    { "id": "3", "text": "Je n'ai pas de sœur." },
+    { "id": "4", "text": "Je n'ai pas d'enfants." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "not-yet", "options": ["g3", "not-yet", "two-children"] },
+    { "id": "2", "type": "listen", "phrase": "g6", "options": ["g6", "g1", "g2"] },
+    { "id": "3", "type": "order", "words": ["J'ai", "deux", "enfants."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Vous avez des ___ et sœurs ?",
+      "answer": "frères",
+      "options": ["mariée", "encore", "frères"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "J'ai deux ___.",
+      "answer": "enfants",
+      "options": ["enfants", "sœur", "enfant"]
+    },
+    { "id": "6", "type": "say", "phrase": "g2" }
+  ],
+  "words": ["une-famille", "un-frere", "une-soeur", "un-enfant", "une-mere", "un-pere", "il", "elle"]
+}

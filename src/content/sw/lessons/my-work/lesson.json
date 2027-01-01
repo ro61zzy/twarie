@@ -1,0 +1,47 @@
+{
+  "id": "my-work",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Juma", "text": "Unafanya kazi gani?" },
+    { "id": "2", "speaker": "Mei", "text": "Mimi ni mhandisi." },
+    { "id": "3", "speaker": "Juma", "text": "Unafanya kazi wapi?" },
+    { "id": "4", "speaker": "Mei", "text": "Katika ofisi mjini. Na wewe?" },
+    { "id": "5", "speaker": "Juma", "text": "Mimi ni dereva." },
+    { "id": "6", "speaker": "Mei", "text": "Unapenda kazi yako?" },
+    { "id": "7", "speaker": "Juma", "text": "Ndiyo, ninakutana na watu wengi." }
+  ],
+  "phrases": [
+    { "id": "j1", "text": "Unafanya kazi gani?" },
+    { "id": "j2", "text": "Mimi ni mhandisi." },
+    { "id": "j3", "text": "Unafanya kazi wapi?" },
+    { "id": "j5", "text": "Mimi ni dereva." },
+    { "id": "j6", "text": "Unapenda kazi yako?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Mimi ni mhandisi." },
+    { "id": "2", "text": "Mimi ni dereva." },
+    { "id": "3", "text": "Mimi ni mwanafunzi." },
+    { "id": "4", "text": "Mimi ni mwalimu." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "j3", "options": ["j1", "j3", "j6"] },
+    { "id": "2", "type": "listen", "phrase": "j5", "options": ["j5", "j2", "j3"] },
+    { "id": "3", "type": "order", "words": ["Unapenda", "kazi", "yako?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Mimi ni ___.",
+      "answer": "mhandisi",
+      "options": ["ofisi", "mhandisi", "kazi"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Unapenda ___ yako?",
+      "answer": "kazi",
+      "options": ["kazi", "dereva", "ofisi"]
+    },
+    { "id": "6", "type": "say", "phrase": "j1" }
+  ],
+  "words": ["kazi", "dereva", "mwanafunzi", "mwalimu", "ofisi", "wengi"]
+}

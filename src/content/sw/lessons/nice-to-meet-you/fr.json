@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "Enchanté !",
+  "setting": "Un voisin fait une fête. Mei ne connaît personne, puis Amina lui dit bonjour.",
+  "scene": {
+    "1": "Bonjour, moi, c'est Amina. Et vous ?",
+    "2": "Je m'appelle Mei. Enchantée.",
+    "3": "C'est votre première fois ici ?",
+    "4": "Oui, je suis arrivée la semaine dernière.",
+    "5": "Bienvenue à Nairobi !",
+    "6": "Merci, les gens sont très gentils ici."
+  },
+  "phrases": {
+    "nice-to-meet": {
+      "meaning": "Enchantée.",
+      "note": "On se serre la main et on prend son temps. Passer les salutations semble froid."
+    },
+    "and-you": { "meaning": "Et vous ?" },
+    "m3": { "meaning": "C'est votre première fois ici ?" },
+    "arrived": { "meaning": "Je suis arrivée la semaine dernière." },
+    "m5": { "meaning": "Bienvenue à Nairobi !" }
+  },
+  "pattern": {
+    "title": "Ni-, u-, a-",
+    "explanation": "Le début du verbe dit qui : « ni- » je, « u- » tu, « a- » il ou elle. Le swahili ne fait pas de différence entre il et elle.",
+    "examples": {
+      "1": "Je m'appelle Mei.",
+      "2": "Vous vous appelez Amina.",
+      "3": "Elle s'appelle Njeri.",
+      "4": "Il s'appelle Juma."
+    }
+  },
+  "practice": {
+    "3": "C'est votre première fois ici ?",
+    "4": "C'est votre première fois ici ?",
+    "5": "Je suis arrivée la semaine dernière."
+  },
+  "mission": "Devant un miroir, présentez-vous : bonjour, votre nom, enchanté. Souriez, cela change la voix."
+}

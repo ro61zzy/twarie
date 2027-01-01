@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Ninakotoka",
+  "setting": "Sherehe inaendelea. Amina anataka kujua zaidi kuhusu maisha ya Mei kabla ya Nairobi.",
+  "scene": {
+    "1": "Unatoka nchi gani?",
+    "2": "Ninatoka Uchina.",
+    "3": "Jiji gani?",
+    "4": "Guangzhou. Ni jiji kubwa sana.",
+    "5": "Umekumbuka nyumbani?",
+    "6": "Wakati mwingine. Lakini ninapenda hapa."
+  },
+  "phrases": {
+    "c1": { "meaning": "Unatoka nchi gani?", "note": "Neno kwa neno: \"wewe ni mtu wa nchi gani?\"" },
+    "c2": { "meaning": "Ninatoka Uchina." },
+    "c3": { "meaning": "Jiji gani?" },
+    "c5": { "meaning": "Umekumbuka nyumbani?" },
+    "i-like-it-here": { "meaning": "Ninapenda hapa." }
+  },
+  "pattern": {
+    "title": "Nchi + rén",
+    "explanation": "Ongeza \"rén\" (mtu) kwa jina la nchi: \"Kěnníyà rén\", Mkenya. Ni kama \"mimi ni mtu wa Kenya\".",
+    "examples": { "1": "Ninatoka Kenya.", "2": "Ninatoka Uchina.", "3": "Ninatoka Kamerun.", "4": "Ninatoka Ufaransa." }
+  },
+  "practice": {
+    "3": "Wakati mwingine. Lakini ninapenda hapa.",
+    "4": "Unatoka nchi gani?",
+    "5": "Umekumbuka nyumbani?"
+  },
+  "mission": "Mwambie rafiki mpya wa kufikirika kuhusu mji wenu kwa sentensi tatu fupi. Rahisi ni sawa: ni mkubwa, ni mdogo, ninaupenda."
+}

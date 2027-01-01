@@ -450,5 +450,117 @@
   "yesterday": {
     "meaning": "jana",
     "translation": "Nilifika jana."
+  },
+  "first": {
+    "meaning": "kwanza",
+    "translation": "Hii ni siku yangu ya kwanza."
+  },
+  "friend": {
+    "meaning": "rafiki",
+    "translation": "Amina ni rafiki yangu."
+  },
+  "arrive": {
+    "meaning": "kufika",
+    "translation": "Treni inafika saa tatu."
+  },
+  "happy": {
+    "meaning": "furaha",
+    "translation": "Nina furaha sana leo."
+  },
+  "person": {
+    "meaning": "mtu",
+    "translation": "Mtu mmoja anasubiri."
+  },
+  "country": {
+    "meaning": "nchi",
+    "translation": "Nchi yangu ni nzuri."
+  },
+  "city": {
+    "meaning": "jiji",
+    "translation": "Nairobi ni jiji kubwa."
+  },
+  "home": {
+    "meaning": "nyumbani",
+    "translation": "Niko nyumbani."
+  },
+  "but": {
+    "meaning": "lakini",
+    "translation": "Ni ndogo, lakini ni nzuri."
+  },
+  "sometimes": {
+    "meaning": "wakati mwingine",
+    "translation": "Wakati mwingine ninatembea kwenda kazini."
+  },
+  "work": {
+    "meaning": "kazi",
+    "translation": "Nina kazi nyingi."
+  },
+  "driver": {
+    "meaning": "dereva",
+    "translation": "Dereva anasubiri."
+  },
+  "student": {
+    "meaning": "mwanafunzi",
+    "translation": "Mwanafunzi anasoma."
+  },
+  "teacher": {
+    "meaning": "mwalimu",
+    "translation": "Mwalimu wangu anazungumza polepole."
+  },
+  "office": {
+    "meaning": "ofisi",
+    "translation": "Ofisi inafunguliwa saa tatu."
+  },
+  "many": {
+    "meaning": "wengi",
+    "translation": "Watu wengi wanaishi hapa."
+  },
+  "family": {
+    "meaning": "familia",
+    "translation": "Familia yangu ni kubwa."
+  },
+  "brother": {
+    "meaning": "kaka",
+    "translation": "Kaka yangu mkubwa ni mwalimu."
+  },
+  "sister": {
+    "meaning": "dada",
+    "translation": "Dada yangu mdogo ni mwanafunzi."
+  },
+  "child": {
+    "meaning": "mtoto",
+    "translation": "Mtoto ana furaha."
+  },
+  "married": {
+    "meaning": "kuoana",
+    "translation": "Wameoana."
+  },
+  "not-yet": {
+    "meaning": "bado",
+    "translation": "Umekula? Bado."
+  },
+  "like": {
+    "meaning": "kupenda",
+    "translation": "Ninapenda jiji hili."
+  },
+  "cook": {
+    "meaning": "kupika",
+    "translation": "Ninapika kila jioni."
+  },
+  "walk": {
+    "meaning": "kutembea",
+    "translation": "Tunatembea asubuhi."
+  },
+  "music": {
+    "meaning": "muziki",
+    "translation": "Muziki huu ni mzuri."
+  },
+  "together": {
+    "meaning": "pamoja",
+    "translation": "Tunajifunza pamoja."
+  },
+  "read": {
+    "meaning": "kusoma",
+    "translation": "Ninasoma jioni."
   }
 }

@@ -19,7 +19,11 @@
     "stage": "settling-in",
     "lessons": ["buying-fruit", "buying-bread", "ordering-food", "what-i-dont-eat", "the-bill"]
   },
-  { "id": "introducing-yourself", "stage": "settling-in", "lessons": [] },
+  {
+    "id": "introducing-yourself",
+    "stage": "settling-in",
+    "lessons": ["nice-to-meet-you", "my-country", "my-work", "my-family", "what-i-like"]
+  },
   { "id": "home", "stage": "settling-in", "lessons": [] },
   { "id": "paperwork", "stage": "settling-in", "lessons": [] },
   { "id": "health", "stage": "living-there", "lessons": [] },

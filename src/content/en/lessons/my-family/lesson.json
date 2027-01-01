@@ -1,0 +1,47 @@
+{
+  "id": "my-family",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "Do you have brothers or sisters?" },
+    { "id": "2", "speaker": "Mei", "text": "I have a brother and a sister." },
+    { "id": "3", "speaker": "Amina", "text": "Are you married?" },
+    { "id": "4", "speaker": "Mei", "text": "Not yet. And you?" },
+    { "id": "5", "speaker": "Amina", "text": "Yes, and I have two children." },
+    { "id": "6", "speaker": "Mei", "text": "What are their names?" }
+  ],
+  "phrases": [
+    { "id": "g1", "text": "Do you have brothers or sisters?" },
+    { "id": "g2", "text": "I have a brother and a sister." },
+    { "id": "g3", "text": "Are you married?" },
+    { "id": "not-yet", "text": "Not yet." },
+    { "id": "two-children", "text": "I have two children." },
+    { "id": "g6", "text": "What are their names?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I have a sister." },
+    { "id": "2", "text": "I have two children." },
+    { "id": "3", "text": "I don't have a sister." },
+    { "id": "4", "text": "I don't have children." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "not-yet", "options": ["g3", "not-yet", "two-children"] },
+    { "id": "2", "type": "listen", "phrase": "g6", "options": ["g6", "g1", "g2"] },
+    { "id": "3", "type": "order", "words": ["I", "have", "two", "children."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Do you have ___ or sisters?",
+      "answer": "brothers",
+      "options": ["married", "names", "brothers"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "I have two ___.",
+      "answer": "children",
+      "options": ["children", "brother", "child"]
+    },
+    { "id": "6", "type": "say", "phrase": "g2" }
+  ],
+  "words": ["family", "brother", "sister", "child", "married", "not-yet"]
+}

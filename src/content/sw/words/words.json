@@ -563,5 +563,145 @@
     "id": "jana",
     "word": "jana",
     "example": "Nilifika jana."
+  },
+  {
+    "id": "kwanza",
+    "word": "kwanza",
+    "example": "Hii ni siku yangu ya kwanza."
+  },
+  {
+    "id": "rafiki",
+    "word": "rafiki",
+    "example": "Amina ni rafiki yangu."
+  },
+  {
+    "id": "kufika",
+    "word": "kufika",
+    "example": "Treni inafika saa tatu."
+  },
+  {
+    "id": "furaha",
+    "word": "furaha",
+    "example": "Nina furaha sana leo."
+  },
+  {
+    "id": "mtu",
+    "word": "mtu",
+    "example": "Mtu mmoja anasubiri."
+  },
+  {
+    "id": "nchi",
+    "word": "nchi",
+    "example": "Nchi yangu ni nzuri."
+  },
+  {
+    "id": "jiji",
+    "word": "jiji",
+    "example": "Nairobi ni jiji kubwa."
+  },
+  {
+    "id": "nyumbani",
+    "word": "nyumbani",
+    "example": "Niko nyumbani."
+  },
+  {
+    "id": "lakini",
+    "word": "lakini",
+    "example": "Ni ndogo, lakini ni nzuri."
+  },
+  {
+    "id": "wakati-mwingine",
+    "word": "wakati mwingine",
+    "example": "Wakati mwingine ninatembea kwenda kazini."
+  },
+  {
+    "id": "kazi",
+    "word": "kazi",
+    "example": "Nina kazi nyingi."
+  },
+  {
+    "id": "dereva",
+    "word": "dereva",
+    "example": "Dereva anasubiri."
+  },
+  {
+    "id": "mwanafunzi",
+    "word": "mwanafunzi",
+    "example": "Mwanafunzi anasoma."
+  },
+  {
+    "id": "mwalimu",
+    "word": "mwalimu",
+    "example": "Mwalimu wangu anazungumza polepole."
+  },
+  {
+    "id": "ofisi",
+    "word": "ofisi",
+    "example": "Ofisi inafunguliwa saa tatu."
+  },
+  {
+    "id": "wengi",
+    "word": "wengi",
+    "example": "Watu wengi wanaishi hapa."
+  },
+  {
+    "id": "familia",
+    "word": "familia",
+    "example": "Familia yangu ni kubwa."
+  },
+  {
+    "id": "kaka",
+    "word": "kaka",
+    "example": "Kaka yangu mkubwa ni mwalimu."
+  },
+  {
+    "id": "dada",
+    "word": "dada",
+    "example": "Dada yangu mdogo ni mwanafunzi."
+  },
+  {
+    "id": "mtoto",
+    "word": "mtoto",
+    "example": "Mtoto ana furaha."
+  },
+  {
+    "id": "kuoana",
+    "word": "kuoana",
+    "example": "Wameoana."
+  },
+  {
+    "id": "bado",
+    "word": "bado",
+    "example": "Umekula? Bado."
+  },
+  {
+    "id": "kupenda",
+    "word": "kupenda",
+    "example": "Ninapenda jiji hili."
+  },
+  {
+    "id": "kupika",
+    "word": "kupika",
+    "example": "Ninapika kila jioni."
+  },
+  {
+    "id": "kutembea",
+    "word": "kutembea",
+    "example": "Tunatembea asubuhi."
+  },
+  {
+    "id": "muziki",
+    "word": "muziki",
+    "example": "Muziki huu ni mzuri."
+  },
+  {
+    "id": "pamoja",
+    "word": "pamoja",
+    "example": "Tunajifunza pamoja."
+  },
+  {
+    "id": "kusoma",
+    "word": "kusoma",
+    "example": "Ninasoma jioni."
   }
 ]

@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Ninakotoka",
+  "setting": "Sherehe inaendelea. Claire anataka kujua zaidi kuhusu maisha ya Wanjiku kabla ya Paris.",
+  "scene": {
+    "1": "Unatoka nchi gani?",
+    "2": "Ninatoka Kenya.",
+    "3": "Jiji gani?",
+    "4": "Kisumu. Ni jiji lililo kando ya ziwa.",
+    "5": "Umekumbuka nyumbani?",
+    "6": "Wakati mwingine. Lakini ninapenda hapa."
+  },
+  "phrases": {
+    "c1": { "meaning": "Unatoka nchi gani?" },
+    "c2": { "meaning": "Ninatoka Kenya." },
+    "c3": { "meaning": "Jiji gani?" },
+    "c5": {
+      "meaning": "Umekumbuka nyumbani?",
+      "note": "Kifaransa hugeuza: \"nchi yako inakukosekania\". \"Tu me manques\" ni nimekukumbuka."
+    },
+    "i-like-it-here": { "meaning": "Ninapenda hapa." }
+  },
+  "pattern": {
+    "title": "Du Kenya, de Chine",
+    "explanation": "Nchi zina jinsia katika Kifaransa. Za kiume huchukua \"du\": du Kenya, du Cameroun. Nyingi zinazoishia na \"-e\" ni za kike na huchukua \"de\": de Chine, de France.",
+    "examples": { "1": "Ninatoka Kenya.", "2": "Ninatoka Uchina.", "3": "Ninatoka Kamerun.", "4": "Ninatoka Ufaransa." }
+  },
+  "practice": {
+    "3": "Wakati mwingine. Lakini ninapenda hapa.",
+    "4": "Unatoka nchi gani?",
+    "5": "Umekumbuka nyumbani?"
+  },
+  "mission": "Mwambie rafiki mpya wa kufikirika kuhusu mji wenu kwa sentensi tatu fupi. Rahisi ni sawa: ni mkubwa, ni mdogo, ninaupenda."
+}

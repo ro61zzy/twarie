@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Kazi yangu",
+  "setting": "Juma anajiunga na mazungumzo. Kama watu wengi unaokutana nao, anauliza kuhusu kazi.",
+  "scene": {
+    "1": "Unafanya kazi gani?",
+    "2": "Mimi ni mhandisi.",
+    "3": "Unafanya kazi wapi?",
+    "4": "Katika ofisi mjini. Na wewe?",
+    "5": "Mimi ni dereva.",
+    "6": "Unapenda kazi yako?",
+    "7": "Ndiyo, ninakutana na watu wengi."
+  },
+  "phrases": {
+    "j1": {
+      "meaning": "Unafanya kazi gani?",
+      "note": "\"What do you do?\" bila neno \"work\", lakini kila mtu anaelewa ni kuhusu kazi."
+    },
+    "j2": { "meaning": "Mimi ni mhandisi." },
+    "j3": { "meaning": "Unafanya kazi wapi?" },
+    "j5": { "meaning": "Mimi ni dereva." },
+    "j6": { "meaning": "Unapenda kazi yako?" }
+  },
+  "pattern": {
+    "title": "I'm a, I'm an",
+    "explanation": "Usisahau \"a\" kabla ya kazi: \"I'm a driver\". Kabla ya sauti ya irabu huwa \"an\": \"an engineer\".",
+    "examples": { "1": "Mimi ni mhandisi.", "2": "Mimi ni dereva.", "3": "Mimi ni mwanafunzi.", "4": "Mimi ni mwalimu." }
+  },
+  "practice": {
+    "3": "Unapenda kazi yako?",
+    "4": "Mimi ni mhandisi.",
+    "5": "Unapenda kazi yako?"
+  },
+  "mission": "Tafuta neno la kazi au masomo yako na uliseme katika sentensi kamili. Kisha useme unaifanyia wapi."
+}

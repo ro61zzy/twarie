@@ -1,0 +1,47 @@
+{
+  "id": "my-work",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Luc", "text": "Qu'est-ce que vous faites dans la vie ?" },
+    { "id": "2", "speaker": "Wanjiku", "text": "Je suis ingénieure." },
+    { "id": "3", "speaker": "Luc", "text": "Où travaillez-vous ?" },
+    { "id": "4", "speaker": "Wanjiku", "text": "Dans un bureau, au centre-ville. Et vous ?" },
+    { "id": "5", "speaker": "Luc", "text": "Je suis chauffeur." },
+    { "id": "6", "speaker": "Wanjiku", "text": "Vous aimez votre travail ?" },
+    { "id": "7", "speaker": "Luc", "text": "Oui, je rencontre beaucoup de gens." }
+  ],
+  "phrases": [
+    { "id": "j1", "text": "Qu'est-ce que vous faites dans la vie ?" },
+    { "id": "j2", "text": "Je suis ingénieure." },
+    { "id": "j3", "text": "Où travaillez-vous ?" },
+    { "id": "j5", "text": "Je suis chauffeur." },
+    { "id": "j6", "text": "Vous aimez votre travail ?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Je suis ingénieur." },
+    { "id": "2", "text": "Je suis chauffeur." },
+    { "id": "3", "text": "Je suis étudiant." },
+    { "id": "4", "text": "Je suis professeur." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "j3", "options": ["j1", "j3", "j6"] },
+    { "id": "2", "type": "listen", "phrase": "j5", "options": ["j5", "j2", "j3"] },
+    { "id": "3", "type": "order", "words": ["Vous", "aimez", "votre", "travail ?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Je suis ___.",
+      "answer": "ingénieure",
+      "options": ["ingénieure", "travail", "bureau"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Vous aimez votre ___ ?",
+      "answer": "travail",
+      "options": ["travail", "bureau", "chauffeur"]
+    },
+    { "id": "6", "type": "say", "phrase": "j1" }
+  ],
+  "words": ["le-travail", "un-homme", "une-femme"]
+}

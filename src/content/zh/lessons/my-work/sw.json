@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Kazi yangu",
+  "setting": "Juma anajiunga na mazungumzo. Kama watu wengi unaokutana nao, anauliza kuhusu kazi.",
+  "scene": {
+    "1": "Unafanya kazi gani?",
+    "2": "Mimi ni mhandisi.",
+    "3": "Unafanya kazi wapi?",
+    "4": "Katika ofisi mjini. Na wewe?",
+    "5": "Mimi ni dereva.",
+    "6": "Unapenda kazi yako?",
+    "7": "Ndiyo, ninakutana na watu wengi."
+  },
+  "phrases": {
+    "j1": { "meaning": "Unafanya kazi gani?" },
+    "j2": { "meaning": "Mimi ni mhandisi." },
+    "j3": { "meaning": "Unafanya kazi wapi?", "note": "Mahali huja kabla ya kitendo: \"wewe katika wapi fanya kazi?\"" },
+    "j5": { "meaning": "Mimi ni dereva." },
+    "j6": { "meaning": "Unapenda kazi yako?" }
+  },
+  "pattern": {
+    "title": "Shì huunganisha majina",
+    "explanation": "\"Shì\" ni kama \"ni\" kati ya majina mawili: \"wǒ shì lǎoshī\". Kwa sifa, tumia \"hěn\" badala yake: \"wǒ hěn gāoxìng\", nina furaha.",
+    "examples": { "1": "Mimi ni mhandisi.", "2": "Mimi ni dereva.", "3": "Mimi ni mwanafunzi.", "4": "Mimi ni mwalimu." }
+  },
+  "practice": {
+    "3": "Unapenda kazi yako?",
+    "4": "Mimi ni mhandisi.",
+    "5": "Unapenda kazi yako?"
+  },
+  "mission": "Tafuta neno la kazi au masomo yako na uliseme katika sentensi kamili. Kisha useme unaifanyia wapi."
+}

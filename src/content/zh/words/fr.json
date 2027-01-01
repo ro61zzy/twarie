@@ -450,5 +450,117 @@
   "yesterday": {
     "meaning": "hier",
     "translation": "Je suis arrivé hier."
+  },
+  "first": {
+    "meaning": "premier",
+    "translation": "C'est mon premier jour."
+  },
+  "friend": {
+    "meaning": "ami",
+    "translation": "Amina est mon amie."
+  },
+  "arrive": {
+    "meaning": "arriver",
+    "translation": "Le train arrive à neuf heures."
+  },
+  "happy": {
+    "meaning": "content",
+    "translation": "Je suis très content aujourd'hui."
+  },
+  "person": {
+    "meaning": "personne",
+    "translation": "Une personne attend."
+  },
+  "country": {
+    "meaning": "pays",
+    "translation": "Mon pays est beau."
+  },
+  "city": {
+    "meaning": "ville",
+    "translation": "Nairobi est une grande ville."
+  },
+  "home": {
+    "meaning": "maison",
+    "translation": "Je suis à la maison."
+  },
+  "but": {
+    "meaning": "mais",
+    "translation": "C'est petit, mais c'est bien."
+  },
+  "sometimes": {
+    "meaning": "parfois",
+    "translation": "Parfois, je vais au travail à pied."
+  },
+  "work": {
+    "meaning": "travail",
+    "translation": "J'ai beaucoup de travail."
+  },
+  "driver": {
+    "meaning": "chauffeur",
+    "translation": "Le chauffeur attend."
+  },
+  "student": {
+    "meaning": "étudiant",
+    "translation": "L'étudiant lit."
+  },
+  "teacher": {
+    "meaning": "professeur",
+    "translation": "Mon professeur parle lentement."
+  },
+  "office": {
+    "meaning": "bureau",
+    "translation": "Le bureau ouvre à neuf heures."
+  },
+  "many": {
+    "meaning": "beaucoup",
+    "translation": "Beaucoup de gens habitent ici."
+  },
+  "family": {
+    "meaning": "famille",
+    "translation": "Ma famille est grande."
+  },
+  "brother": {
+    "meaning": "grand frère",
+    "translation": "Mon grand frère est professeur."
+  },
+  "sister": {
+    "meaning": "petite sœur",
+    "translation": "Ma petite sœur est étudiante."
+  },
+  "child": {
+    "meaning": "enfant",
+    "translation": "L'enfant est content."
+  },
+  "married": {
+    "meaning": "marié",
+    "translation": "Ils sont mariés."
+  },
+  "not-yet": {
+    "meaning": "pas encore",
+    "translation": "Vous avez mangé ? Pas encore."
+  },
+  "like": {
+    "meaning": "aimer",
+    "translation": "J'aime cette ville."
+  },
+  "cook": {
+    "meaning": "cuisiner",
+    "translation": "Je cuisine tous les soirs."
+  },
+  "walk": {
+    "meaning": "marcher",
+    "translation": "Nous marchons le matin."
+  },
+  "music": {
+    "meaning": "musique",
+    "translation": "Cette musique est belle."
+  },
+  "together": {
+    "meaning": "ensemble",
+    "translation": "Nous apprenons ensemble."
+  },
+  "read": {
+    "meaning": "lire",
+    "translation": "Je lis le soir."
   }
 }

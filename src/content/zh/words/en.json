@@ -450,5 +450,117 @@
   "yesterday": {
     "meaning": "yesterday",
     "translation": "I arrived yesterday."
+  },
+  "first": {
+    "meaning": "first",
+    "translation": "This is my first day."
+  },
+  "friend": {
+    "meaning": "friend",
+    "translation": "Amina is my friend."
+  },
+  "arrive": {
+    "meaning": "arrive",
+    "translation": "The train arrives at nine."
+  },
+  "happy": {
+    "meaning": "happy",
+    "translation": "I am very happy today."
+  },
+  "person": {
+    "meaning": "person",
+    "translation": "One person is waiting."
+  },
+  "country": {
+    "meaning": "country",
+    "translation": "My country is beautiful."
+  },
+  "city": {
+    "meaning": "city",
+    "translation": "Nairobi is a big city."
+  },
+  "home": {
+    "meaning": "home",
+    "translation": "I am at home."
+  },
+  "but": {
+    "meaning": "but",
+    "translation": "It's small, but it's good."
+  },
+  "sometimes": {
+    "meaning": "sometimes",
+    "translation": "Sometimes I walk to work."
+  },
+  "work": {
+    "meaning": "work",
+    "translation": "I have a lot of work."
+  },
+  "driver": {
+    "meaning": "driver",
+    "translation": "The driver is waiting."
+  },
+  "student": {
+    "meaning": "student",
+    "translation": "The student is reading."
+  },
+  "teacher": {
+    "meaning": "teacher",
+    "translation": "My teacher speaks slowly."
+  },
+  "office": {
+    "meaning": "office",
+    "translation": "The office opens at nine."
+  },
+  "many": {
+    "meaning": "many",
+    "translation": "Many people live here."
+  },
+  "family": {
+    "meaning": "family",
+    "translation": "My family is big."
+  },
+  "brother": {
+    "meaning": "older brother",
+    "translation": "My older brother is a teacher."
+  },
+  "sister": {
+    "meaning": "younger sister",
+    "translation": "My younger sister is a student."
+  },
+  "child": {
+    "meaning": "child",
+    "translation": "The child is happy."
+  },
+  "married": {
+    "meaning": "married",
+    "translation": "They are married."
+  },
+  "not-yet": {
+    "meaning": "not yet",
+    "translation": "Have you eaten? Not yet."
+  },
+  "like": {
+    "meaning": "like",
+    "translation": "I like this city."
+  },
+  "cook": {
+    "meaning": "cook",
+    "translation": "I cook every evening."
+  },
+  "walk": {
+    "meaning": "walk",
+    "translation": "We walk in the morning."
+  },
+  "music": {
+    "meaning": "music",
+    "translation": "This music is beautiful."
+  },
+  "together": {
+    "meaning": "together",
+    "translation": "We are learning together."
+  },
+  "read": {
+    "meaning": "read",
+    "translation": "I read in the evening."
   }
 }

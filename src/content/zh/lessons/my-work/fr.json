@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Mon travail",
+  "setting": "Juma se joint à la conversation. Comme beaucoup de gens, il parle vite du travail.",
+  "scene": {
+    "1": "Qu'est-ce que vous faites dans la vie ?",
+    "2": "Je suis ingénieure.",
+    "3": "Où travaillez-vous ?",
+    "4": "Dans un bureau, au centre-ville. Et vous ?",
+    "5": "Je suis chauffeur.",
+    "6": "Vous aimez votre travail ?",
+    "7": "Oui, je rencontre beaucoup de gens."
+  },
+  "phrases": {
+    "j1": { "meaning": "Qu'est-ce que vous faites dans la vie ?" },
+    "j2": { "meaning": "Je suis ingénieure." },
+    "j3": { "meaning": "Où travaillez-vous ?", "note": "Le lieu vient avant l'action : « vous à où travailler ? »" },
+    "j5": { "meaning": "Je suis chauffeur." },
+    "j6": { "meaning": "Vous aimez votre travail ?" }
+  },
+  "pattern": {
+    "title": "Shì relie deux noms",
+    "explanation": "« Shì » : être, entre deux noms : « wǒ shì lǎoshī ». Pas pour les qualités : « je suis content » se dit « wǒ hěn gāoxìng ».",
+    "examples": { "1": "Je suis ingénieur.", "2": "Je suis chauffeur.", "3": "Je suis étudiant.", "4": "Je suis professeur." }
+  },
+  "practice": {
+    "3": "Vous aimez votre travail ?",
+    "4": "Je suis ingénieure.",
+    "5": "Vous aimez votre travail ?"
+  },
+  "mission": "Cherchez le mot pour votre métier ou vos études et dites-le dans une phrase. Puis dites où."
+}

@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Ma famille",
+  "setting": "Quelques jours plus tard, Amina et Mei prennent un thé. Elles se connaissent mieux et parlent de la famille.",
+  "scene": {
+    "1": "Vous avez des frères et sœurs ?",
+    "2": "J'ai un frère et une sœur.",
+    "3": "Vous êtes mariée ?",
+    "4": "Pas encore. Et vous ?",
+    "5": "Oui, et j'ai deux enfants.",
+    "6": "Comment s'appellent-ils ?"
+  },
+  "phrases": {
+    "g1": { "meaning": "Vous avez des frères et sœurs ?" },
+    "g2": { "meaning": "J'ai un frère et une sœur." },
+    "g3": {
+      "meaning": "Vous êtes mariée ?",
+      "note": "Dans beaucoup de pays anglophones, cette question est personnelle. Attendez de bien connaître la personne."
+    },
+    "not-yet": { "meaning": "Pas encore." },
+    "two-children": { "meaning": "J'ai deux enfants." },
+    "g6": { "meaning": "Comment s'appellent-ils ?" }
+  },
+  "pattern": {
+    "title": "Have et don't have",
+    "explanation": "« I have », « I don't have ». Dans la phrase négative, l'article reste : « a sister ». Le pluriel de « child » est « children », sans « s ».",
+    "examples": { "1": "J'ai une sœur.", "2": "J'ai deux enfants.", "3": "Je n'ai pas de sœur.", "4": "Je n'ai pas d'enfants." }
+  },
+  "practice": {
+    "3": "J'ai deux enfants.",
+    "4": "Vous avez des frères et sœurs ?",
+    "5": "J'ai deux enfants."
+  },
+  "mission": "Regardez une photo de famille et dites qui est chaque personne. Une phrase courte suffit."
+}

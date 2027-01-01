@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nimefurahi kukufahamu",
+  "setting": "Jirani ana sherehe. Wanjiku hamjui mtu yeyote, hadi Claire anapomsalimia.",
+  "scene": {
+    "1": "Habari, mimi ni Claire. Na wewe?",
+    "2": "Ninaitwa Wanjiku. Nimefurahi kukufahamu.",
+    "3": "Ni mara yako ya kwanza hapa?",
+    "4": "Ndiyo, nilifika wiki iliyopita.",
+    "5": "Karibu Paris!",
+    "6": "Asante, watu wa hapa ni wakarimu sana."
+  },
+  "phrases": {
+    "nice-to-meet": {
+      "meaning": "Nimefurahi kukufahamu.",
+      "note": "Mwanamume huandika \"enchanté\". Matamshi ni yale yale. Marafiki wengine husalimiana kwa \"la bise\", busu kwenye mashavu. Kutoa mkono pia ni sawa."
+    },
+    "and-you": { "meaning": "Na wewe?" },
+    "m3": { "meaning": "Ni mara yako ya kwanza hapa?" },
+    "arrived": { "meaning": "Nilifika wiki iliyopita." },
+    "m5": { "meaning": "Karibu Paris!" }
+  },
+  "pattern": {
+    "title": "Je m'appelle",
+    "explanation": "Neno kwa neno: \"ninajiita\". Neno dogo hufuata mtu: \"je m'\", \"vous vous\", \"il s'\", \"elle s'\".",
+    "examples": { "1": "Ninaitwa Wanjiku.", "2": "Unaitwa Claire.", "3": "Anaitwa Nadia.", "4": "Anaitwa Luc." }
+  },
+  "practice": {
+    "3": "Ni mara yako ya kwanza hapa?",
+    "4": "Ni mara yako ya kwanza hapa?",
+    "5": "Nilifika wiki iliyopita."
+  },
+  "mission": "Simama mbele ya kioo na ujitambulishe: salamu, jina lako, nimefurahi kukufahamu. Tabasamu, hubadilisha sauti yako."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "my-work",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Juma", "text": "What do you do?" },
+    { "id": "2", "speaker": "Mei", "text": "I'm an engineer." },
+    { "id": "3", "speaker": "Juma", "text": "Where do you work?" },
+    { "id": "4", "speaker": "Mei", "text": "In an office in town. And you?" },
+    { "id": "5", "speaker": "Juma", "text": "I'm a driver." },
+    { "id": "6", "speaker": "Mei", "text": "Do you like your job?" },
+    { "id": "7", "speaker": "Juma", "text": "Yes, I meet many people." }
+  ],
+  "phrases": [
+    { "id": "j1", "text": "What do you do?" },
+    { "id": "j2", "text": "I'm an engineer." },
+    { "id": "j3", "text": "Where do you work?" },
+    { "id": "j5", "text": "I'm a driver." },
+    { "id": "j6", "text": "Do you like your job?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I'm an engineer." },
+    { "id": "2", "text": "I'm a driver." },
+    { "id": "3", "text": "I'm a student." },
+    { "id": "4", "text": "I'm a teacher." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "j3", "options": ["j1", "j3", "j6"] },
+    { "id": "2", "type": "listen", "phrase": "j5", "options": ["j5", "j2", "j3"] },
+    { "id": "3", "type": "order", "words": ["Do", "you", "like", "your", "job?"] },
+    { "id": "4", "type": "fill", "text": "I'm ___ engineer.", "answer": "an", "options": ["a", "an", "the"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Do you like your ___?",
+      "answer": "job",
+      "options": ["engineer", "driver", "job"]
+    },
+    { "id": "6", "type": "say", "phrase": "j1" }
+  ],
+  "words": ["work", "driver", "student", "teacher", "office", "many"]
+}

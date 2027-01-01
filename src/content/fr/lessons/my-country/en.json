@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Where I come from",
+  "setting": "The party goes on. Claire wants to know more about Wanjiku's life before Paris.",
+  "scene": {
+    "1": "Which country are you from?",
+    "2": "I'm from Kenya.",
+    "3": "Which city?",
+    "4": "Kisumu. It's a city by a lake.",
+    "5": "Do you miss home?",
+    "6": "Sometimes. But I like it here."
+  },
+  "phrases": {
+    "c1": { "meaning": "Which country are you from?" },
+    "c2": { "meaning": "I'm from Kenya." },
+    "c3": { "meaning": "Which city?" },
+    "c5": {
+      "meaning": "Do you miss home?",
+      "note": "French turns it around: \"your country is missing to you\". \"Tu me manques\" is I miss you."
+    },
+    "i-like-it-here": { "meaning": "I like it here." }
+  },
+  "pattern": {
+    "title": "Du Kenya, de Chine",
+    "explanation": "Countries are masculine or feminine. Masculine takes \"du\": du Kenya, du Cameroun. Most countries ending in \"-e\" are feminine and take \"de\": de Chine, de France.",
+    "examples": { "1": "I'm from Kenya.", "2": "I'm from China.", "3": "I'm from Cameroon.", "4": "I'm from France." }
+  },
+  "practice": {
+    "3": "Sometimes. But I like it here.",
+    "4": "Which country are you from?",
+    "5": "Do you miss home?"
+  },
+  "mission": "Tell an imaginary new friend about your home town in three short sentences. Simple is fine: it is big, it is small, I like it."
+}

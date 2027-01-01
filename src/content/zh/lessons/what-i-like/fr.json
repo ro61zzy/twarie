@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Ce que j'aime",
+  "setting": "Le thé est fini, mais pas la conversation. C'est ainsi que commence une amitié.",
+  "scene": {
+    "1": "Qu'est-ce que vous aimez faire ?",
+    "2": "J'aime cuisiner et marcher.",
+    "3": "Vous aimez le football ?",
+    "4": "Pas vraiment. Je préfère la musique.",
+    "5": "Moi aussi ! On cuisine ensemble samedi ?",
+    "6": "Avec plaisir !"
+  },
+  "phrases": {
+    "i1": { "meaning": "Qu'est-ce que vous aimez faire ?" },
+    "i2": { "meaning": "J'aime cuisiner et marcher." },
+    "not-really": { "meaning": "Pas vraiment.", "note": "Mot à mot : « pas trop aimer ». C'est un non poli." },
+    "prefer": { "meaning": "Je préfère la musique." },
+    "me-too": { "meaning": "Moi aussi !" },
+    "i6": { "meaning": "Avec plaisir !" }
+  },
+  "pattern": {
+    "title": "Xǐhuan + tout",
+    "explanation": "Après « xǐhuan », mettez un verbe ou une chose, sans rien changer : « xǐhuan zuòfàn », « xǐhuan yīnyuè ». Au négatif, ajoutez « bù » devant.",
+    "examples": { "1": "J'aime cuisiner.", "2": "J'aime lire.", "3": "J'aime chanter.", "4": "Je n'aime pas courir." }
+  },
+  "practice": {
+    "3": "J'aime cuisiner et marcher.",
+    "4": "J'aime cuisiner et marcher.",
+    "5": "Je préfère la musique."
+  },
+  "mission": "Dites deux choses que vous aimez faire et une que vous n'aimez pas. Puis invitez quelqu'un, même dans votre tête, à en faire une ensemble."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "nice-to-meet-you",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "Hello, I'm Amina. And you?" },
+    { "id": "2", "speaker": "Mei", "text": "I'm Mei. Nice to meet you." },
+    { "id": "3", "speaker": "Amina", "text": "Is this your first time here?" },
+    { "id": "4", "speaker": "Mei", "text": "Yes, I arrived last week." },
+    { "id": "5", "speaker": "Amina", "text": "Welcome to Nairobi!" },
+    { "id": "6", "speaker": "Mei", "text": "Thank you, people are very kind here." }
+  ],
+  "phrases": [
+    { "id": "nice-to-meet", "text": "Nice to meet you." },
+    { "id": "and-you", "text": "And you?" },
+    { "id": "m3", "text": "Is this your first time here?" },
+    { "id": "arrived", "text": "I arrived last week." },
+    { "id": "m5", "text": "Welcome to Nairobi!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I'm Mei." },
+    { "id": "2", "text": "You're Amina." },
+    { "id": "3", "text": "She's Njeri." },
+    { "id": "4", "text": "He's Juma." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "nice-to-meet", "options": ["m5", "nice-to-meet", "and-you"] },
+    { "id": "2", "type": "listen", "phrase": "arrived", "options": ["arrived", "m3", "m5"] },
+    { "id": "3", "type": "order", "words": ["Is", "this", "your", "first", "time", "here?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Is this your ___ time here?",
+      "answer": "first",
+      "options": ["nice", "first", "last"]
+    },
+    { "id": "5", "type": "fill", "text": "I arrived last ___.", "answer": "week", "options": ["week", "time", "you"] },
+    { "id": "6", "type": "say", "phrase": "nice-to-meet" }
+  ],
+  "words": ["first", "friend", "arrive", "happy", "person"]
+}

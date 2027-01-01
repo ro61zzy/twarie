@@ -789,5 +789,201 @@
     "reading": "zuótiān",
     "example": "我昨天到的。",
     "exampleReading": "Wǒ zuótiān dào de."
+  },
+  {
+    "id": "first",
+    "word": "第一",
+    "reading": "dì yī",
+    "example": "今天是我的第一天。",
+    "exampleReading": "Jīntiān shì wǒ de dì yī tiān."
+  },
+  {
+    "id": "friend",
+    "word": "朋友",
+    "reading": "péngyou",
+    "example": "阿米娜是我的朋友。",
+    "exampleReading": "Āmǐnà shì wǒ de péngyou."
+  },
+  {
+    "id": "arrive",
+    "word": "到",
+    "reading": "dào",
+    "example": "火车九点到。",
+    "exampleReading": "Huǒchē jiǔ diǎn dào."
+  },
+  {
+    "id": "happy",
+    "word": "高兴",
+    "reading": "gāoxìng",
+    "example": "我今天很高兴。",
+    "exampleReading": "Wǒ jīntiān hěn gāoxìng."
+  },
+  {
+    "id": "person",
+    "word": "人",
+    "reading": "rén",
+    "example": "有一个人在等。",
+    "exampleReading": "Yǒu yí gè rén zài děng."
+  },
+  {
+    "id": "country",
+    "word": "国家",
+    "reading": "guójiā",
+    "example": "我的国家很美。",
+    "exampleReading": "Wǒ de guójiā hěn měi."
+  },
+  {
+    "id": "city",
+    "word": "城市",
+    "reading": "chéngshì",
+    "example": "内罗毕是个大城市。",
+    "exampleReading": "Nèiluóbì shì gè dà chéngshì."
+  },
+  {
+    "id": "home",
+    "word": "家",
+    "reading": "jiā",
+    "example": "我在家。",
+    "exampleReading": "Wǒ zài jiā."
+  },
+  {
+    "id": "but",
+    "word": "但是",
+    "reading": "dànshì",
+    "example": "很小，但是很好。",
+    "exampleReading": "Hěn xiǎo, dànshì hěn hǎo."
+  },
+  {
+    "id": "sometimes",
+    "word": "有时候",
+    "reading": "yǒu shíhou",
+    "example": "我有时候走路去上班。",
+    "exampleReading": "Wǒ yǒu shíhou zǒulù qù shàngbān."
+  },
+  {
+    "id": "work",
+    "word": "工作",
+    "reading": "gōngzuò",
+    "example": "我有很多工作。",
+    "exampleReading": "Wǒ yǒu hěn duō gōngzuò."
+  },
+  {
+    "id": "driver",
+    "word": "司机",
+    "reading": "sījī",
+    "example": "司机在等。",
+    "exampleReading": "Sījī zài děng."
+  },
+  {
+    "id": "student",
+    "word": "学生",
+    "reading": "xuésheng",
+    "example": "学生在看书。",
+    "exampleReading": "Xuésheng zài kànshū."
+  },
+  {
+    "id": "teacher",
+    "word": "老师",
+    "reading": "lǎoshī",
+    "example": "我的老师说得很慢。",
+    "exampleReading": "Wǒ de lǎoshī shuō de hěn màn."
+  },
+  {
+    "id": "office",
+    "word": "办公室",
+    "reading": "bàngōngshì",
+    "example": "办公室九点开门。",
+    "exampleReading": "Bàngōngshì jiǔ diǎn kāi mén."
+  },
+  {
+    "id": "many",
+    "word": "很多",
+    "reading": "hěn duō",
+    "example": "很多人住在这里。",
+    "exampleReading": "Hěn duō rén zhù zài zhèlǐ."
+  },
+  {
+    "id": "family",
+    "word": "家庭",
+    "reading": "jiātíng",
+    "example": "我的家庭很大。",
+    "exampleReading": "Wǒ de jiātíng hěn dà."
+  },
+  {
+    "id": "brother",
+    "word": "哥哥",
+    "reading": "gēge",
+    "example": "我哥哥是老师。",
+    "exampleReading": "Wǒ gēge shì lǎoshī."
+  },
+  {
+    "id": "sister",
+    "word": "妹妹",
+    "reading": "mèimei",
+    "example": "我妹妹是学生。",
+    "exampleReading": "Wǒ mèimei shì xuésheng."
+  },
+  {
+    "id": "child",
+    "word": "孩子",
+    "reading": "háizi",
+    "example": "孩子很高兴。",
+    "exampleReading": "Háizi hěn gāoxìng."
+  },
+  {
+    "id": "married",
+    "word": "结婚",
+    "reading": "jiéhūn",
+    "example": "他们结婚了。",
+    "exampleReading": "Tāmen jiéhūn le."
+  },
+  {
+    "id": "not-yet",
+    "word": "还没有",
+    "reading": "hái méiyǒu",
+    "example": "你吃了吗？还没有。",
+    "exampleReading": "Nǐ chī le ma? Hái méiyǒu."
+  },
+  {
+    "id": "like",
+    "word": "喜欢",
+    "reading": "xǐhuan",
+    "example": "我喜欢这个城市。",
+    "exampleReading": "Wǒ xǐhuan zhège chéngshì."
+  },
+  {
+    "id": "cook",
+    "word": "做饭",
+    "reading": "zuòfàn",
+    "example": "我每天晚上做饭。",
+    "exampleReading": "Wǒ měi tiān wǎnshang zuòfàn."
+  },
+  {
+    "id": "walk",
+    "word": "散步",
+    "reading": "sànbù",
+    "example": "我们早上散步。",
+    "exampleReading": "Wǒmen zǎoshang sànbù."
+  },
+  {
+    "id": "music",
+    "word": "音乐",
+    "reading": "yīnyuè",
+    "example": "这音乐很好听。",
+    "exampleReading": "Zhè yīnyuè hěn hǎotīng."
+  },
+  {
+    "id": "together",
+    "word": "一起",
+    "reading": "yìqǐ",
+    "example": "我们一起学习。",
+    "exampleReading": "Wǒmen yìqǐ xuéxí."
+  },
+  {
+    "id": "read",
+    "word": "看书",
+    "reading": "kànshū",
+    "example": "我晚上看书。",
+    "exampleReading": "Wǒ wǎnshang kànshū."
   }
 ]

@@ -29,6 +29,22 @@ import leftAndRightEn from './lessons/left-and-right/en.json';
 import leftAndRight from './lessons/left-and-right/lesson.json';
 import leftAndRightSw from './lessons/left-and-right/sw.json';
 import leftAndRightZh from './lessons/left-and-right/zh.json';
+import myCountryEn from './lessons/my-country/en.json';
+import myCountry from './lessons/my-country/lesson.json';
+import myCountrySw from './lessons/my-country/sw.json';
+import myCountryZh from './lessons/my-country/zh.json';
+import myFamilyEn from './lessons/my-family/en.json';
+import myFamily from './lessons/my-family/lesson.json';
+import myFamilySw from './lessons/my-family/sw.json';
+import myFamilyZh from './lessons/my-family/zh.json';
+import myWorkEn from './lessons/my-work/en.json';
+import myWork from './lessons/my-work/lesson.json';
+import myWorkSw from './lessons/my-work/sw.json';
+import myWorkZh from './lessons/my-work/zh.json';
+import niceToMeetYouEn from './lessons/nice-to-meet-you/en.json';
+import niceToMeetYou from './lessons/nice-to-meet-you/lesson.json';
+import niceToMeetYouSw from './lessons/nice-to-meet-you/sw.json';
+import niceToMeetYouZh from './lessons/nice-to-meet-you/zh.json';
 import notUnderstandingEn from './lessons/not-understanding/en.json';
 import notUnderstanding from './lessons/not-understanding/lesson.json';
 import notUnderstandingSw from './lessons/not-understanding/sw.json';
@@ -81,6 +97,10 @@ import whatIDontEatEn from './lessons/what-i-dont-eat/en.json';
 import whatIDontEat from './lessons/what-i-dont-eat/lesson.json';
 import whatIDontEatSw from './lessons/what-i-dont-eat/sw.json';
 import whatIDontEatZh from './lessons/what-i-dont-eat/zh.json';
+import whatILikeEn from './lessons/what-i-like/en.json';
+import whatILike from './lessons/what-i-like/lesson.json';
+import whatILikeSw from './lessons/what-i-like/sw.json';
+import whatILikeZh from './lessons/what-i-like/zh.json';
 import whereIsItEn from './lessons/where-is-it/en.json';
 import whereIsIt from './lessons/where-is-it/lesson.json';
 import whereIsItSw from './lessons/where-is-it/sw.json';
@@ -176,6 +196,26 @@ export const french: Course = {
     {
       lesson: theBill as Lesson,
       explanations: { en: theBillEn, sw: theBillSw, zh: theBillZh },
+    },
+    {
+      lesson: niceToMeetYou as Lesson,
+      explanations: { en: niceToMeetYouEn, sw: niceToMeetYouSw, zh: niceToMeetYouZh },
+    },
+    {
+      lesson: myCountry as Lesson,
+      explanations: { en: myCountryEn, sw: myCountrySw, zh: myCountryZh },
+    },
+    {
+      lesson: myWork as Lesson,
+      explanations: { en: myWorkEn, sw: myWorkSw, zh: myWorkZh },
+    },
+    {
+      lesson: myFamily as Lesson,
+      explanations: { en: myFamilyEn, sw: myFamilySw, zh: myFamilyZh },
+    },
+    {
+      lesson: whatILike as Lesson,
+      explanations: { en: whatILikeEn, sw: whatILikeSw, zh: whatILikeZh },
     },
   ],
 };

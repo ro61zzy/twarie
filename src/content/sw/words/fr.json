@@ -450,5 +450,117 @@
   "jana": {
     "meaning": "hier",
     "translation": "Je suis arrivé hier."
+  },
+  "kwanza": {
+    "meaning": "premier",
+    "translation": "C'est mon premier jour."
+  },
+  "rafiki": {
+    "meaning": "ami",
+    "translation": "Amina est mon amie."
+  },
+  "kufika": {
+    "meaning": "arriver",
+    "translation": "Le train arrive à neuf heures."
+  },
+  "furaha": {
+    "meaning": "joie",
+    "translation": "Je suis très content aujourd'hui."
+  },
+  "mtu": {
+    "meaning": "personne",
+    "translation": "Une personne attend."
+  },
+  "nchi": {
+    "meaning": "pays",
+    "translation": "Mon pays est beau."
+  },
+  "jiji": {
+    "meaning": "ville",
+    "translation": "Nairobi est une grande ville."
+  },
+  "nyumbani": {
+    "meaning": "maison",
+    "translation": "Je suis à la maison."
+  },
+  "lakini": {
+    "meaning": "mais",
+    "translation": "C'est petit, mais c'est bien."
+  },
+  "wakati-mwingine": {
+    "meaning": "parfois",
+    "translation": "Parfois, je vais au travail à pied."
+  },
+  "kazi": {
+    "meaning": "travail",
+    "translation": "J'ai beaucoup de travail."
+  },
+  "dereva": {
+    "meaning": "chauffeur",
+    "translation": "Le chauffeur attend."
+  },
+  "mwanafunzi": {
+    "meaning": "étudiant",
+    "translation": "L'étudiant lit."
+  },
+  "mwalimu": {
+    "meaning": "professeur",
+    "translation": "Mon professeur parle lentement."
+  },
+  "ofisi": {
+    "meaning": "bureau",
+    "translation": "Le bureau ouvre à neuf heures."
+  },
+  "wengi": {
+    "meaning": "beaucoup",
+    "translation": "Beaucoup de gens habitent ici."
+  },
+  "familia": {
+    "meaning": "famille",
+    "translation": "Ma famille est grande."
+  },
+  "kaka": {
+    "meaning": "frère",
+    "translation": "Mon grand frère est professeur."
+  },
+  "dada": {
+    "meaning": "sœur",
+    "translation": "Ma petite sœur est étudiante."
+  },
+  "mtoto": {
+    "meaning": "enfant",
+    "translation": "L'enfant est content."
+  },
+  "kuoana": {
+    "meaning": "se marier",
+    "translation": "Ils sont mariés."
+  },
+  "bado": {
+    "meaning": "pas encore",
+    "translation": "Vous avez mangé ? Pas encore."
+  },
+  "kupenda": {
+    "meaning": "aimer",
+    "translation": "J'aime cette ville."
+  },
+  "kupika": {
+    "meaning": "cuisiner",
+    "translation": "Je cuisine tous les soirs."
+  },
+  "kutembea": {
+    "meaning": "marcher",
+    "translation": "Nous marchons le matin."
+  },
+  "muziki": {
+    "meaning": "musique",
+    "translation": "Cette musique est belle."
+  },
+  "pamoja": {
+    "meaning": "ensemble",
+    "translation": "Nous apprenons ensemble."
+  },
+  "kusoma": {
+    "meaning": "lire",
+    "translation": "Je lis le soir."
   }
 }

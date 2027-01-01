@@ -1,0 +1,47 @@
+{
+  "id": "what-i-like",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "Unapenda kufanya nini?" },
+    { "id": "2", "speaker": "Mei", "text": "Ninapenda kupika na kutembea." },
+    { "id": "3", "speaker": "Amina", "text": "Unapenda mpira wa miguu?" },
+    { "id": "4", "speaker": "Mei", "text": "Si sana. Ninapenda muziki zaidi." },
+    { "id": "5", "speaker": "Amina", "text": "Mimi pia! Tupike pamoja Jumamosi?" },
+    { "id": "6", "speaker": "Mei", "text": "Kwa furaha!" }
+  ],
+  "phrases": [
+    { "id": "i1", "text": "Unapenda kufanya nini?" },
+    { "id": "i2", "text": "Ninapenda kupika na kutembea." },
+    { "id": "not-really", "text": "Si sana." },
+    { "id": "prefer", "text": "Ninapenda muziki zaidi." },
+    { "id": "me-too", "text": "Mimi pia!" },
+    { "id": "i6", "text": "Kwa furaha!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ninapenda kupika." },
+    { "id": "2", "text": "Ninapenda kusoma." },
+    { "id": "3", "text": "Ninapenda kuimba." },
+    { "id": "4", "text": "Sipendi kukimbia." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "me-too", "options": ["not-really", "me-too", "i6"] },
+    { "id": "2", "type": "listen", "phrase": "prefer", "options": ["prefer", "i2", "i1"] },
+    { "id": "3", "type": "order", "words": ["Ninapenda", "kupika", "na", "kutembea."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Ninapenda ___ na kutembea.",
+      "answer": "kupika",
+      "options": ["muziki", "zaidi", "kupika"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Ninapenda ___ zaidi.",
+      "answer": "muziki",
+      "options": ["furaha", "kupika na", "muziki"]
+    },
+    { "id": "6", "type": "say", "phrase": "i2" }
+  ],
+  "words": ["kupenda", "kupika", "kutembea", "muziki", "pamoja", "kusoma"]
+}

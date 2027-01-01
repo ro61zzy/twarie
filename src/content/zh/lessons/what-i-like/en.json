@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "What I like",
+  "setting": "Tea is finished, but the conversation is not. This is how a friendship begins.",
+  "scene": {
+    "1": "What do you like doing?",
+    "2": "I like cooking and walking.",
+    "3": "Do you like football?",
+    "4": "Not really. I prefer music.",
+    "5": "Me too! Shall we cook together on Saturday?",
+    "6": "With pleasure!"
+  },
+  "phrases": {
+    "i1": { "meaning": "What do you like doing?" },
+    "i2": { "meaning": "I like cooking and walking." },
+    "not-really": { "meaning": "Not really.", "note": "Word for word, \"not too like\". It is a polite no." },
+    "prefer": { "meaning": "I prefer music." },
+    "me-too": { "meaning": "Me too!" },
+    "i6": { "meaning": "With pleasure!" }
+  },
+  "pattern": {
+    "title": "Xǐhuan + anything",
+    "explanation": "After \"xǐhuan\", put a verb or a thing, with no change: \"xǐhuan zuòfàn\", \"xǐhuan yīnyuè\". For the negative, add \"bù\" in front.",
+    "examples": { "1": "I like cooking.", "2": "I like reading.", "3": "I like singing.", "4": "I don't like running." }
+  },
+  "practice": {
+    "3": "I like cooking and walking.",
+    "4": "I like cooking and walking.",
+    "5": "I prefer music."
+  },
+  "mission": "Say two things you like doing and one you don't. Then invite someone, even just in your head, to do one of them together."
+}

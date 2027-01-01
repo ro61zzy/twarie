@@ -1,0 +1,59 @@
+{
+  "id": "nice-to-meet-you",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "你好，我是阿米娜。你呢？", "reading": "Nǐ hǎo, wǒ shì Āmǐnà. Nǐ ne?" },
+    { "id": "2", "speaker": "Mei", "text": "我叫梅。很高兴认识你。", "reading": "Wǒ jiào Méi. Hěn gāoxìng rènshi nǐ." },
+    { "id": "3", "speaker": "Amina", "text": "你第一次来这里吗？", "reading": "Nǐ dì yī cì lái zhèlǐ ma?" },
+    { "id": "4", "speaker": "Mei", "text": "对，我上个星期到的。", "reading": "Duì, wǒ shàng gè xīngqī dào de." },
+    { "id": "5", "speaker": "Amina", "text": "欢迎来到内罗毕！", "reading": "Huānyíng láidào Nèiluóbì!" },
+    { "id": "6", "speaker": "Mei", "text": "谢谢，这里的人很热情。", "reading": "Xièxie, zhèlǐ de rén hěn rèqíng." }
+  ],
+  "phrases": [
+    { "id": "nice-to-meet", "text": "很高兴认识你。", "reading": "Hěn gāoxìng rènshi nǐ." },
+    { "id": "and-you", "text": "你呢？", "reading": "Nǐ ne?" },
+    { "id": "m3", "text": "你第一次来这里吗？", "reading": "Nǐ dì yī cì lái zhèlǐ ma?" },
+    { "id": "arrived", "text": "我上个星期到的。", "reading": "Wǒ shàng gè xīngqī dào de." },
+    { "id": "m5", "text": "欢迎来到内罗毕！", "reading": "Huānyíng láidào Nèiluóbì!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我叫梅。", "reading": "Wǒ jiào Méi." },
+    { "id": "2", "text": "你叫阿米娜。", "reading": "Nǐ jiào Āmǐnà." },
+    { "id": "3", "text": "她叫恩杰里。", "reading": "Tā jiào Ēnjiélǐ." },
+    { "id": "4", "text": "他叫朱马。", "reading": "Tā jiào Zhūmǎ." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "nice-to-meet", "options": ["m5", "nice-to-meet", "and-you"] },
+    { "id": "2", "type": "listen", "phrase": "arrived", "options": ["arrived", "m3", "m5"] },
+    { "id": "3", "type": "order", "words": ["你", "第一次", "来", "这里", "吗？"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "你___来这里吗？",
+      "reading": "Nǐ ___ lái zhèlǐ ma?",
+      "answer": "第一次",
+      "options": ["很高兴", "第一次", "上个星期"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "我上个___到的。",
+      "reading": "Wǒ shàng gè ___ dào de.",
+      "answer": "星期",
+      "options": ["第一次", "星期", "高兴"]
+    },
+    { "id": "6", "type": "say", "phrase": "nice-to-meet" }
+  ],
+  "readings": {
+    "你": "nǐ",
+    "第一次": "dì yī cì",
+    "来": "lái",
+    "这里": "zhèlǐ",
+    "吗？": "ma?",
+    "上个星期": "shàng gè xīngqī",
+    "很高兴": "hěn gāoxìng",
+    "星期": "xīngqī",
+    "高兴": "gāoxìng"
+  },
+  "words": ["first", "friend", "arrive", "happy", "person"]
+}

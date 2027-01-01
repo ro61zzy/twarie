@@ -1,0 +1,60 @@
+{
+  "id": "what-i-like",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "你喜欢做什么？", "reading": "Nǐ xǐhuan zuò shénme?" },
+    { "id": "2", "speaker": "Mei", "text": "我喜欢做饭和散步。", "reading": "Wǒ xǐhuan zuòfàn hé sànbù." },
+    { "id": "3", "speaker": "Amina", "text": "你喜欢足球吗？", "reading": "Nǐ xǐhuan zúqiú ma?" },
+    { "id": "4", "speaker": "Mei", "text": "不太喜欢。我更喜欢音乐。", "reading": "Bú tài xǐhuan. Wǒ gèng xǐhuan yīnyuè." },
+    { "id": "5", "speaker": "Amina", "text": "我也是！星期六一起做饭吧？", "reading": "Wǒ yě shì! Xīngqīliù yìqǐ zuòfàn ba?" },
+    { "id": "6", "speaker": "Mei", "text": "好啊，很乐意！", "reading": "Hǎo a, hěn lèyì!" }
+  ],
+  "phrases": [
+    { "id": "i1", "text": "你喜欢做什么？", "reading": "Nǐ xǐhuan zuò shénme?" },
+    { "id": "i2", "text": "我喜欢做饭和散步。", "reading": "Wǒ xǐhuan zuòfàn hé sànbù." },
+    { "id": "not-really", "text": "不太喜欢。", "reading": "Bú tài xǐhuan." },
+    { "id": "prefer", "text": "我更喜欢音乐。", "reading": "Wǒ gèng xǐhuan yīnyuè." },
+    { "id": "me-too", "text": "我也是！", "reading": "Wǒ yě shì!" },
+    { "id": "i6", "text": "好啊，很乐意！", "reading": "Hǎo a, hěn lèyì!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我喜欢做饭。", "reading": "Wǒ xǐhuan zuòfàn." },
+    { "id": "2", "text": "我喜欢看书。", "reading": "Wǒ xǐhuan kànshū." },
+    { "id": "3", "text": "我喜欢唱歌。", "reading": "Wǒ xǐhuan chànggē." },
+    { "id": "4", "text": "我不喜欢跑步。", "reading": "Wǒ bù xǐhuan pǎobù." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "me-too", "options": ["not-really", "me-too", "i6"] },
+    { "id": "2", "type": "listen", "phrase": "prefer", "options": ["prefer", "i2", "i1"] },
+    { "id": "3", "type": "order", "words": ["我", "喜欢", "做饭", "和", "散步。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "我喜欢___和散步。",
+      "reading": "Wǒ xǐhuan ___ hé sànbù.",
+      "answer": "做饭",
+      "options": ["什么", "更", "做饭"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "我___喜欢音乐。",
+      "reading": "Wǒ ___ xǐhuan yīnyuè.",
+      "answer": "更",
+      "options": ["更", "也", "吗"]
+    },
+    { "id": "6", "type": "say", "phrase": "i2" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "喜欢": "xǐhuan",
+    "做饭": "zuòfàn",
+    "和": "hé",
+    "散步。": "sànbù.",
+    "什么": "shénme",
+    "更": "gèng",
+    "也": "yě",
+    "吗": "ma"
+  },
+  "words": ["like", "cook", "walk", "music", "together", "read"]
+}

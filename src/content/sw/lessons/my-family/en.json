@@ -1,0 +1,40 @@
+{
+  "draft": true,
+  "title": "My family",
+  "setting": "Amina and Mei have tea together a few days later. Now that they know each other, they talk about family.",
+  "scene": {
+    "1": "Do you have brothers or sisters?",
+    "2": "I have a brother and a sister.",
+    "3": "Are you married?",
+    "4": "Not yet. And you?",
+    "5": "Yes, and I have two children.",
+    "6": "What are their names?"
+  },
+  "phrases": {
+    "g1": { "meaning": "Do you have brothers or sisters?" },
+    "g2": { "meaning": "I have a brother and a sister." },
+    "g3": {
+      "meaning": "Are you married?",
+      "note": "\"Umeolewa?\" is for a woman. Ask a man \"umeoa?\". People may ask early, out of friendliness."
+    },
+    "not-yet": { "meaning": "Not yet.", "note": "\"Bado\" is kinder than \"no\". It works for everything: have you eaten? Bado." },
+    "two-children": { "meaning": "I have two children." },
+    "g6": { "meaning": "What are their names?" }
+  },
+  "pattern": {
+    "title": "Nina and sina",
+    "explanation": "\"Nina\" is I have, \"sina\" is I don't have. Only the front changes. Remember: \"-wili\" takes \"wa-\" for people, so two children is \"watoto wawili\".",
+    "examples": {
+      "1": "I have a sister.",
+      "2": "I have two children.",
+      "3": "I don't have a sister.",
+      "4": "I don't have children."
+    }
+  },
+  "practice": {
+    "3": "I have two children.",
+    "4": "Do you have brothers or sisters?",
+    "5": "I have two children."
+  },
+  "mission": "Look at a family photo and say who each person is. One short sentence each is enough."
+}

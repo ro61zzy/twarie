@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "D'où je viens",
+  "setting": "La fête continue. Amina veut en savoir plus sur la vie de Mei avant Nairobi.",
+  "scene": {
+    "1": "Vous venez de quel pays ?",
+    "2": "Je viens de Chine.",
+    "3": "De quelle ville ?",
+    "4": "Canton. C'est une très grande ville.",
+    "5": "Votre pays vous manque ?",
+    "6": "Parfois. Mais je me plais ici."
+  },
+  "phrases": {
+    "c1": { "meaning": "Vous venez de quel pays ?", "note": "Mot à mot : « vous êtes personne de quel pays ? »" },
+    "c2": { "meaning": "Je viens de Chine." },
+    "c3": { "meaning": "De quelle ville ?" },
+    "c5": { "meaning": "Votre pays vous manque ?" },
+    "i-like-it-here": { "meaning": "Je me plais ici." }
+  },
+  "pattern": {
+    "title": "Pays + rén",
+    "explanation": "Ajoutez « rén » (personne) au pays et vous avez la nationalité : « Kěnníyà rén », Kényan. Littéralement : « je suis personne Kenya ».",
+    "examples": { "1": "Je viens du Kenya.", "2": "Je viens de Chine.", "3": "Je viens du Cameroun.", "4": "Je viens de France." }
+  },
+  "practice": {
+    "3": "Parfois. Mais je me plais ici.",
+    "4": "Vous venez de quel pays ?",
+    "5": "Votre pays vous manque ?"
+  },
+  "mission": "Parlez de votre ville à un nouvel ami imaginaire en trois phrases courtes. Simple suffit : elle est grande, elle est petite, je l'aime."
+}

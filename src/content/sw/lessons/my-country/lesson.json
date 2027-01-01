@@ -1,0 +1,46 @@
+{
+  "id": "my-country",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "Unatoka nchi gani?" },
+    { "id": "2", "speaker": "Mei", "text": "Ninatoka Uchina." },
+    { "id": "3", "speaker": "Amina", "text": "Jiji gani?" },
+    { "id": "4", "speaker": "Mei", "text": "Guangzhou. Ni jiji kubwa sana." },
+    { "id": "5", "speaker": "Amina", "text": "Umekumbuka nyumbani?" },
+    { "id": "6", "speaker": "Mei", "text": "Wakati mwingine. Lakini ninapenda hapa." }
+  ],
+  "phrases": [
+    { "id": "c1", "text": "Unatoka nchi gani?" },
+    { "id": "c2", "text": "Ninatoka Uchina." },
+    { "id": "c3", "text": "Jiji gani?" },
+    { "id": "c5", "text": "Umekumbuka nyumbani?" },
+    { "id": "i-like-it-here", "text": "Ninapenda hapa." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ninatoka Kenya." },
+    { "id": "2", "text": "Ninatoka Uchina." },
+    { "id": "3", "text": "Ninatoka Kamerun." },
+    { "id": "4", "text": "Ninatoka Ufaransa." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "c1", "options": ["c1", "c3", "c5"] },
+    { "id": "2", "type": "listen", "phrase": "i-like-it-here", "options": ["c2", "i-like-it-here", "c5"] },
+    { "id": "3", "type": "order", "words": ["Wakati", "mwingine.", "Lakini", "ninapenda", "hapa."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Unatoka ___ gani?",
+      "answer": "nchi",
+      "options": ["nchi", "nyumbani", "hapa"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Umekumbuka ___?",
+      "answer": "nyumbani",
+      "options": ["gani", "nyumbani", "lakini"]
+    },
+    { "id": "6", "type": "say", "phrase": "c2" }
+  ],
+  "words": ["nchi", "jiji", "nyumbani", "lakini", "wakati-mwingine"]
+}

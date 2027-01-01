@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nice to meet you",
+  "setting": "A neighbour is having a party. Mei knows nobody there, until Amina says hello.",
+  "scene": {
+    "1": "Hello, I'm Amina. And you?",
+    "2": "I'm Mei. Nice to meet you.",
+    "3": "Is this your first time here?",
+    "4": "Yes, I arrived last week.",
+    "5": "Welcome to Nairobi!",
+    "6": "Thank you, people are very kind here."
+  },
+  "phrases": {
+    "nice-to-meet": { "meaning": "Nice to meet you." },
+    "and-you": {
+      "meaning": "And you?",
+      "note": "\"Ne\" throws the question back. You can use it with anything: \"píngguǒ ne?\", and the apple?"
+    },
+    "m3": { "meaning": "Is this your first time here?" },
+    "arrived": { "meaning": "I arrived last week." },
+    "m5": { "meaning": "Welcome to Nairobi!" }
+  },
+  "pattern": {
+    "title": "Jiào never changes",
+    "explanation": "\"Jiào\" is to be called, and it stays the same for everyone. He and she sound the same too, \"tā\". Only the characters differ: 他 and 她.",
+    "examples": { "1": "I'm Mei.", "2": "You're Amina.", "3": "She's Njeri.", "4": "He's Juma." }
+  },
+  "practice": {
+    "3": "Is this your first time here?",
+    "4": "Is this your first time here?",
+    "5": "I arrived last week."
+  },
+  "mission": "Stand in front of a mirror and introduce yourself: hello, your name, nice to meet you. Smile, it changes your voice."
+}

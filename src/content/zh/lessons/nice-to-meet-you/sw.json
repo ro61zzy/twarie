@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nimefurahi kukufahamu",
+  "setting": "Jirani ana sherehe. Mei hamjui mtu yeyote, hadi Amina anapomsalimia.",
+  "scene": {
+    "1": "Habari, mimi ni Amina. Na wewe?",
+    "2": "Ninaitwa Mei. Nimefurahi kukufahamu.",
+    "3": "Ni mara yako ya kwanza hapa?",
+    "4": "Ndiyo, nilifika wiki iliyopita.",
+    "5": "Karibu Nairobi!",
+    "6": "Asante, watu wa hapa ni wakarimu sana."
+  },
+  "phrases": {
+    "nice-to-meet": { "meaning": "Nimefurahi kukufahamu." },
+    "and-you": {
+      "meaning": "Na wewe?",
+      "note": "\"Ne\" hurudisha swali. Unaweza kuitumia na chochote: \"píngguǒ ne?\", na tofaa je?"
+    },
+    "m3": { "meaning": "Ni mara yako ya kwanza hapa?" },
+    "arrived": { "meaning": "Nilifika wiki iliyopita." },
+    "m5": { "meaning": "Karibu Nairobi!" }
+  },
+  "pattern": {
+    "title": "Jiào haibadiliki",
+    "explanation": "\"Jiào\" ni kuitwa, na haibadiliki kwa mtu yeyote. \"Tā\" ni yeye, kama Kiswahili. Maandishi tu hutofautiana: 他 na 她.",
+    "examples": { "1": "Ninaitwa Mei.", "2": "Unaitwa Amina.", "3": "Anaitwa Njeri.", "4": "Anaitwa Juma." }
+  },
+  "practice": {
+    "3": "Ni mara yako ya kwanza hapa?",
+    "4": "Ni mara yako ya kwanza hapa?",
+    "5": "Nilifika wiki iliyopita."
+  },
+  "mission": "Simama mbele ya kioo na ujitambulishe: salamu, jina lako, nimefurahi kukufahamu. Tabasamu, hubadilisha sauti yako."
+}

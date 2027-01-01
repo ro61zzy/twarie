@@ -450,5 +450,117 @@
   "jana": {
     "meaning": "yesterday",
     "translation": "I arrived yesterday."
+  },
+  "kwanza": {
+    "meaning": "first",
+    "translation": "This is my first day."
+  },
+  "rafiki": {
+    "meaning": "friend",
+    "translation": "Amina is my friend."
+  },
+  "kufika": {
+    "meaning": "arrive",
+    "translation": "The train arrives at nine."
+  },
+  "furaha": {
+    "meaning": "happiness, joy",
+    "translation": "I am very happy today."
+  },
+  "mtu": {
+    "meaning": "person",
+    "translation": "One person is waiting."
+  },
+  "nchi": {
+    "meaning": "country",
+    "translation": "My country is beautiful."
+  },
+  "jiji": {
+    "meaning": "city",
+    "translation": "Nairobi is a big city."
+  },
+  "nyumbani": {
+    "meaning": "home",
+    "translation": "I am at home."
+  },
+  "lakini": {
+    "meaning": "but",
+    "translation": "It's small, but it's good."
+  },
+  "wakati-mwingine": {
+    "meaning": "sometimes",
+    "translation": "Sometimes I walk to work."
+  },
+  "kazi": {
+    "meaning": "work",
+    "translation": "I have a lot of work."
+  },
+  "dereva": {
+    "meaning": "driver",
+    "translation": "The driver is waiting."
+  },
+  "mwanafunzi": {
+    "meaning": "student",
+    "translation": "The student is reading."
+  },
+  "mwalimu": {
+    "meaning": "teacher",
+    "translation": "My teacher speaks slowly."
+  },
+  "ofisi": {
+    "meaning": "office",
+    "translation": "The office opens at nine."
+  },
+  "wengi": {
+    "meaning": "many",
+    "translation": "Many people live here."
+  },
+  "familia": {
+    "meaning": "family",
+    "translation": "My family is big."
+  },
+  "kaka": {
+    "meaning": "brother",
+    "translation": "My older brother is a teacher."
+  },
+  "dada": {
+    "meaning": "sister",
+    "translation": "My younger sister is a student."
+  },
+  "mtoto": {
+    "meaning": "child",
+    "translation": "The child is happy."
+  },
+  "kuoana": {
+    "meaning": "to marry each other",
+    "translation": "They are married."
+  },
+  "bado": {
+    "meaning": "not yet",
+    "translation": "Have you eaten? Not yet."
+  },
+  "kupenda": {
+    "meaning": "like",
+    "translation": "I like this city."
+  },
+  "kupika": {
+    "meaning": "cook",
+    "translation": "I cook every evening."
+  },
+  "kutembea": {
+    "meaning": "walk",
+    "translation": "We walk in the morning."
+  },
+  "muziki": {
+    "meaning": "music",
+    "translation": "This music is beautiful."
+  },
+  "pamoja": {
+    "meaning": "together",
+    "translation": "We are learning together."
+  },
+  "kusoma": {
+    "meaning": "read",
+    "translation": "I read in the evening."
   }
 }

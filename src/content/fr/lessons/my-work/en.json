@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "What I do",
+  "setting": "Luc joins the conversation. Like most new people you meet, Luc asks about work.",
+  "scene": {
+    "1": "What do you do?",
+    "2": "I'm an engineer.",
+    "3": "Where do you work?",
+    "4": "In an office in town. And you?",
+    "5": "I'm a driver.",
+    "6": "Do you like your job?",
+    "7": "Yes, I meet many people."
+  },
+  "phrases": {
+    "j1": { "meaning": "What do you do?" },
+    "j2": {
+      "meaning": "I'm an engineer.",
+      "note": "A man says \"ingénieur\". Some jobs change for women, like \"étudiant\" and \"étudiante\"."
+    },
+    "j3": { "meaning": "Where do you work?" },
+    "j5": { "meaning": "I'm a driver." },
+    "j6": { "meaning": "Do you like your job?" }
+  },
+  "pattern": {
+    "title": "No \"a\" for jobs",
+    "explanation": "French drops the word for \"a\": \"je suis chauffeur\", I am driver. Some jobs have a feminine form: \"étudiant\", \"étudiante\", and there the \"t\" is heard.",
+    "examples": { "1": "I'm an engineer.", "2": "I'm a driver.", "3": "I'm a student.", "4": "I'm a teacher." }
+  },
+  "practice": {
+    "3": "Do you like your job?",
+    "4": "I'm an engineer.",
+    "5": "Do you like your job?"
+  },
+  "mission": "Find the word for your own work or studies and say it in a full sentence. Then say where you do it."
+}

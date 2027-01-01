@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Nimefurahi kukufahamu",
+  "setting": "Jirani ana sherehe. Mei hamjui mtu yeyote, hadi Amina anapomsalimia.",
+  "scene": {
+    "1": "Habari, mimi ni Amina. Na wewe?",
+    "2": "Ninaitwa Mei. Nimefurahi kukufahamu.",
+    "3": "Ni mara yako ya kwanza hapa?",
+    "4": "Ndiyo, nilifika wiki iliyopita.",
+    "5": "Karibu Nairobi!",
+    "6": "Asante, watu wa hapa ni wakarimu sana."
+  },
+  "phrases": {
+    "nice-to-meet": { "meaning": "Nimefurahi kukufahamu.", "note": "Jibu: \"Nice to meet you too.\"" },
+    "and-you": { "meaning": "Na wewe?" },
+    "m3": { "meaning": "Ni mara yako ya kwanza hapa?" },
+    "arrived": { "meaning": "Nilifika wiki iliyopita." },
+    "m5": { "meaning": "Karibu Nairobi!" }
+  },
+  "pattern": {
+    "title": "I'm, you're, he's, she's",
+    "explanation": "Kiswahili hutumia \"a-\" kwa kila mtu. Kiingereza hutenganisha: \"he\" kwa mwanamume, \"she\" kwa mwanamke. Kama hujui, sema \"they\".",
+    "examples": { "1": "Ninaitwa Mei.", "2": "Unaitwa Amina.", "3": "Anaitwa Njeri.", "4": "Anaitwa Juma." }
+  },
+  "practice": {
+    "3": "Ni mara yako ya kwanza hapa?",
+    "4": "Ni mara yako ya kwanza hapa?",
+    "5": "Nilifika wiki iliyopita."
+  },
+  "mission": "Simama mbele ya kioo na ujitambulishe: salamu, jina lako, nimefurahi kukufahamu. Tabasamu, hubadilisha sauti yako."
+}

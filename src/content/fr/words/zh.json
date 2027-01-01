@@ -290,5 +290,113 @@
   "difficile": {
     "meaning": "难",
     "translation": "生活很难。"
+  },
+  "tu": {
+    "meaning": "你",
+    "translation": "你不明白。"
+  },
+  "il": {
+    "meaning": "他",
+    "translation": "他很高。"
+  },
+  "elle": {
+    "meaning": "她",
+    "translation": "她喜欢咖啡。"
+  },
+  "nous": {
+    "meaning": "我们",
+    "translation": "你和我们一起吗？"
+  },
+  "etre": {
+    "meaning": "是",
+    "translation": "你是我的朋友。"
+  },
+  "ils-elles": {
+    "meaning": "他们，她们",
+    "translation": "他们有面包。"
+  },
+  "qui": {
+    "meaning": "谁",
+    "translation": "这是给谁的？"
+  },
+  "un-homme": {
+    "meaning": "男人",
+    "translation": "我是男人。"
+  },
+  "une-femme": {
+    "meaning": "女人",
+    "translation": "我是女人。"
+  },
+  "un-enfant": {
+    "meaning": "孩子",
+    "translation": "我有一个孩子。"
+  },
+  "un-ami": {
+    "meaning": "朋友",
+    "translation": "这是我的朋友。"
+  },
+  "une-famille": {
+    "meaning": "家庭",
+    "translation": "我有家庭。"
+  },
+  "pourquoi": {
+    "meaning": "为什么",
+    "translation": "你为什么在这里？"
+  },
+  "une-maison": {
+    "meaning": "房子",
+    "translation": "我看见一座房子。"
+  },
+  "une-porte": {
+    "meaning": "门",
+    "translation": "我关门吗？"
+  },
+  "voir": {
+    "meaning": "看见，见",
+    "translation": "我想见你。"
+  },
+  "sur": {
+    "meaning": "在……上面",
+    "translation": "我指望你了。"
+  },
+  "une-mere": {
+    "meaning": "母亲",
+    "translation": "这是我的母亲。"
+  },
+  "un-pere": {
+    "meaning": "父亲",
+    "translation": "你父亲在哪里？"
+  },
+  "une-soeur": {
+    "meaning": "姐妹",
+    "translation": "我有一个姐妹。"
+  },
+  "un-frere": {
+    "meaning": "兄弟",
+    "translation": "我有一个兄弟。"
+  },
+  "une-nuit": {
+    "meaning": "夜晚",
+    "translation": "大家晚安！"
+  },
+  "le-travail": {
+    "meaning": "工作",
+    "translation": "我喜欢我的工作。"
+  },
+  "un-pays": {
+    "meaning": "国家",
+    "translation": "你的国家很美。"
+  },
+  "beau": {
+    "meaning": "美，帅",
+    "translation": "你很帅。"
+  },
+  "heureux": {
+    "meaning": "幸福，高兴",
+    "translation": "我太高兴了。"
+  },
+  "parce-que": {
+    "meaning": "因为",
+    "translation": "因为我爱你。"
   }
 }

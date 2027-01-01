@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Familia yangu",
+  "setting": "Siku chache baadaye, Claire na Wanjiku wanakunywa chai pamoja. Sasa wanafahamiana, wanazungumza kuhusu familia.",
+  "scene": {
+    "1": "Una kaka au dada?",
+    "2": "Nina kaka mmoja na dada mmoja.",
+    "3": "Umeolewa?",
+    "4": "Bado. Na wewe?",
+    "5": "Ndiyo, na nina watoto wawili.",
+    "6": "Wanaitwa nani?"
+  },
+  "phrases": {
+    "g1": { "meaning": "Una kaka au dada?" },
+    "g2": { "meaning": "Nina kaka mmoja na dada mmoja." },
+    "g3": {
+      "meaning": "Umeolewa?",
+      "note": "Hili ni swali la faragha Ufaransa. Subiri hadi mfahamiane vizuri. Kwa mwanamume huandikwa \"marié\", matamshi ni yale yale."
+    },
+    "not-yet": { "meaning": "Bado." },
+    "two-children": { "meaning": "Nina watoto wawili." },
+    "g6": { "meaning": "Wanaitwa nani?" }
+  },
+  "pattern": {
+    "title": "J'ai, je n'ai pas de",
+    "explanation": "Unaijua tayari kutoka kwenye chakula: baada ya \"pas\", \"un\", \"une\" na \"des\" huwa \"de\" au \"d'\". Hivyo \"une sœur\" huwa \"pas de sœur\".",
+    "examples": { "1": "Nina dada.", "2": "Nina watoto wawili.", "3": "Sina dada.", "4": "Sina watoto." }
+  },
+  "practice": {
+    "3": "Nina watoto wawili.",
+    "4": "Una kaka au dada?",
+    "5": "Nina watoto wawili."
+  },
+  "mission": "Angalia picha ya familia na useme kila mtu ni nani. Sentensi moja fupi kwa kila mtu inatosha."
+}

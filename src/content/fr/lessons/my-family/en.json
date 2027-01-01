@@ -1,0 +1,40 @@
+{
+  "draft": true,
+  "title": "My family",
+  "setting": "Claire and Wanjiku have tea together a few days later. Now that they know each other, they talk about family.",
+  "scene": {
+    "1": "Do you have brothers or sisters?",
+    "2": "I have a brother and a sister.",
+    "3": "Are you married?",
+    "4": "Not yet. And you?",
+    "5": "Yes, and I have two children.",
+    "6": "What are their names?"
+  },
+  "phrases": {
+    "g1": { "meaning": "Do you have brothers or sisters?" },
+    "g2": { "meaning": "I have a brother and a sister." },
+    "g3": {
+      "meaning": "Are you married?",
+      "note": "This is personal in France. Wait until you know someone well. To a man, write \"marié\": it sounds the same."
+    },
+    "not-yet": { "meaning": "Not yet." },
+    "two-children": { "meaning": "I have two children." },
+    "g6": { "meaning": "What are their names?" }
+  },
+  "pattern": {
+    "title": "J'ai, je n'ai pas de",
+    "explanation": "You know this one from food: after \"pas\", \"un\", \"une\" and \"des\" become \"de\" or \"d'\". So \"une sœur\" becomes \"pas de sœur\".",
+    "examples": {
+      "1": "I have a sister.",
+      "2": "I have two children.",
+      "3": "I don't have a sister.",
+      "4": "I don't have children."
+    }
+  },
+  "practice": {
+    "3": "I have two children.",
+    "4": "Do you have brothers or sisters?",
+    "5": "I have two children."
+  },
+  "mission": "Look at a family photo and say who each person is. One short sentence each is enough."
+}

@@ -450,5 +450,117 @@
   "jana": {
     "meaning": "昨天",
     "translation": "我昨天到的。"
+  },
+  "kwanza": {
+    "meaning": "第一",
+    "translation": "今天是我的第一天。"
+  },
+  "rafiki": {
+    "meaning": "朋友",
+    "translation": "阿米娜是我的朋友。"
+  },
+  "kufika": {
+    "meaning": "到",
+    "translation": "火车九点到。"
+  },
+  "furaha": {
+    "meaning": "快乐",
+    "translation": "我今天很高兴。"
+  },
+  "mtu": {
+    "meaning": "人",
+    "translation": "有一个人在等。"
+  },
+  "nchi": {
+    "meaning": "国家",
+    "translation": "我的国家很美。"
+  },
+  "jiji": {
+    "meaning": "城市",
+    "translation": "内罗毕是个大城市。"
+  },
+  "nyumbani": {
+    "meaning": "家",
+    "translation": "我在家。"
+  },
+  "lakini": {
+    "meaning": "但是",
+    "translation": "很小，但是很好。"
+  },
+  "wakati-mwingine": {
+    "meaning": "有时候",
+    "translation": "我有时候走路去上班。"
+  },
+  "kazi": {
+    "meaning": "工作",
+    "translation": "我有很多工作。"
+  },
+  "dereva": {
+    "meaning": "司机",
+    "translation": "司机在等。"
+  },
+  "mwanafunzi": {
+    "meaning": "学生",
+    "translation": "学生在看书。"
+  },
+  "mwalimu": {
+    "meaning": "老师",
+    "translation": "我的老师说得很慢。"
+  },
+  "ofisi": {
+    "meaning": "办公室",
+    "translation": "办公室九点开门。"
+  },
+  "wengi": {
+    "meaning": "很多",
+    "translation": "很多人住在这里。"
+  },
+  "familia": {
+    "meaning": "家庭",
+    "translation": "我的家庭很大。"
+  },
+  "kaka": {
+    "meaning": "哥哥，弟弟",
+    "translation": "我哥哥是老师。"
+  },
+  "dada": {
+    "meaning": "姐姐，妹妹",
+    "translation": "我妹妹是学生。"
+  },
+  "mtoto": {
+    "meaning": "孩子",
+    "translation": "孩子很高兴。"
+  },
+  "kuoana": {
+    "meaning": "结婚",
+    "translation": "他们结婚了。"
+  },
+  "bado": {
+    "meaning": "还没有",
+    "translation": "你吃了吗？还没有。"
+  },
+  "kupenda": {
+    "meaning": "喜欢",
+    "translation": "我喜欢这个城市。"
+  },
+  "kupika": {
+    "meaning": "做饭",
+    "translation": "我每天晚上做饭。"
+  },
+  "kutembea": {
+    "meaning": "散步",
+    "translation": "我们早上散步。"
+  },
+  "muziki": {
+    "meaning": "音乐",
+    "translation": "这音乐很好听。"
+  },
+  "pamoja": {
+    "meaning": "一起",
+    "translation": "我们一起学习。"
+  },
+  "kusoma": {
+    "meaning": "看书",
+    "translation": "我晚上看书。"
   }
 }

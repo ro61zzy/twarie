@@ -563,5 +563,145 @@
     "id": "yesterday",
     "word": "yesterday",
     "example": "I arrived yesterday."
+  },
+  {
+    "id": "first",
+    "word": "first",
+    "example": "This is my first day."
+  },
+  {
+    "id": "friend",
+    "word": "friend",
+    "example": "Amina is my friend."
+  },
+  {
+    "id": "arrive",
+    "word": "arrive",
+    "example": "The train arrives at nine."
+  },
+  {
+    "id": "happy",
+    "word": "happy",
+    "example": "I am very happy today."
+  },
+  {
+    "id": "person",
+    "word": "person",
+    "example": "One person is waiting."
+  },
+  {
+    "id": "country",
+    "word": "country",
+    "example": "My country is beautiful."
+  },
+  {
+    "id": "city",
+    "word": "city",
+    "example": "Nairobi is a big city."
+  },
+  {
+    "id": "home",
+    "word": "home",
+    "example": "I am at home."
+  },
+  {
+    "id": "but",
+    "word": "but",
+    "example": "It's small, but it's good."
+  },
+  {
+    "id": "sometimes",
+    "word": "sometimes",
+    "example": "Sometimes I walk to work."
+  },
+  {
+    "id": "work",
+    "word": "work",
+    "example": "I have a lot of work."
+  },
+  {
+    "id": "driver",
+    "word": "driver",
+    "example": "The driver is waiting."
+  },
+  {
+    "id": "student",
+    "word": "student",
+    "example": "The student is reading."
+  },
+  {
+    "id": "teacher",
+    "word": "teacher",
+    "example": "My teacher speaks slowly."
+  },
+  {
+    "id": "office",
+    "word": "office",
+    "example": "The office opens at nine."
+  },
+  {
+    "id": "many",
+    "word": "many",
+    "example": "Many people live here."
+  },
+  {
+    "id": "family",
+    "word": "family",
+    "example": "My family is big."
+  },
+  {
+    "id": "brother",
+    "word": "brother",
+    "example": "My older brother is a teacher."
+  },
+  {
+    "id": "sister",
+    "word": "sister",
+    "example": "My younger sister is a student."
+  },
+  {
+    "id": "child",
+    "word": "child",
+    "example": "The child is happy."
+  },
+  {
+    "id": "married",
+    "word": "married",
+    "example": "They are married."
+  },
+  {
+    "id": "not-yet",
+    "word": "not yet",
+    "example": "Have you eaten? Not yet."
+  },
+  {
+    "id": "like",
+    "word": "like",
+    "example": "I like this city."
+  },
+  {
+    "id": "cook",
+    "word": "cook",
+    "example": "I cook every evening."
+  },
+  {
+    "id": "walk",
+    "word": "walk",
+    "example": "We walk in the morning."
+  },
+  {
+    "id": "music",
+    "word": "music",
+    "example": "This music is beautiful."
+  },
+  {
+    "id": "together",
+    "word": "together",
+    "example": "We are learning together."
+  },
+  {
+    "id": "read",
+    "word": "read",
+    "example": "I read in the evening."
   }
 ]

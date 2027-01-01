@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nice to meet you",
+  "setting": "A neighbour is having a party. Wanjiku knows nobody there, until Claire says hello.",
+  "scene": {
+    "1": "Hello, I'm Claire. And you?",
+    "2": "I'm Wanjiku. Nice to meet you.",
+    "3": "Is this your first time here?",
+    "4": "Yes, I arrived last week.",
+    "5": "Welcome to Paris!",
+    "6": "Thank you, people are very kind here."
+  },
+  "phrases": {
+    "nice-to-meet": {
+      "meaning": "Nice to meet you.",
+      "note": "A man writes \"enchanté\". It sounds the same. With friends, some people give \"la bise\", a kiss on each cheek. A hand held out is always fine too."
+    },
+    "and-you": { "meaning": "And you?" },
+    "m3": { "meaning": "Is this your first time here?" },
+    "arrived": { "meaning": "I arrived last week." },
+    "m5": { "meaning": "Welcome to Paris!" }
+  },
+  "pattern": {
+    "title": "Je m'appelle",
+    "explanation": "Word for word, \"I call myself\". The small word follows the person: \"je m'\", \"vous vous\", \"il s'\", \"elle s'\".",
+    "examples": { "1": "I'm Wanjiku.", "2": "You're Claire.", "3": "She's Nadia.", "4": "He's Luc." }
+  },
+  "practice": {
+    "3": "Is this your first time here?",
+    "4": "Is this your first time here?",
+    "5": "I arrived last week."
+  },
+  "mission": "Stand in front of a mirror and introduce yourself: hello, your name, nice to meet you. Smile, it changes your voice."
+}

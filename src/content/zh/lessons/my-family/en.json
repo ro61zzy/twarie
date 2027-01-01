@@ -1,0 +1,40 @@
+{
+  "draft": true,
+  "title": "My family",
+  "setting": "Amina and Mei have tea together a few days later. Now that they know each other, they talk about family.",
+  "scene": {
+    "1": "Do you have brothers or sisters?",
+    "2": "I have a brother and a sister.",
+    "3": "Are you married?",
+    "4": "Not yet. And you?",
+    "5": "Yes, and I have two children.",
+    "6": "What are their names?"
+  },
+  "phrases": {
+    "g1": { "meaning": "Do you have brothers or sisters?" },
+    "g2": {
+      "meaning": "I have a brother and a sister.",
+      "note": "Chinese has no plain \"brother\". You must say older (\"gēge\") or younger (\"dìdi\"). Same for sisters: \"jiějie\", \"mèimei\"."
+    },
+    "g3": { "meaning": "Are you married?" },
+    "not-yet": { "meaning": "Not yet." },
+    "two-children": { "meaning": "I have two children." },
+    "g6": { "meaning": "What are their names?" }
+  },
+  "pattern": {
+    "title": "Yǒu and méiyǒu",
+    "explanation": "\"Yǒu\" is have, \"méiyǒu\" is don't have. \"Yí gè\" (one) usually disappears in the negative: \"méiyǒu mèimei\".",
+    "examples": {
+      "1": "I have a sister.",
+      "2": "I have two children.",
+      "3": "I don't have a sister.",
+      "4": "I don't have children."
+    }
+  },
+  "practice": {
+    "3": "I have two children.",
+    "4": "Do you have brothers or sisters?",
+    "5": "I have two children."
+  },
+  "mission": "Look at a family photo and say who each person is. One short sentence each is enough."
+}

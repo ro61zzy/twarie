@@ -1,0 +1,59 @@
+{
+  "id": "my-family",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "你有兄弟姐妹吗？", "reading": "Nǐ yǒu xiōngdì jiěmèi ma?" },
+    { "id": "2", "speaker": "Mei", "text": "我有一个哥哥和一个妹妹。", "reading": "Wǒ yǒu yí gè gēge hé yí gè mèimei." },
+    { "id": "3", "speaker": "Amina", "text": "你结婚了吗？", "reading": "Nǐ jiéhūn le ma?" },
+    { "id": "4", "speaker": "Mei", "text": "还没有。你呢？", "reading": "Hái méiyǒu. Nǐ ne?" },
+    { "id": "5", "speaker": "Amina", "text": "结婚了，我有两个孩子。", "reading": "Jiéhūn le, wǒ yǒu liǎng gè háizi." },
+    { "id": "6", "speaker": "Mei", "text": "他们叫什么名字？", "reading": "Tāmen jiào shénme míngzi?" }
+  ],
+  "phrases": [
+    { "id": "g1", "text": "你有兄弟姐妹吗？", "reading": "Nǐ yǒu xiōngdì jiěmèi ma?" },
+    { "id": "g2", "text": "我有一个哥哥和一个妹妹。", "reading": "Wǒ yǒu yí gè gēge hé yí gè mèimei." },
+    { "id": "g3", "text": "你结婚了吗？", "reading": "Nǐ jiéhūn le ma?" },
+    { "id": "not-yet", "text": "还没有。", "reading": "Hái méiyǒu." },
+    { "id": "two-children", "text": "我有两个孩子。", "reading": "Wǒ yǒu liǎng gè háizi." },
+    { "id": "g6", "text": "他们叫什么名字？", "reading": "Tāmen jiào shénme míngzi?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我有一个妹妹。", "reading": "Wǒ yǒu yí gè mèimei." },
+    { "id": "2", "text": "我有两个孩子。", "reading": "Wǒ yǒu liǎng gè háizi." },
+    { "id": "3", "text": "我没有妹妹。", "reading": "Wǒ méiyǒu mèimei." },
+    { "id": "4", "text": "我没有孩子。", "reading": "Wǒ méiyǒu háizi." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "not-yet", "options": ["g3", "not-yet", "two-children"] },
+    { "id": "2", "type": "listen", "phrase": "g6", "options": ["g6", "g1", "g2"] },
+    { "id": "3", "type": "order", "words": ["我", "有", "两个", "孩子。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "你有___吗？",
+      "reading": "Nǐ yǒu ___ ma?",
+      "answer": "兄弟姐妹",
+      "options": ["兄弟姐妹", "名字", "结婚"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "我有两个___。",
+      "reading": "Wǒ yǒu liǎng gè ___.",
+      "answer": "孩子",
+      "options": ["名字", "结婚", "孩子"]
+    },
+    { "id": "6", "type": "say", "phrase": "g2" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "有": "yǒu",
+    "两个": "liǎng gè",
+    "孩子。": "háizi.",
+    "兄弟姐妹": "xiōngdì jiěmèi",
+    "结婚": "jiéhūn",
+    "名字": "míngzi",
+    "孩子": "háizi"
+  },
+  "words": ["family", "brother", "sister", "child", "married", "not-yet"]
+}

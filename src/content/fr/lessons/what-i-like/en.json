@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "What I like",
+  "setting": "Tea is finished, but the conversation is not. This is how a friendship begins.",
+  "scene": {
+    "1": "What do you like doing?",
+    "2": "I like cooking and walking.",
+    "3": "Do you like football?",
+    "4": "Not really. I prefer music.",
+    "5": "Me too! Shall we cook together on Saturday?",
+    "6": "With pleasure!"
+  },
+  "phrases": {
+    "i1": {
+      "meaning": "What do you like doing?",
+      "note": "Once you are friends, switch to \"tu\": \"Qu'est-ce que tu aimes faire ?\" Your friend may ask \"on se tutoie ?\", shall we say tu?"
+    },
+    "i2": { "meaning": "I like cooking and walking." },
+    "not-really": { "meaning": "Not really." },
+    "prefer": { "meaning": "I prefer music." },
+    "me-too": { "meaning": "Me too!" },
+    "i6": { "meaning": "With pleasure!" }
+  },
+  "pattern": {
+    "title": "J'aime + verb",
+    "explanation": "After \"j'aime\", use the plain verb: \"cuisiner\", \"lire\", \"chanter\". For things, add \"le\" or \"la\": \"j'aime la musique\".",
+    "examples": { "1": "I like cooking.", "2": "I like reading.", "3": "I like singing.", "4": "I don't like running." }
+  },
+  "practice": {
+    "3": "I like cooking and walking.",
+    "4": "I like cooking and walking.",
+    "5": "I prefer music."
+  },
+  "mission": "Say two things you like doing and one you don't. Then invite someone, even just in your head, to do one of them together."
+}

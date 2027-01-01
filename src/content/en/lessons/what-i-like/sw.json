@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Ninachopenda",
+  "setting": "Chai imekwisha, lakini mazungumzo bado. Hivi ndivyo urafiki huanza.",
+  "scene": {
+    "1": "Unapenda kufanya nini?",
+    "2": "Ninapenda kupika na kutembea.",
+    "3": "Unapenda mpira wa miguu?",
+    "4": "Si sana. Ninapenda muziki zaidi.",
+    "5": "Mimi pia! Tupike pamoja Jumamosi?",
+    "6": "Kwa furaha!"
+  },
+  "phrases": {
+    "i1": { "meaning": "Unapenda kufanya nini?" },
+    "i2": { "meaning": "Ninapenda kupika na kutembea." },
+    "not-really": { "meaning": "Si sana.", "note": "Njia ya upole ya kusema hapana." },
+    "prefer": { "meaning": "Ninapenda muziki zaidi." },
+    "me-too": { "meaning": "Mimi pia!" },
+    "i6": { "meaning": "Kwa furaha!" }
+  },
+  "pattern": {
+    "title": "Like + -ing",
+    "explanation": "Baada ya \"like\", ongeza \"-ing\" kwa kitenzi: \"cook\", \"cooking\". Ni kama \"ku-\" ya Kiswahili, lakini mwishoni.",
+    "examples": { "1": "Ninapenda kupika.", "2": "Ninapenda kusoma.", "3": "Ninapenda kuimba.", "4": "Sipendi kukimbia." }
+  },
+  "practice": {
+    "3": "Ninapenda kupika na kutembea.",
+    "4": "Ninapenda kupika na kutembea.",
+    "5": "Ninapenda muziki zaidi."
+  },
+  "mission": "Taja mambo mawili unayopenda kufanya na moja usilolipenda. Kisha mwalike mtu, hata kimoyomoyo, mfanye moja pamoja."
+}

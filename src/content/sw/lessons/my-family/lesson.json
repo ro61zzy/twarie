@@ -1,0 +1,47 @@
+{
+  "id": "my-family",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Amina", "text": "Una kaka au dada?" },
+    { "id": "2", "speaker": "Mei", "text": "Nina kaka mmoja na dada mmoja." },
+    { "id": "3", "speaker": "Amina", "text": "Umeolewa?" },
+    { "id": "4", "speaker": "Mei", "text": "Bado. Na wewe?" },
+    { "id": "5", "speaker": "Amina", "text": "Ndiyo, na nina watoto wawili." },
+    { "id": "6", "speaker": "Mei", "text": "Wanaitwa nani?" }
+  ],
+  "phrases": [
+    { "id": "g1", "text": "Una kaka au dada?" },
+    { "id": "g2", "text": "Nina kaka mmoja na dada mmoja." },
+    { "id": "g3", "text": "Umeolewa?" },
+    { "id": "not-yet", "text": "Bado." },
+    { "id": "two-children", "text": "Nina watoto wawili." },
+    { "id": "g6", "text": "Wanaitwa nani?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Nina dada." },
+    { "id": "2", "text": "Nina watoto wawili." },
+    { "id": "3", "text": "Sina dada." },
+    { "id": "4", "text": "Sina watoto." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "not-yet", "options": ["g3", "not-yet", "two-children"] },
+    { "id": "2", "type": "listen", "phrase": "g6", "options": ["g6", "g1", "g2"] },
+    { "id": "3", "type": "order", "words": ["Nina", "watoto", "wawili."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Una ___ au dada?",
+      "answer": "kaka",
+      "options": ["watoto wawili", "kaka", "bado"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Nina ___ wawili.",
+      "answer": "watoto",
+      "options": ["mtoto", "kaka", "watoto"]
+    },
+    { "id": "6", "type": "say", "phrase": "g2" }
+  ],
+  "words": ["familia", "kaka", "dada", "mtoto", "kuoana", "bado"]
+}

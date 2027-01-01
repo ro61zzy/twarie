@@ -1,0 +1,59 @@
+{
+  "id": "my-work",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Juma", "text": "你做什么工作？", "reading": "Nǐ zuò shénme gōngzuò?" },
+    { "id": "2", "speaker": "Mei", "text": "我是工程师。", "reading": "Wǒ shì gōngchéngshī." },
+    { "id": "3", "speaker": "Juma", "text": "你在哪里工作？", "reading": "Nǐ zài nǎlǐ gōngzuò?" },
+    { "id": "4", "speaker": "Mei", "text": "在市中心的办公室。你呢？", "reading": "Zài shì zhōngxīn de bàngōngshì. Nǐ ne?" },
+    { "id": "5", "speaker": "Juma", "text": "我是司机。", "reading": "Wǒ shì sījī." },
+    { "id": "6", "speaker": "Mei", "text": "你喜欢你的工作吗？", "reading": "Nǐ xǐhuan nǐ de gōngzuò ma?" },
+    { "id": "7", "speaker": "Juma", "text": "喜欢，我认识很多人。", "reading": "Xǐhuan, wǒ rènshi hěn duō rén." }
+  ],
+  "phrases": [
+    { "id": "j1", "text": "你做什么工作？", "reading": "Nǐ zuò shénme gōngzuò?" },
+    { "id": "j2", "text": "我是工程师。", "reading": "Wǒ shì gōngchéngshī." },
+    { "id": "j3", "text": "你在哪里工作？", "reading": "Nǐ zài nǎlǐ gōngzuò?" },
+    { "id": "j5", "text": "我是司机。", "reading": "Wǒ shì sījī." },
+    { "id": "j6", "text": "你喜欢你的工作吗？", "reading": "Nǐ xǐhuan nǐ de gōngzuò ma?" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我是工程师。", "reading": "Wǒ shì gōngchéngshī." },
+    { "id": "2", "text": "我是司机。", "reading": "Wǒ shì sījī." },
+    { "id": "3", "text": "我是学生。", "reading": "Wǒ shì xuésheng." },
+    { "id": "4", "text": "我是老师。", "reading": "Wǒ shì lǎoshī." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "j3", "options": ["j1", "j3", "j6"] },
+    { "id": "2", "type": "listen", "phrase": "j5", "options": ["j5", "j2", "j3"] },
+    { "id": "3", "type": "order", "words": ["你", "喜欢", "你的", "工作", "吗？"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "我是___。",
+      "reading": "Wǒ shì ___.",
+      "answer": "工程师",
+      "options": ["工程师", "工作", "办公室"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "你喜欢你的___吗？",
+      "reading": "Nǐ xǐhuan nǐ de ___ ma?",
+      "answer": "工作",
+      "options": ["司机", "办公室", "工作"]
+    },
+    { "id": "6", "type": "say", "phrase": "j1" }
+  ],
+  "readings": {
+    "你": "nǐ",
+    "喜欢": "xǐhuan",
+    "你的": "nǐ de",
+    "工作": "gōngzuò",
+    "吗？": "ma?",
+    "工程师": "gōngchéngshī",
+    "办公室": "bàngōngshì",
+    "司机": "sījī"
+  },
+  "words": ["work", "driver", "student", "teacher", "office", "many"]
+}
