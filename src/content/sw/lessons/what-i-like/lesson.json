@@ -39,7 +39,7 @@
       "type": "fill",
       "text": "Ninapenda ___ zaidi.",
       "answer": "muziki",
-      "options": ["furaha", "kupika na", "muziki"]
+      "options": ["kutembea", "furaha", "muziki"]
     },
     { "id": "6", "type": "say", "phrase": "i2" }
   ],
