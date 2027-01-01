@@ -1,0 +1,57 @@
+{
+  "id": "what-i-dont-eat",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "这里面有肉吗？", "reading": "Zhè lǐmiàn yǒu ròu ma?" },
+    { "id": "2", "speaker": "Wanjiru", "text": "有，是牛肉。", "reading": "Yǒu, shì niúròu." },
+    { "id": "3", "speaker": "Mei", "text": "我不吃肉。", "reading": "Wǒ bù chī ròu." },
+    { "id": "4", "speaker": "Wanjiru", "text": "我们有米饭和豆子。", "reading": "Wǒmen yǒu mǐfàn hé dòuzi." },
+    { "id": "5", "speaker": "Mei", "text": "我对花生过敏。", "reading": "Wǒ duì huāshēng guòmǐn." },
+    { "id": "6", "speaker": "Wanjiru", "text": "放心，没有花生。", "reading": "Fàngxīn, méiyǒu huāshēng." }
+  ],
+  "phrases": [
+    { "id": "e1", "text": "这里面有肉吗？", "reading": "Zhè lǐmiàn yǒu ròu ma?" },
+    { "id": "e3", "text": "我不吃肉。", "reading": "Wǒ bù chī ròu." },
+    { "id": "e5", "text": "我对花生过敏。", "reading": "Wǒ duì huāshēng guòmǐn." },
+    { "id": "no-peanuts", "text": "没有花生。", "reading": "Méiyǒu huāshēng." },
+    { "id": "dont-worry", "text": "放心。", "reading": "Fàngxīn." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我不吃肉。", "reading": "Wǒ bù chī ròu." },
+    { "id": "2", "text": "我不吃鱼。", "reading": "Wǒ bù chī yú." },
+    { "id": "3", "text": "我不吃鸡蛋。", "reading": "Wǒ bù chī jīdàn." },
+    { "id": "4", "text": "我不喝牛奶。", "reading": "Wǒ bù hē niúnǎi." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "e3", "options": ["e3", "e5", "e1"] },
+    { "id": "2", "type": "listen", "phrase": "no-peanuts", "options": ["dont-worry", "e5", "no-peanuts"] },
+    { "id": "3", "type": "order", "words": ["我", "对", "花生", "过敏。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "这里面有___吗？",
+      "reading": "Zhè lǐmiàn yǒu ___ ma?",
+      "answer": "肉",
+      "options": ["肉", "过敏", "放心"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "我对花生___。",
+      "reading": "Wǒ duì huāshēng ___.",
+      "answer": "过敏",
+      "options": ["过敏", "放心", "肉"]
+    },
+    { "id": "6", "type": "say", "phrase": "e3" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "对": "duì",
+    "花生": "huāshēng",
+    "过敏。": "guòmǐn.",
+    "肉": "ròu",
+    "过敏": "guòmǐn",
+    "放心": "fàngxīn"
+  },
+  "words": ["meat", "beans", "peanuts", "allergy", "there-is-no"]
+}

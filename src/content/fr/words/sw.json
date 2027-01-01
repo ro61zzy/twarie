@@ -230,5 +230,65 @@
   "une-semaine": {
     "meaning": "wiki",
     "translation": "Uwe na wiki njema!"
+  },
+  "le-la-les": {
+    "meaning": "neno dogo kabla ya kitu kinachojulikana",
+    "translation": "Nina ufunguo."
+  },
+  "de": {
+    "meaning": "ya, wa, kutoka",
+    "translation": "Kahawa kidogo?"
+  },
+  "manger": {
+    "meaning": "kula",
+    "translation": "Unataka kula nini?"
+  },
+  "boire": {
+    "meaning": "kunywa",
+    "translation": "Unataka kunywa nini?"
+  },
+  "faire": {
+    "meaning": "kufanya",
+    "translation": "Unafanya nini kesho?"
+  },
+  "mauvais": {
+    "meaning": "mbaya",
+    "translation": "Hali ya hewa ni mbaya."
+  },
+  "nouveau": {
+    "meaning": "mpya",
+    "translation": "Mimi ni mgeni hapa."
+  },
+  "hier": {
+    "meaning": "jana",
+    "translation": "Nilikuwa hapa jana."
+  },
+  "toujours": {
+    "meaning": "daima, kila mara",
+    "translation": "Kila mara yeye husema hapana."
+  },
+  "une-table": {
+    "meaning": "meza",
+    "translation": "Meza hii ni safi."
+  },
+  "aimer": {
+    "meaning": "kupenda",
+    "translation": "Mimi pia ninakupenda."
+  },
+  "dans": {
+    "meaning": "ndani ya",
+    "translation": "Kaa ndani ya nyumba."
+  },
+  "fatigue": {
+    "meaning": "kuchoka",
+    "translation": "Hapana, nimechoka."
+  },
+  "facile": {
+    "meaning": "rahisi",
+    "translation": "Hii ni rahisi sana."
+  },
+  "difficile": {
+    "meaning": "ngumu",
+    "translation": "Maisha ni magumu."
   }
 }

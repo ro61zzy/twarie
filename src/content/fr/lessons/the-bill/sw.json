@@ -1,0 +1,42 @@
+{
+  "draft": true,
+  "title": "Naomba bili",
+  "setting": "Sahani ni tupu na Wanjiku ana furaha. Ni wakati wa kulipa.",
+  "scene": {
+    "1": "Samahani, naomba bili.",
+    "2": "Mara moja. Chakula kilikuwa kitamu?",
+    "3": "Kilikuwa kitamu sana.",
+    "4": "Ungependa kahawa?",
+    "5": "Hapana, asante. Nimeshiba.",
+    "6": "Karibu tena!"
+  },
+  "phrases": {
+    "bill": {
+      "meaning": "Naomba bili.",
+      "note": "Bili haiji hadi uiombe, kwa sababu kumharakisha mgeni ni kukosa adabu. Huduma tayari imejumuishwa kwenye bei."
+    },
+    "l3": { "meaning": "Kilikuwa kitamu sana." },
+    "l4": { "meaning": "Ungependa kahawa?" },
+    "full": {
+      "meaning": "Nimeshiba.",
+      "note": "Usitafsiri \"nimejaa\" neno kwa neno: \"je suis plein\" husikika vibaya. Tumia sentensi hii."
+    },
+    "l6": { "meaning": "Karibu tena!" }
+  },
+  "pattern": {
+    "title": "Est na était",
+    "explanation": "\"Est\" ni sasa, \"était\" ni jinsi kitu kilivyokuwa. \"C'était\" hukusaidia kutoa maoni kuhusu chochote: chakula, filamu, siku.",
+    "examples": {
+      "1": "Chakula ni kitamu leo.",
+      "2": "Chakula kilikuwa kitamu jana.",
+      "3": "Chai ni moto sasa.",
+      "4": "Chai ilikuwa moto asubuhi."
+    }
+  },
+  "practice": {
+    "3": "Hapana, asante. Nimeshiba.",
+    "4": "Naomba bili.",
+    "5": "Kilikuwa kitamu sana."
+  },
+  "mission": "Baada ya mlo wako ujao, sema ulikuwaje. Kisha mwombe mhudumu wa kufikirika akuletee bili."
+}

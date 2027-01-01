@@ -350,5 +350,105 @@
   "wiki": {
     "meaning": "星期",
     "translation": "我在这里住一个星期。"
+  },
+  "nyanya": {
+    "meaning": "西红柿",
+    "translation": "西红柿是红色的。"
+  },
+  "ndizi": {
+    "meaning": "香蕉",
+    "translation": "香蕉很甜。"
+  },
+  "kilo": {
+    "meaning": "公斤",
+    "translation": "请给我一公斤米。"
+  },
+  "kuonja": {
+    "meaning": "尝",
+    "translation": "尝尝这个芒果。"
+  },
+  "mboga": {
+    "meaning": "蔬菜",
+    "translation": "我每天吃蔬菜。"
+  },
+  "mkate": {
+    "meaning": "面包",
+    "translation": "面包很新鲜。"
+  },
+  "nyeupe": {
+    "meaning": "白色",
+    "translation": "牛奶是白色的。"
+  },
+  "pia": {
+    "meaning": "也",
+    "translation": "我也要茶。"
+  },
+  "tu": {
+    "meaning": "只",
+    "translation": "我只有一把钥匙。"
+  },
+  "sukari": {
+    "meaning": "糖",
+    "translation": "请给我不加糖的茶。"
+  },
+  "kula": {
+    "meaning": "吃",
+    "translation": "我们一起吃。"
+  },
+  "kunywa": {
+    "meaning": "喝",
+    "translation": "我每天喝水。"
+  },
+  "samaki": {
+    "meaning": "鱼",
+    "translation": "鱼很新鲜。"
+  },
+  "wali": {
+    "meaning": "米饭",
+    "translation": "我吃米饭和豆子。"
+  },
+  "kuku": {
+    "meaning": "鸡肉",
+    "translation": "鸡肉很好吃。"
+  },
+  "nyama": {
+    "meaning": "肉",
+    "translation": "肉很贵。"
+  },
+  "maharagwe": {
+    "meaning": "豆子",
+    "translation": "我喜欢豆子。"
+  },
+  "karanga": {
+    "meaning": "花生",
+    "translation": "这里面有花生。"
+  },
+  "mzio": {
+    "meaning": "过敏",
+    "translation": "我过敏。"
+  },
+  "hakuna": {
+    "meaning": "没有",
+    "translation": "今天没有水。"
+  },
+  "bili": {
+    "meaning": "账单",
+    "translation": "我可以付账单吗？"
+  },
+  "kitamu": {
+    "meaning": "好吃",
+    "translation": "你做的菜很好吃。"
+  },
+  "kushiba": {
+    "meaning": "吃饱",
+    "translation": "我吃得很好，吃饱了。"
+  },
+  "moto": {
+    "meaning": "热",
+    "translation": "茶很热。"
+  },
+  "jana": {
+    "meaning": "昨天",
+    "translation": "我昨天到的。"
   }
 }

@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Fruit and vegetables",
+  "setting": "Mei is at the market with an empty basket. Njeri sells fruit and vegetables.",
+  "scene": {
+    "1": "I'd like some tomatoes, please.",
+    "2": "One kilo?",
+    "3": "Half a kilo, please.",
+    "4": "Anything else?",
+    "5": "Are the bananas sweet?",
+    "6": "Very sweet. Taste one!",
+    "7": "That's all, thank you."
+  },
+  "phrases": {
+    "f1": { "meaning": "I'd like some tomatoes, please." },
+    "f3": {
+      "meaning": "Half a kilo, please.",
+      "note": "Market sellers often sell by the pile, not by weight. Point and ask \"hii ni ngapi?\" (how much is this?)."
+    },
+    "f4": { "meaning": "Anything else?" },
+    "f5": { "meaning": "Are the bananas sweet?" },
+    "f7": { "meaning": "That's all, thank you." }
+  },
+  "pattern": {
+    "title": "Ningependa: I would like",
+    "explanation": "\"Ninapenda\" is I like. Change \"-na-\" to \"-nge-\" and it becomes I would like: \"ningependa\". Then just name the thing. Swahili has no word for \"some\" here.",
+    "examples": { "1": "I'd like some tomatoes.", "2": "I'd like some bananas.", "3": "I'd like some water." }
+  },
+  "practice": {
+    "3": "I'd like some tomatoes, please.",
+    "4": "Half a kilo, please.",
+    "5": "Are the bananas sweet?"
+  },
+  "mission": "Open your kitchen or visit a market. Ask aloud for three things you see, starting with \"I'd like\"."
+}

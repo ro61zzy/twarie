@@ -1,0 +1,46 @@
+{
+  "id": "the-bill",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Excusez-moi, l'addition, s'il vous plaît." },
+    { "id": "2", "speaker": "Sophie", "text": "Tout de suite. C'était bon ?" },
+    { "id": "3", "speaker": "Wanjiku", "text": "C'était délicieux." },
+    { "id": "4", "speaker": "Sophie", "text": "Vous voulez un café ?" },
+    { "id": "5", "speaker": "Wanjiku", "text": "Non, merci. Je n'ai plus faim." },
+    { "id": "6", "speaker": "Sophie", "text": "Revenez nous voir !" }
+  ],
+  "phrases": [
+    { "id": "bill", "text": "L'addition, s'il vous plaît." },
+    { "id": "l3", "text": "C'était délicieux." },
+    { "id": "l4", "text": "Vous voulez un café ?" },
+    { "id": "full", "text": "Je n'ai plus faim." },
+    { "id": "l6", "text": "Revenez nous voir !" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Le repas est bon aujourd'hui." },
+    { "id": "2", "text": "Le repas était bon hier." },
+    { "id": "3", "text": "Le thé est chaud maintenant." },
+    { "id": "4", "text": "Le thé était chaud ce matin." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "full", "options": ["full", "bill", "l6"] },
+    { "id": "2", "type": "listen", "phrase": "l3", "options": ["l4", "l3", "full"] },
+    { "id": "3", "type": "order", "words": ["Non,", "merci.", "Je", "n'ai", "plus", "faim."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "___, s'il vous plaît.",
+      "answer": "L'addition",
+      "options": ["Le café", "Délicieux", "L'addition"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "C'était ___.",
+      "answer": "délicieux",
+      "options": ["faim", "merci", "délicieux"]
+    },
+    { "id": "6", "type": "say", "phrase": "bill" }
+  ],
+  "words": ["hier", "fatigue", "faire"]
+}

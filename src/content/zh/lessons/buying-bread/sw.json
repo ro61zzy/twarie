@@ -1,0 +1,31 @@
+{
+  "draft": true,
+  "title": "Kununua mkate",
+  "setting": "Ni asubuhi na mapema. Mei anahitaji mkate wa kifungua kinywa na anasimama kwenye kibanda cha Juma.",
+  "scene": {
+    "1": "Habari. Una mkate?",
+    "2": "Ndiyo. Mweupe au wa kahawia?",
+    "3": "Wa kahawia, tafadhali.",
+    "4": "Unataka maziwa pia?",
+    "5": "Hapana, mkate tu.",
+    "6": "Haya, chukua. Siku njema!"
+  },
+  "phrases": {
+    "have-bread": { "meaning": "Una mkate?", "note": "Kujibu ndiyo, rudia kitenzi: \"yǒu\", ninayo. Kujibu hapana: \"méiyǒu\"." },
+    "white-or-brown": { "meaning": "Mweupe au wa kahawia?" },
+    "k4": { "meaning": "Unataka maziwa pia?" },
+    "just-bread": { "meaning": "mkate tu" },
+    "nice-day": { "meaning": "Siku njema!" }
+  },
+  "pattern": {
+    "title": "Yǒu … ma?",
+    "explanation": "\"Yǒu\" ni kuwa na, na \"ma\" hugeuza sentensi iwe swali. Dukani hakuna haja ya kusema \"wewe\".",
+    "examples": { "1": "Una mkate?", "2": "Una maziwa?", "3": "Una maji?", "4": "Una mayai?" }
+  },
+  "practice": {
+    "3": "Hapana, mkate tu.",
+    "4": "Una mkate?",
+    "5": "Hapana, mkate tu."
+  },
+  "mission": "Ukienda kununua kitu kidogo, fanya mazoezi njiani: salimia, uliza \"una…?\", na umtakie siku njema."
+}

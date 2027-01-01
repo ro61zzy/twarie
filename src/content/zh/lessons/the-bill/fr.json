@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "L'addition, s'il vous plaît",
+  "setting": "Les assiettes sont vides et Mei est contente. Il est temps de payer.",
+  "scene": {
+    "1": "Excusez-moi, l'addition, s'il vous plaît.",
+    "2": "Tout de suite. C'était bon ?",
+    "3": "C'était délicieux.",
+    "4": "Vous voulez un café ?",
+    "5": "Non, merci. Je n'ai plus faim.",
+    "6": "Revenez nous voir !"
+  },
+  "phrases": {
+    "bill": {
+      "meaning": "L'addition, s'il vous plaît.",
+      "note": "Entre amis, chacun se bat souvent pour payer toute l'addition. Le proposer fait partie de la culture."
+    },
+    "l3": { "meaning": "C'était délicieux." },
+    "l4": { "meaning": "Vous voulez un café ?" },
+    "full": { "meaning": "Je n'ai plus faim." },
+    "l6": { "meaning": "Revenez nous voir !" }
+  },
+  "pattern": {
+    "title": "Le mot de temps suffit",
+    "explanation": "Comparez les deux premières phrases : seuls « aujourd'hui » et « hier » changent. Le reste ne bouge pas. « Hěn » relie la chose et sa qualité, sans mot pour « est ».",
+    "examples": {
+      "1": "Le repas est bon aujourd'hui.",
+      "2": "Le repas était bon hier.",
+      "3": "Le thé est chaud maintenant.",
+      "4": "Le thé était chaud ce matin."
+    }
+  },
+  "practice": {
+    "3": "Non, merci. Je n'ai plus faim.",
+    "4": "L'addition, s'il vous plaît.",
+    "5": "C'était délicieux."
+  },
+  "mission": "Après votre prochain repas, dites comment c'était. Puis demandez l'addition à un serveur imaginaire."
+}

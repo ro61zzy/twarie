@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Buying bread",
+  "setting": "It is early. Mei needs bread for breakfast and stops at Juma's kiosk.",
+  "scene": {
+    "1": "Hello. Do you have bread?",
+    "2": "Yes. White or brown?",
+    "3": "Brown, please.",
+    "4": "Would you like milk too?",
+    "5": "No, just the bread.",
+    "6": "Here you are. Have a nice day!"
+  },
+  "phrases": {
+    "have-bread": {
+      "meaning": "Do you have bread?",
+      "note": "A kiosk sells small amounts of almost everything: one egg, a little sugar, one spoon of oil. Just ask."
+    },
+    "white-or-brown": { "meaning": "White or brown?" },
+    "k4": { "meaning": "Would you like milk too?" },
+    "just-bread": { "meaning": "just the bread" },
+    "nice-day": { "meaning": "Have a nice day!" }
+  },
+  "pattern": {
+    "title": "Una: you have",
+    "explanation": "\"Una\" is really \"you are with\": \"u-\" is you and \"na\" is with. \"I have\" is \"nina\". To ask, raise your voice at the end. Nothing else changes.",
+    "examples": { "1": "Do you have bread?", "2": "Do you have milk?", "3": "Do you have water?", "4": "Do you have eggs?" }
+  },
+  "practice": {
+    "3": "No, just the bread.",
+    "4": "Do you have bread?",
+    "5": "No, just the bread."
+  },
+  "mission": "Next time you buy something small, rehearse it on the way: greet, ask \"do you have…?\", and wish them a nice day."
+}

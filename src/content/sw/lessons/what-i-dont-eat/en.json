@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "What I don't eat",
+  "setting": "Mei is careful about food. Before ordering, Mei asks Wanjiru what is in the stew.",
+  "scene": {
+    "1": "Is there meat in this?",
+    "2": "Yes, beef.",
+    "3": "I don't eat meat.",
+    "4": "We have rice and beans.",
+    "5": "I'm allergic to peanuts.",
+    "6": "Don't worry, there are no peanuts."
+  },
+  "phrases": {
+    "e1": { "meaning": "Is there meat in this?" },
+    "e3": { "meaning": "I don't eat meat." },
+    "e5": {
+      "meaning": "I'm allergic to peanuts.",
+      "note": "If you have a real allergy, write this down and show it, and also say \"nitaugua\" (I will get sick). Not everyone knows the word \"mzio\"."
+    },
+    "no-peanuts": { "meaning": "There are no peanuts." },
+    "dont-worry": { "meaning": "Don't worry." }
+  },
+  "pattern": {
+    "title": "Saying I don't",
+    "explanation": "For \"I don't\", start with \"si-\" and end the verb in \"-i\": \"ninapenda\" becomes \"sipendi\". Eat and drink are short verbs, so they look different: \"sili\", \"sinywi\".",
+    "examples": { "1": "I don't eat meat.", "2": "I don't eat fish.", "3": "I don't eat eggs.", "4": "I don't drink milk." }
+  },
+  "practice": {
+    "3": "I'm allergic to peanuts.",
+    "4": "Is there meat in this?",
+    "5": "I'm allergic to peanuts."
+  },
+  "mission": "Say three things you don't eat or drink. If you have an allergy, write the sentence down and keep it in your phone."
+}

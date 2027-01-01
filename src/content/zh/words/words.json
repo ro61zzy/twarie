@@ -614,5 +614,180 @@
     "reading": "xīngqī",
     "example": "我在这里住一个星期。",
     "exampleReading": "Wǒ zài zhèlǐ zhù yí gè xīngqī."
+  },
+  {
+    "id": "tomato",
+    "word": "西红柿",
+    "reading": "xīhóngshì",
+    "example": "西红柿是红色的。",
+    "exampleReading": "Xīhóngshì shì hóngsè de."
+  },
+  {
+    "id": "banana",
+    "word": "香蕉",
+    "reading": "xiāngjiāo",
+    "example": "香蕉很甜。",
+    "exampleReading": "Xiāngjiāo hěn tián."
+  },
+  {
+    "id": "kilo",
+    "word": "公斤",
+    "reading": "gōngjīn",
+    "example": "请给我一公斤米。",
+    "exampleReading": "Qǐng gěi wǒ yì gōngjīn mǐ."
+  },
+  {
+    "id": "taste",
+    "word": "尝",
+    "reading": "cháng",
+    "example": "尝尝这个芒果。",
+    "exampleReading": "Chángchang zhège mángguǒ."
+  },
+  {
+    "id": "vegetables",
+    "word": "蔬菜",
+    "reading": "shūcài",
+    "example": "我每天吃蔬菜。",
+    "exampleReading": "Wǒ měi tiān chī shūcài."
+  },
+  {
+    "id": "bread",
+    "word": "面包",
+    "reading": "miànbāo",
+    "example": "面包很新鲜。",
+    "exampleReading": "Miànbāo hěn xīnxiān."
+  },
+  {
+    "id": "white",
+    "word": "白色",
+    "reading": "báisè",
+    "example": "牛奶是白色的。",
+    "exampleReading": "Niúnǎi shì báisè de."
+  },
+  {
+    "id": "too",
+    "word": "也",
+    "reading": "yě",
+    "example": "我也要茶。",
+    "exampleReading": "Wǒ yě yào chá."
+  },
+  {
+    "id": "only",
+    "word": "只",
+    "reading": "zhǐ",
+    "example": "我只有一把钥匙。",
+    "exampleReading": "Wǒ zhǐ yǒu yì bǎ yàoshi."
+  },
+  {
+    "id": "sugar",
+    "word": "糖",
+    "reading": "táng",
+    "example": "请给我不加糖的茶。",
+    "exampleReading": "Qǐng gěi wǒ bù jiā táng de chá."
+  },
+  {
+    "id": "eat",
+    "word": "吃",
+    "reading": "chī",
+    "example": "我们一起吃。",
+    "exampleReading": "Wǒmen yìqǐ chī."
+  },
+  {
+    "id": "drink",
+    "word": "喝",
+    "reading": "hē",
+    "example": "我每天喝水。",
+    "exampleReading": "Wǒ měi tiān hē shuǐ."
+  },
+  {
+    "id": "fish",
+    "word": "鱼",
+    "reading": "yú",
+    "example": "鱼很新鲜。",
+    "exampleReading": "Yú hěn xīnxiān."
+  },
+  {
+    "id": "rice",
+    "word": "米饭",
+    "reading": "mǐfàn",
+    "example": "我吃米饭和豆子。",
+    "exampleReading": "Wǒ chī mǐfàn hé dòuzi."
+  },
+  {
+    "id": "chicken",
+    "word": "鸡肉",
+    "reading": "jīròu",
+    "example": "鸡肉很好吃。",
+    "exampleReading": "Jīròu hěn hǎochī."
+  },
+  {
+    "id": "meat",
+    "word": "肉",
+    "reading": "ròu",
+    "example": "肉很贵。",
+    "exampleReading": "Ròu hěn guì."
+  },
+  {
+    "id": "beans",
+    "word": "豆子",
+    "reading": "dòuzi",
+    "example": "我喜欢豆子。",
+    "exampleReading": "Wǒ xǐhuan dòuzi."
+  },
+  {
+    "id": "peanuts",
+    "word": "花生",
+    "reading": "huāshēng",
+    "example": "这里面有花生。",
+    "exampleReading": "Zhè lǐmiàn yǒu huāshēng."
+  },
+  {
+    "id": "allergy",
+    "word": "过敏",
+    "reading": "guòmǐn",
+    "example": "我过敏。",
+    "exampleReading": "Wǒ guòmǐn."
+  },
+  {
+    "id": "there-is-no",
+    "word": "没有",
+    "reading": "méiyǒu",
+    "example": "今天没有水。",
+    "exampleReading": "Jīntiān méiyǒu shuǐ."
+  },
+  {
+    "id": "bill",
+    "word": "账单",
+    "reading": "zhàngdān",
+    "example": "我可以付账单吗？",
+    "exampleReading": "Wǒ kěyǐ fù zhàngdān ma?"
+  },
+  {
+    "id": "delicious",
+    "word": "好吃",
+    "reading": "hǎochī",
+    "example": "你做的菜很好吃。",
+    "exampleReading": "Nǐ zuò de cài hěn hǎochī."
+  },
+  {
+    "id": "full",
+    "word": "吃饱",
+    "reading": "chī bǎo",
+    "example": "我吃得很好，吃饱了。",
+    "exampleReading": "Wǒ chī de hěn hǎo, chī bǎo le."
+  },
+  {
+    "id": "hot",
+    "word": "热",
+    "reading": "rè",
+    "example": "茶很热。",
+    "exampleReading": "Chá hěn rè."
+  },
+  {
+    "id": "yesterday",
+    "word": "昨天",
+    "reading": "zuótiān",
+    "example": "我昨天到的。",
+    "exampleReading": "Wǒ zuótiān dào de."
   }
 ]

@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "What I don't eat",
+  "setting": "Wanjiku is careful about food. Before ordering, Wanjiku asks Sophie what is in the stew.",
+  "scene": {
+    "1": "Is there meat in this?",
+    "2": "Yes, beef.",
+    "3": "I don't eat meat.",
+    "4": "We have rice and beans.",
+    "5": "I'm allergic to peanuts.",
+    "6": "Don't worry, there are no peanuts."
+  },
+  "phrases": {
+    "e1": { "meaning": "Is there meat in this?" },
+    "e3": { "meaning": "I don't eat meat." },
+    "e5": {
+      "meaning": "I'm allergic to peanuts.",
+      "note": "If you have a real allergy, write this down and show it. Restaurants in France must be able to tell you about allergens."
+    },
+    "no-peanuts": { "meaning": "There are no peanuts." },
+    "dont-worry": { "meaning": "Don't worry." }
+  },
+  "pattern": {
+    "title": "Ne … pas de",
+    "explanation": "Put \"ne\" before the verb and \"pas\" after it. After \"pas\", du, de la and des all become \"de\", or \"d'\" before a vowel. In fast speech, the \"ne\" often disappears.",
+    "examples": { "1": "I don't eat meat.", "2": "I don't eat fish.", "3": "I don't eat eggs.", "4": "I don't drink milk." }
+  },
+  "practice": {
+    "3": "I'm allergic to peanuts.",
+    "4": "Is there meat in this?",
+    "5": "I'm allergic to peanuts."
+  },
+  "mission": "Say three things you don't eat or drink. If you have an allergy, write the sentence down and keep it in your phone."
+}

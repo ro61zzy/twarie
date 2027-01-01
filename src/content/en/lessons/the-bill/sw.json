@@ -1,0 +1,36 @@
+{
+  "draft": true,
+  "title": "Naomba bili",
+  "setting": "Sahani ni tupu na Mei ana furaha. Ni wakati wa kulipa.",
+  "scene": {
+    "1": "Samahani, naomba bili.",
+    "2": "Mara moja. Chakula kilikuwa kitamu?",
+    "3": "Kilikuwa kitamu sana.",
+    "4": "Ungependa kahawa?",
+    "5": "Hapana, asante. Nimeshiba.",
+    "6": "Karibu tena!"
+  },
+  "phrases": {
+    "bill": { "meaning": "Naomba bili.", "note": "Marekani husema \"the check\" badala ya \"the bill\"." },
+    "l3": { "meaning": "Kilikuwa kitamu sana." },
+    "l4": { "meaning": "Ungependa kahawa?" },
+    "full": { "meaning": "Nimeshiba." },
+    "l6": { "meaning": "Karibu tena!" }
+  },
+  "pattern": {
+    "title": "Is na was",
+    "explanation": "\"Is\" ni sasa, \"was\" ni wakati uliopita, kama \"ni\" na \"ilikuwa\". Neno moja tu hubadilika.",
+    "examples": {
+      "1": "Chakula ni kitamu leo.",
+      "2": "Chakula kilikuwa kitamu jana.",
+      "3": "Chai ni moto sasa.",
+      "4": "Chai ilikuwa moto asubuhi."
+    }
+  },
+  "practice": {
+    "3": "Hapana, asante. Nimeshiba.",
+    "4": "Naomba bili.",
+    "5": "Kilikuwa kitamu sana."
+  },
+  "mission": "Baada ya mlo wako ujao, sema ulikuwaje. Kisha mwombe mhudumu wa kufikirika akuletee bili."
+}

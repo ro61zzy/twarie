@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Matunda na mboga",
+  "setting": "Mei yuko sokoni na kikapu kitupu. Njeri anauza matunda na mboga.",
+  "scene": {
+    "1": "Ningependa nyanya, tafadhali.",
+    "2": "Kilo moja?",
+    "3": "Nusu kilo, tafadhali.",
+    "4": "Kitu kingine?",
+    "5": "Ndizi ni tamu?",
+    "6": "Tamu sana. Onja moja!",
+    "7": "Ni hayo tu, asante."
+  },
+  "phrases": {
+    "f1": { "meaning": "Ningependa nyanya, tafadhali." },
+    "f3": {
+      "meaning": "Nusu kilo, tafadhali.",
+      "note": "\"Gōngjīn\" ni kilo. China, watu hutumia pia \"jīn\", ambayo ni nusu kilo tu. Hakikisha umesikia ipi!"
+    },
+    "f4": { "meaning": "Kitu kingine?" },
+    "f5": { "meaning": "Ndizi ni tamu?" },
+    "f7": { "meaning": "Ni hayo tu, asante." }
+  },
+  "pattern": {
+    "title": "Wǒ xiǎng yào",
+    "explanation": "\"Xiǎng yào\" ni ningependa. \"Yìxiē\" ni kiasi fulani. Jina la kitu halibadiliki, kiwe kimoja au vingi.",
+    "examples": { "1": "Ningependa nyanya.", "2": "Ningependa ndizi.", "3": "Ningependa maji." }
+  },
+  "practice": {
+    "3": "Ningependa nyanya, tafadhali.",
+    "4": "Nusu kilo, tafadhali.",
+    "5": "Ndizi ni tamu?"
+  },
+  "mission": "Fungua jiko lako au nenda sokoni. Omba kwa sauti vitu vitatu unavyoviona, ukianza na \"ningependa\"."
+}

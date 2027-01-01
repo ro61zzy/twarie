@@ -1,0 +1,46 @@
+{
+  "id": "what-i-dont-eat",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Is there meat in this?" },
+    { "id": "2", "speaker": "Wanjiru", "text": "Yes, beef." },
+    { "id": "3", "speaker": "Mei", "text": "I don't eat meat." },
+    { "id": "4", "speaker": "Wanjiru", "text": "We have rice and beans." },
+    { "id": "5", "speaker": "Mei", "text": "I'm allergic to peanuts." },
+    { "id": "6", "speaker": "Wanjiru", "text": "Don't worry, there are no peanuts." }
+  ],
+  "phrases": [
+    { "id": "e1", "text": "Is there meat in this?" },
+    { "id": "e3", "text": "I don't eat meat." },
+    { "id": "e5", "text": "I'm allergic to peanuts." },
+    { "id": "no-peanuts", "text": "There are no peanuts." },
+    { "id": "dont-worry", "text": "Don't worry." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I don't eat meat." },
+    { "id": "2", "text": "I don't eat fish." },
+    { "id": "3", "text": "I don't eat eggs." },
+    { "id": "4", "text": "I don't drink milk." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "e3", "options": ["e3", "e5", "e1"] },
+    { "id": "2", "type": "listen", "phrase": "no-peanuts", "options": ["dont-worry", "e5", "no-peanuts"] },
+    { "id": "3", "type": "order", "words": ["I'm", "allergic", "to", "peanuts."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Is there ___ in this?",
+      "answer": "meat",
+      "options": ["meat", "allergic", "worry"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "I'm ___ to peanuts.",
+      "answer": "allergic",
+      "options": ["meat", "worry", "allergic"]
+    },
+    { "id": "6", "type": "say", "phrase": "e3" }
+  ],
+  "words": ["meat", "beans", "peanuts", "allergy", "there-is-no"]
+}

@@ -350,5 +350,105 @@
   "wiki": {
     "meaning": "week",
     "translation": "I am here for a week."
+  },
+  "nyanya": {
+    "meaning": "tomato",
+    "translation": "The tomatoes are red."
+  },
+  "ndizi": {
+    "meaning": "banana",
+    "translation": "The banana is sweet."
+  },
+  "kilo": {
+    "meaning": "kilo",
+    "translation": "One kilo of rice, please."
+  },
+  "kuonja": {
+    "meaning": "taste",
+    "translation": "Taste this mango."
+  },
+  "mboga": {
+    "meaning": "vegetables",
+    "translation": "I eat vegetables every day."
+  },
+  "mkate": {
+    "meaning": "bread",
+    "translation": "The bread is fresh."
+  },
+  "nyeupe": {
+    "meaning": "white",
+    "translation": "The milk is white."
+  },
+  "pia": {
+    "meaning": "too",
+    "translation": "I want tea too."
+  },
+  "tu": {
+    "meaning": "only",
+    "translation": "I have only one key."
+  },
+  "sukari": {
+    "meaning": "sugar",
+    "translation": "Tea without sugar, please."
+  },
+  "kula": {
+    "meaning": "eat",
+    "translation": "We eat together."
+  },
+  "kunywa": {
+    "meaning": "drink",
+    "translation": "I drink water every day."
+  },
+  "samaki": {
+    "meaning": "fish",
+    "translation": "The fish is fresh."
+  },
+  "wali": {
+    "meaning": "cooked rice",
+    "translation": "I eat rice with beans."
+  },
+  "kuku": {
+    "meaning": "chicken",
+    "translation": "The chicken is delicious."
+  },
+  "nyama": {
+    "meaning": "meat",
+    "translation": "The meat is expensive."
+  },
+  "maharagwe": {
+    "meaning": "beans",
+    "translation": "I like beans."
+  },
+  "karanga": {
+    "meaning": "peanuts",
+    "translation": "There are peanuts in this."
+  },
+  "mzio": {
+    "meaning": "allergy",
+    "translation": "I have an allergy."
+  },
+  "hakuna": {
+    "meaning": "there is no",
+    "translation": "There is no water today."
+  },
+  "bili": {
+    "meaning": "bill",
+    "translation": "Can I pay the bill?"
+  },
+  "kitamu": {
+    "meaning": "delicious",
+    "translation": "Your food is delicious."
+  },
+  "kushiba": {
+    "meaning": "full",
+    "translation": "I've eaten well, I'm full."
+  },
+  "moto": {
+    "meaning": "hot",
+    "translation": "The tea is hot."
+  },
+  "jana": {
+    "meaning": "yesterday",
+    "translation": "I arrived yesterday."
   }
 }

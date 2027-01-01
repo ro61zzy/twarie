@@ -13,6 +13,14 @@ import askingWordsEn from './lessons/asking-words/en.json';
 import askingWordsFr from './lessons/asking-words/fr.json';
 import askingWords from './lessons/asking-words/lesson.json';
 import askingWordsZh from './lessons/asking-words/zh.json';
+import buyingBreadEn from './lessons/buying-bread/en.json';
+import buyingBreadFr from './lessons/buying-bread/fr.json';
+import buyingBread from './lessons/buying-bread/lesson.json';
+import buyingBreadZh from './lessons/buying-bread/zh.json';
+import buyingFruitEn from './lessons/buying-fruit/en.json';
+import buyingFruitFr from './lessons/buying-fruit/fr.json';
+import buyingFruit from './lessons/buying-fruit/lesson.json';
+import buyingFruitZh from './lessons/buying-fruit/zh.json';
 import greetingsEn from './lessons/greetings/en.json';
 import greetingsFr from './lessons/greetings/fr.json';
 import greetings from './lessons/greetings/lesson.json';
@@ -37,6 +45,10 @@ import openingHoursEn from './lessons/opening-hours/en.json';
 import openingHoursFr from './lessons/opening-hours/fr.json';
 import openingHours from './lessons/opening-hours/lesson.json';
 import openingHoursZh from './lessons/opening-hours/zh.json';
+import orderingFoodEn from './lessons/ordering-food/en.json';
+import orderingFoodFr from './lessons/ordering-food/fr.json';
+import orderingFood from './lessons/ordering-food/lesson.json';
+import orderingFoodZh from './lessons/ordering-food/zh.json';
 import payingEn from './lessons/paying/en.json';
 import payingFr from './lessons/paying/fr.json';
 import paying from './lessons/paying/lesson.json';
@@ -57,10 +69,18 @@ import tellingTimeEn from './lessons/telling-time/en.json';
 import tellingTimeFr from './lessons/telling-time/fr.json';
 import tellingTime from './lessons/telling-time/lesson.json';
 import tellingTimeZh from './lessons/telling-time/zh.json';
+import theBillEn from './lessons/the-bill/en.json';
+import theBillFr from './lessons/the-bill/fr.json';
+import theBill from './lessons/the-bill/lesson.json';
+import theBillZh from './lessons/the-bill/zh.json';
 import tooExpensiveEn from './lessons/too-expensive/en.json';
 import tooExpensiveFr from './lessons/too-expensive/fr.json';
 import tooExpensive from './lessons/too-expensive/lesson.json';
 import tooExpensiveZh from './lessons/too-expensive/zh.json';
+import whatIDontEatEn from './lessons/what-i-dont-eat/en.json';
+import whatIDontEatFr from './lessons/what-i-dont-eat/fr.json';
+import whatIDontEat from './lessons/what-i-dont-eat/lesson.json';
+import whatIDontEatZh from './lessons/what-i-dont-eat/zh.json';
 import whereIsItEn from './lessons/where-is-it/en.json';
 import whereIsItFr from './lessons/where-is-it/fr.json';
 import whereIsIt from './lessons/where-is-it/lesson.json';
@@ -136,6 +156,26 @@ export const swahili: Course = {
     {
       lesson: openingHours as Lesson,
       explanations: { en: openingHoursEn, fr: openingHoursFr, zh: openingHoursZh },
+    },
+    {
+      lesson: buyingFruit as Lesson,
+      explanations: { en: buyingFruitEn, fr: buyingFruitFr, zh: buyingFruitZh },
+    },
+    {
+      lesson: buyingBread as Lesson,
+      explanations: { en: buyingBreadEn, fr: buyingBreadFr, zh: buyingBreadZh },
+    },
+    {
+      lesson: orderingFood as Lesson,
+      explanations: { en: orderingFoodEn, fr: orderingFoodFr, zh: orderingFoodZh },
+    },
+    {
+      lesson: whatIDontEat as Lesson,
+      explanations: { en: whatIDontEatEn, fr: whatIDontEatFr, zh: whatIDontEatZh },
+    },
+    {
+      lesson: theBill as Lesson,
+      explanations: { en: theBillEn, fr: theBillFr, zh: theBillZh },
     },
   ],
 };

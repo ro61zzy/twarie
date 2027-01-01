@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Acheter du pain",
+  "setting": "Il est tôt. Mei veut du pain pour le petit-déjeuner et s'arrête au kiosque de Juma.",
+  "scene": {
+    "1": "Bonjour. Vous avez du pain ?",
+    "2": "Oui. Blanc ou complet ?",
+    "3": "Complet, s'il vous plaît.",
+    "4": "Vous voulez du lait aussi ?",
+    "5": "Non, juste le pain.",
+    "6": "Voilà. Bonne journée !"
+  },
+  "phrases": {
+    "have-bread": {
+      "meaning": "Vous avez du pain ?",
+      "note": "Un kiosque vend presque tout en petite quantité : un œuf, un peu de sucre, un peu d'huile. Demandez !"
+    },
+    "white-or-brown": { "meaning": "Blanc ou complet ?" },
+    "k4": { "meaning": "Vous voulez du lait aussi ?" },
+    "just-bread": { "meaning": "juste le pain" },
+    "nice-day": { "meaning": "Bonne journée !" }
+  },
+  "pattern": {
+    "title": "Una : vous avez",
+    "explanation": "« Una » veut dire « tu es avec » : « u- » pour toi, « na » pour avec. « J'ai » se dit « nina ». Pour demander, montez la voix à la fin.",
+    "examples": { "1": "Vous avez du pain ?", "2": "Vous avez du lait ?", "3": "Vous avez de l'eau ?", "4": "Vous avez des œufs ?" }
+  },
+  "practice": {
+    "3": "Non, juste le pain.",
+    "4": "Vous avez du pain ?",
+    "5": "Non, juste le pain."
+  },
+  "mission": "Avant votre prochain petit achat, répétez en chemin : saluez, demandez « vous avez… ? » et souhaitez une bonne journée."
+}

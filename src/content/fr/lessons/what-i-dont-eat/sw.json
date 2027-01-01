@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nisichokula",
+  "setting": "Wanjiku ni mwangalifu kuhusu chakula. Kabla ya kuagiza, anamuuliza Sophie kuna nini kwenye mchuzi.",
+  "scene": {
+    "1": "Hii ina nyama?",
+    "2": "Ndiyo, nyama ya ng'ombe.",
+    "3": "Sili nyama.",
+    "4": "Tuna wali na maharagwe.",
+    "5": "Nina mzio wa karanga.",
+    "6": "Usijali, hakuna karanga."
+  },
+  "phrases": {
+    "e1": { "meaning": "Hii ina nyama?" },
+    "e3": { "meaning": "Sili nyama." },
+    "e5": {
+      "meaning": "Nina mzio wa karanga.",
+      "note": "Kama una mzio wa kweli, andika sentensi hii na uionyeshe. Mikahawa ya Ufaransa lazima iweze kukueleza kuhusu vyakula vyenye mzio."
+    },
+    "no-peanuts": { "meaning": "Hakuna karanga." },
+    "dont-worry": { "meaning": "Usijali." }
+  },
+  "pattern": {
+    "title": "Ne … pas de",
+    "explanation": "Weka \"ne\" kabla ya kitenzi na \"pas\" baada yake. Baada ya \"pas\", \"du\", \"de la\" na \"des\" huwa \"de\", au \"d'\" kabla ya irabu. Watu wakizungumza haraka, \"ne\" hupotea.",
+    "examples": { "1": "Sili nyama.", "2": "Sili samaki.", "3": "Sili mayai.", "4": "Sinywi maziwa." }
+  },
+  "practice": {
+    "3": "Nina mzio wa karanga.",
+    "4": "Hii ina nyama?",
+    "5": "Nina mzio wa karanga."
+  },
+  "mission": "Taja vitu vitatu usivyokula au usivyokunywa. Kama una mzio, andika sentensi hiyo na uihifadhi kwenye simu."
+}

@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "Naomba bili",
+  "setting": "Sahani ni tupu na Mei ana furaha. Ni wakati wa kulipa.",
+  "scene": {
+    "1": "Samahani, naomba bili.",
+    "2": "Mara moja. Chakula kilikuwa kitamu?",
+    "3": "Kilikuwa kitamu sana.",
+    "4": "Ungependa kahawa?",
+    "5": "Hapana, asante. Nimeshiba.",
+    "6": "Karibu tena!"
+  },
+  "phrases": {
+    "bill": {
+      "meaning": "Naomba bili.",
+      "note": "Marafiki wakila pamoja, mara nyingi hushindania kulipa bili yote. Kujitolea kulipa ni sehemu ya utamaduni."
+    },
+    "l3": { "meaning": "Kilikuwa kitamu sana." },
+    "l4": { "meaning": "Ungependa kahawa?" },
+    "full": { "meaning": "Nimeshiba." },
+    "l6": { "meaning": "Karibu tena!" }
+  },
+  "pattern": {
+    "title": "Neno la wakati hufanya kazi",
+    "explanation": "Linganisha sentensi mbili za kwanza: \"leo\" na \"jana\" tu ndizo zinabadilika. Kichina hakibadilishi maneno mengine. \"Hěn\" huunganisha kitu na sifa yake.",
+    "examples": {
+      "1": "Chakula ni kitamu leo.",
+      "2": "Chakula kilikuwa kitamu jana.",
+      "3": "Chai ni moto sasa.",
+      "4": "Chai ilikuwa moto asubuhi."
+    }
+  },
+  "practice": {
+    "3": "Hapana, asante. Nimeshiba.",
+    "4": "Naomba bili.",
+    "5": "Kilikuwa kitamu sana."
+  },
+  "mission": "Baada ya mlo wako ujao, sema ulikuwaje. Kisha mwombe mhudumu wa kufikirika akuletee bili."
+}

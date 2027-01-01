@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Matunda na mboga",
+  "setting": "Mei yuko sokoni na kikapu kitupu. Njeri anauza matunda na mboga.",
+  "scene": {
+    "1": "Ningependa nyanya, tafadhali.",
+    "2": "Kilo moja?",
+    "3": "Nusu kilo, tafadhali.",
+    "4": "Kitu kingine?",
+    "5": "Ndizi ni tamu?",
+    "6": "Tamu sana. Onja moja!",
+    "7": "Ni hayo tu, asante."
+  },
+  "phrases": {
+    "f1": { "meaning": "Ningependa nyanya, tafadhali.", "note": "\"I'd like\" ni ya heshima kuliko \"I want\"." },
+    "f3": { "meaning": "Nusu kilo, tafadhali." },
+    "f4": { "meaning": "Kitu kingine?" },
+    "f5": { "meaning": "Ndizi ni tamu?" },
+    "f7": { "meaning": "Ni hayo tu, asante." }
+  },
+  "pattern": {
+    "title": "I'd like some…",
+    "explanation": "\"I'd like\" ni kifupi cha \"I would like\", kama \"ningependa\". \"Some\" ni kiasi fulani, bila kusema ni ngapi.",
+    "examples": { "1": "Ningependa nyanya.", "2": "Ningependa ndizi.", "3": "Ningependa maji." }
+  },
+  "practice": {
+    "3": "Ningependa nyanya, tafadhali.",
+    "4": "Nusu kilo, tafadhali.",
+    "5": "Ndizi ni tamu?"
+  },
+  "mission": "Fungua jiko lako au nenda sokoni. Omba kwa sauti vitu vitatu unavyoviona, ukianza na \"ningependa\"."
+}

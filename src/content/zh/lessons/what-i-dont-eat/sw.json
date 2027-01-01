@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nisichokula",
+  "setting": "Mei ni mwangalifu kuhusu chakula. Kabla ya kuagiza, anamuuliza Wanjiru kuna nini kwenye mchuzi.",
+  "scene": {
+    "1": "Hii ina nyama?",
+    "2": "Ndiyo, nyama ya ng'ombe.",
+    "3": "Sili nyama.",
+    "4": "Tuna wali na maharagwe.",
+    "5": "Nina mzio wa karanga.",
+    "6": "Usijali, hakuna karanga."
+  },
+  "phrases": {
+    "e1": { "meaning": "Hii ina nyama?" },
+    "e3": {
+      "meaning": "Sili nyama.",
+      "note": "\"Ròu\" peke yake mara nyingi ni nguruwe. Kuwa wazi: \"niúròu\" ni ng'ombe, \"jīròu\" ni kuku, \"zhūròu\" ni nguruwe."
+    },
+    "e5": { "meaning": "Nina mzio wa karanga." },
+    "no-peanuts": { "meaning": "Hakuna karanga." },
+    "dont-worry": { "meaning": "Usijali." }
+  },
+  "pattern": {
+    "title": "Ongeza bù tu",
+    "explanation": "Weka \"bù\" kabla ya kitenzi: \"chī\", kula, \"bù chī\", kutokula. \"Kuwa na\" pekee ni tofauti: \"méiyǒu\", kamwe si \"bù yǒu\".",
+    "examples": { "1": "Sili nyama.", "2": "Sili samaki.", "3": "Sili mayai.", "4": "Sinywi maziwa." }
+  },
+  "practice": {
+    "3": "Nina mzio wa karanga.",
+    "4": "Hii ina nyama?",
+    "5": "Nina mzio wa karanga."
+  },
+  "mission": "Taja vitu vitatu usivyokula au usivyokunywa. Kama una mzio, andika sentensi hiyo na uihifadhi kwenye simu."
+}

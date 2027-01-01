@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Kwenye mkahawa",
+  "setting": "Mei ameketi kula chakula cha mchana na haelewi menyu. Wanjiru anakuja kuchukua oda.",
+  "scene": {
+    "1": "Ungependa kula nini?",
+    "2": "Unapendekeza nini?",
+    "3": "Samaki na ugali ni tamu sana.",
+    "4": "Nitakula samaki, tafadhali.",
+    "5": "Na utakunywa nini?",
+    "6": "Maji, tafadhali.",
+    "7": "Karibu chakula!"
+  },
+  "phrases": {
+    "r1": { "meaning": "Ungependa kula nini?" },
+    "r2": { "meaning": "Unapendekeza nini?", "note": "Swali zuri popote: huhitaji kuelewa menyu." },
+    "r4": { "meaning": "Nitakula samaki, tafadhali." },
+    "r5": { "meaning": "Na utakunywa nini?" },
+    "r7": { "meaning": "Karibu chakula!" }
+  },
+  "pattern": {
+    "title": "I'll have…",
+    "explanation": "\"I'll\" ni kifupi cha \"I will\", kama \"-ta-\". Kwa chakula na vinywaji, Kiingereza hutumia \"have\" kwa vyote viwili.",
+    "examples": { "1": "Nitakula samaki.", "2": "Nitakula kuku.", "3": "Nitakula wali.", "4": "Nitakunywa chai." }
+  },
+  "practice": {
+    "3": "Ungependa kula nini?",
+    "4": "Ungependa kula nini?",
+    "5": "Na utakunywa nini?"
+  },
+  "mission": "Kabla ya mlo wako ujao, uagize kwa sauti kana kwamba uko mkahawani. Agiza na kinywaji."
+}

@@ -14,7 +14,11 @@
     "stage": "before-you-go",
     "lessons": ["one-to-ten", "too-expensive", "paying", "telling-time", "opening-hours"]
   },
-  { "id": "food", "stage": "settling-in", "lessons": [] },
+  {
+    "id": "food",
+    "stage": "settling-in",
+    "lessons": ["buying-fruit", "buying-bread", "ordering-food", "what-i-dont-eat", "the-bill"]
+  },
   { "id": "introducing-yourself", "stage": "settling-in", "lessons": [] },
   { "id": "home", "stage": "settling-in", "lessons": [] },
   { "id": "paperwork", "stage": "settling-in", "lessons": [] },

@@ -350,5 +350,105 @@
   "week": {
     "meaning": "wiki",
     "translation": "Niko hapa kwa wiki moja."
+  },
+  "tomato": {
+    "meaning": "nyanya",
+    "translation": "Nyanya ni nyekundu."
+  },
+  "banana": {
+    "meaning": "ndizi",
+    "translation": "Ndizi ni tamu."
+  },
+  "kilo": {
+    "meaning": "kilo",
+    "translation": "Kilo moja ya mchele, tafadhali."
+  },
+  "taste": {
+    "meaning": "kuonja",
+    "translation": "Onja embe hili."
+  },
+  "vegetables": {
+    "meaning": "mboga",
+    "translation": "Ninakula mboga kila siku."
+  },
+  "bread": {
+    "meaning": "mkate",
+    "translation": "Mkate ni safi."
+  },
+  "white": {
+    "meaning": "nyeupe",
+    "translation": "Maziwa ni meupe."
+  },
+  "too": {
+    "meaning": "pia",
+    "translation": "Mimi pia ninataka chai."
+  },
+  "only": {
+    "meaning": "tu",
+    "translation": "Nina ufunguo mmoja tu."
+  },
+  "sugar": {
+    "meaning": "sukari",
+    "translation": "Chai bila sukari, tafadhali."
+  },
+  "eat": {
+    "meaning": "kula",
+    "translation": "Tunakula pamoja."
+  },
+  "drink": {
+    "meaning": "kunywa",
+    "translation": "Ninakunywa maji kila siku."
+  },
+  "fish": {
+    "meaning": "samaki",
+    "translation": "Samaki ni mbichi."
+  },
+  "rice": {
+    "meaning": "wali",
+    "translation": "Ninakula wali na maharagwe."
+  },
+  "chicken": {
+    "meaning": "kuku",
+    "translation": "Kuku ni mtamu sana."
+  },
+  "meat": {
+    "meaning": "nyama",
+    "translation": "Nyama ni ghali."
+  },
+  "beans": {
+    "meaning": "maharagwe",
+    "translation": "Ninapenda maharagwe."
+  },
+  "peanuts": {
+    "meaning": "karanga",
+    "translation": "Hii ina karanga."
+  },
+  "allergy": {
+    "meaning": "mzio",
+    "translation": "Nina mzio."
+  },
+  "there-is-no": {
+    "meaning": "hakuna",
+    "translation": "Hakuna maji leo."
+  },
+  "bill": {
+    "meaning": "bili",
+    "translation": "Ninaweza kulipa bili?"
+  },
+  "delicious": {
+    "meaning": "kitamu",
+    "translation": "Chakula chako ni kitamu."
+  },
+  "full": {
+    "meaning": "kushiba",
+    "translation": "Nimekula vizuri, nimeshiba."
+  },
+  "hot": {
+    "meaning": "moto",
+    "translation": "Chai ni moto."
+  },
+  "yesterday": {
+    "meaning": "jana",
+    "translation": "Nilifika jana."
   }
 }

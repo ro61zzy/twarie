@@ -1,0 +1,34 @@
+{
+  "id": "buying-bread",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Hello. Do you have bread?" },
+    { "id": "2", "speaker": "Juma", "text": "Yes. White or brown?" },
+    { "id": "3", "speaker": "Mei", "text": "Brown, please." },
+    { "id": "4", "speaker": "Juma", "text": "Would you like milk too?" },
+    { "id": "5", "speaker": "Mei", "text": "No, just the bread." },
+    { "id": "6", "speaker": "Juma", "text": "Here you are. Have a nice day!" }
+  ],
+  "phrases": [
+    { "id": "have-bread", "text": "Do you have bread?" },
+    { "id": "white-or-brown", "text": "White or brown?" },
+    { "id": "k4", "text": "Would you like milk too?" },
+    { "id": "just-bread", "text": "just the bread" },
+    { "id": "nice-day", "text": "Have a nice day!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Do you have bread?" },
+    { "id": "2", "text": "Do you have milk?" },
+    { "id": "3", "text": "Do you have water?" },
+    { "id": "4", "text": "Do you have eggs?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "just-bread", "options": ["have-bread", "just-bread", "k4"] },
+    { "id": "2", "type": "listen", "phrase": "nice-day", "options": ["nice-day", "white-or-brown", "k4"] },
+    { "id": "3", "type": "order", "words": ["No,", "just", "the", "bread."] },
+    { "id": "4", "type": "fill", "text": "Do you ___ bread?", "answer": "have", "options": ["have", "like", "too"] },
+    { "id": "5", "type": "fill", "text": "No, ___ the bread.", "answer": "just", "options": ["have", "too", "just"] },
+    { "id": "6", "type": "say", "phrase": "have-bread" }
+  ],
+  "words": ["bread", "white", "too", "only", "sugar"]
+}

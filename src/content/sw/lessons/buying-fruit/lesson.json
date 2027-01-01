@@ -1,0 +1,34 @@
+{
+  "id": "buying-fruit",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Ningependa nyanya, tafadhali." },
+    { "id": "2", "speaker": "Njeri", "text": "Kilo moja?" },
+    { "id": "3", "speaker": "Mei", "text": "Nusu kilo, tafadhali." },
+    { "id": "4", "speaker": "Njeri", "text": "Kitu kingine?" },
+    { "id": "5", "speaker": "Mei", "text": "Ndizi ni tamu?" },
+    { "id": "6", "speaker": "Njeri", "text": "Tamu sana. Onja moja!" },
+    { "id": "7", "speaker": "Mei", "text": "Ni hayo tu, asante." }
+  ],
+  "phrases": [
+    { "id": "f1", "text": "Ningependa nyanya, tafadhali." },
+    { "id": "f3", "text": "Nusu kilo, tafadhali." },
+    { "id": "f4", "text": "Kitu kingine?" },
+    { "id": "f5", "text": "Ndizi ni tamu?" },
+    { "id": "f7", "text": "Ni hayo tu, asante." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Ningependa nyanya." },
+    { "id": "2", "text": "Ningependa ndizi." },
+    { "id": "3", "text": "Ningependa maji." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "f4", "options": ["f4", "f5", "f7"] },
+    { "id": "2", "type": "listen", "phrase": "f3", "options": ["f1", "f3", "f4"] },
+    { "id": "3", "type": "order", "words": ["Ningependa", "nyanya,", "tafadhali."] },
+    { "id": "4", "type": "fill", "text": "___ kilo, tafadhali.", "answer": "Nusu", "options": ["Tamu", "Nusu", "Kitu"] },
+    { "id": "5", "type": "fill", "text": "Ndizi ni ___?", "answer": "tamu", "options": ["nusu", "tafadhali", "tamu"] },
+    { "id": "6", "type": "say", "phrase": "f1" }
+  ],
+  "words": ["nyanya", "ndizi", "kilo", "kuonja", "mboga"]
+}

@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Fruit and vegetables",
+  "setting": "Wanjiku is at the market with an empty basket. Nadia sells fruit and vegetables.",
+  "scene": {
+    "1": "I'd like some tomatoes, please.",
+    "2": "One kilo?",
+    "3": "Half a kilo, please.",
+    "4": "Anything else?",
+    "5": "Are the bananas sweet?",
+    "6": "Very sweet. Taste one!",
+    "7": "That's all, thank you."
+  },
+  "phrases": {
+    "f1": { "meaning": "I'd like some tomatoes, please." },
+    "f3": { "meaning": "Half a kilo, please." },
+    "f4": { "meaning": "Anything else?", "note": "Word for word, \"and with this?\". You will hear it in every shop." },
+    "f5": { "meaning": "Are the bananas sweet?" },
+    "f7": { "meaning": "That's all, thank you." }
+  },
+  "pattern": {
+    "title": "Je voudrais des…",
+    "explanation": "\"Je voudrais\" is I would like. \"Some\" changes with the thing: \"des\" for several, \"du\" or \"de la\" for an amount, \"de l'\" before a vowel.",
+    "examples": { "1": "I'd like some tomatoes.", "2": "I'd like some bananas.", "3": "I'd like some water." }
+  },
+  "practice": {
+    "3": "I'd like some tomatoes, please.",
+    "4": "Half a kilo, please.",
+    "5": "Are the bananas sweet?"
+  },
+  "mission": "Open your kitchen or visit a market. Ask aloud for three things you see, starting with \"I'd like\"."
+}

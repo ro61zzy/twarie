@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Buying bread",
+  "setting": "It is early. Wanjiku needs bread for breakfast and walks into Luc's bakery.",
+  "scene": {
+    "1": "Hello. Do you have bread?",
+    "2": "Yes. White or brown?",
+    "3": "Brown, please.",
+    "4": "Would you like a croissant too?",
+    "5": "No, just the bread.",
+    "6": "Here you are. Have a nice day!"
+  },
+  "phrases": {
+    "have-bread": {
+      "meaning": "Do you have bread?",
+      "note": "Say \"bonjour\" before you ask for anything. Starting with your order sounds rude in France."
+    },
+    "white-or-brown": { "meaning": "White or brown?" },
+    "k4": { "meaning": "Would you like a croissant too?" },
+    "just-bread": { "meaning": "just the bread" },
+    "nice-day": { "meaning": "Have a nice day!" }
+  },
+  "pattern": {
+    "title": "Vous avez du…?",
+    "explanation": "\"Vous avez\" is you have. Then \"du\" (pain, lait), \"de l'\" before a vowel (eau), \"des\" for several (œufs). Learn the small word together with the food.",
+    "examples": { "1": "Do you have bread?", "2": "Do you have milk?", "3": "Do you have water?", "4": "Do you have eggs?" }
+  },
+  "practice": {
+    "3": "No, just the bread.",
+    "4": "Do you have bread?",
+    "5": "No, just the bread."
+  },
+  "mission": "Next time you buy something small, rehearse it on the way: greet, ask \"do you have…?\", and wish them a nice day."
+}

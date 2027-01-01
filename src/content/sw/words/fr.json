@@ -350,5 +350,105 @@
   "wiki": {
     "meaning": "semaine",
     "translation": "Je suis ici pour une semaine."
+  },
+  "nyanya": {
+    "meaning": "tomate",
+    "translation": "Les tomates sont rouges."
+  },
+  "ndizi": {
+    "meaning": "banane",
+    "translation": "La banane est sucrée."
+  },
+  "kilo": {
+    "meaning": "kilo",
+    "translation": "Un kilo de riz, s'il vous plaît."
+  },
+  "kuonja": {
+    "meaning": "goûter",
+    "translation": "Goûtez cette mangue."
+  },
+  "mboga": {
+    "meaning": "légumes",
+    "translation": "Je mange des légumes tous les jours."
+  },
+  "mkate": {
+    "meaning": "pain",
+    "translation": "Le pain est frais."
+  },
+  "nyeupe": {
+    "meaning": "blanc",
+    "translation": "Le lait est blanc."
+  },
+  "pia": {
+    "meaning": "aussi",
+    "translation": "Je veux du thé aussi."
+  },
+  "tu": {
+    "meaning": "seulement",
+    "translation": "J'ai seulement une clé."
+  },
+  "sukari": {
+    "meaning": "sucre",
+    "translation": "Un thé sans sucre, s'il vous plaît."
+  },
+  "kula": {
+    "meaning": "manger",
+    "translation": "Nous mangeons ensemble."
+  },
+  "kunywa": {
+    "meaning": "boire",
+    "translation": "Je bois de l'eau tous les jours."
+  },
+  "samaki": {
+    "meaning": "poisson",
+    "translation": "Le poisson est frais."
+  },
+  "wali": {
+    "meaning": "riz cuit",
+    "translation": "Je mange du riz avec des haricots."
+  },
+  "kuku": {
+    "meaning": "poulet",
+    "translation": "Le poulet est délicieux."
+  },
+  "nyama": {
+    "meaning": "viande",
+    "translation": "La viande est chère."
+  },
+  "maharagwe": {
+    "meaning": "haricots",
+    "translation": "J'aime les haricots."
+  },
+  "karanga": {
+    "meaning": "cacahuètes",
+    "translation": "Il y a des cacahuètes dedans."
+  },
+  "mzio": {
+    "meaning": "allergie",
+    "translation": "J'ai une allergie."
+  },
+  "hakuna": {
+    "meaning": "il n'y a pas",
+    "translation": "Il n'y a pas d'eau aujourd'hui."
+  },
+  "bili": {
+    "meaning": "addition",
+    "translation": "Je peux payer l'addition ?"
+  },
+  "kitamu": {
+    "meaning": "délicieux",
+    "translation": "Votre plat est délicieux."
+  },
+  "kushiba": {
+    "meaning": "ne plus avoir faim",
+    "translation": "J'ai bien mangé, je n'ai plus faim."
+  },
+  "moto": {
+    "meaning": "chaud",
+    "translation": "Le thé est chaud."
+  },
+  "jana": {
+    "meaning": "hier",
+    "translation": "Je suis arrivé hier."
   }
 }

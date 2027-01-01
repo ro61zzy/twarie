@@ -1,0 +1,46 @@
+{
+  "id": "buying-fruit",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Je voudrais des tomates, s'il vous plaît." },
+    { "id": "2", "speaker": "Nadia", "text": "Un kilo ?" },
+    { "id": "3", "speaker": "Wanjiku", "text": "Un demi-kilo, s'il vous plaît." },
+    { "id": "4", "speaker": "Nadia", "text": "Et avec ceci ?" },
+    { "id": "5", "speaker": "Wanjiku", "text": "Les bananes sont sucrées ?" },
+    { "id": "6", "speaker": "Nadia", "text": "Très sucrées. Goûtez !" },
+    { "id": "7", "speaker": "Wanjiku", "text": "Ce sera tout, merci." }
+  ],
+  "phrases": [
+    { "id": "f1", "text": "Je voudrais des tomates, s'il vous plaît." },
+    { "id": "f3", "text": "Un demi-kilo, s'il vous plaît." },
+    { "id": "f4", "text": "Et avec ceci ?" },
+    { "id": "f5", "text": "Les bananes sont sucrées ?" },
+    { "id": "f7", "text": "Ce sera tout, merci." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Je voudrais des tomates." },
+    { "id": "2", "text": "Je voudrais des bananes." },
+    { "id": "3", "text": "Je voudrais de l'eau." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "f4", "options": ["f4", "f5", "f7"] },
+    { "id": "2", "type": "listen", "phrase": "f3", "options": ["f1", "f3", "f4"] },
+    { "id": "3", "type": "order", "words": ["Je", "voudrais", "des", "tomates,", "s'il", "vous", "plaît."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Un ___, s'il vous plaît.",
+      "answer": "demi-kilo",
+      "options": ["sucrées", "tomates", "demi-kilo"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Les bananes sont ___ ?",
+      "answer": "sucrées",
+      "options": ["sucrées", "voudrais", "merci"]
+    },
+    { "id": "6", "type": "say", "phrase": "f1" }
+  ],
+  "words": ["aimer", "mauvais", "le-la-les"]
+}

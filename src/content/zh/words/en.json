@@ -350,5 +350,105 @@
   "week": {
     "meaning": "week",
     "translation": "I am staying here for a week."
+  },
+  "tomato": {
+    "meaning": "tomato",
+    "translation": "The tomatoes are red."
+  },
+  "banana": {
+    "meaning": "banana",
+    "translation": "The banana is sweet."
+  },
+  "kilo": {
+    "meaning": "kilo",
+    "translation": "One kilo of rice, please."
+  },
+  "taste": {
+    "meaning": "taste",
+    "translation": "Taste this mango."
+  },
+  "vegetables": {
+    "meaning": "vegetables",
+    "translation": "I eat vegetables every day."
+  },
+  "bread": {
+    "meaning": "bread",
+    "translation": "The bread is fresh."
+  },
+  "white": {
+    "meaning": "white",
+    "translation": "The milk is white."
+  },
+  "too": {
+    "meaning": "too",
+    "translation": "I want tea too."
+  },
+  "only": {
+    "meaning": "only",
+    "translation": "I have only one key."
+  },
+  "sugar": {
+    "meaning": "sugar",
+    "translation": "Tea without sugar, please."
+  },
+  "eat": {
+    "meaning": "eat",
+    "translation": "We eat together."
+  },
+  "drink": {
+    "meaning": "drink",
+    "translation": "I drink water every day."
+  },
+  "fish": {
+    "meaning": "fish",
+    "translation": "The fish is fresh."
+  },
+  "rice": {
+    "meaning": "rice",
+    "translation": "I eat rice with beans."
+  },
+  "chicken": {
+    "meaning": "chicken",
+    "translation": "The chicken is delicious."
+  },
+  "meat": {
+    "meaning": "meat",
+    "translation": "The meat is expensive."
+  },
+  "beans": {
+    "meaning": "beans",
+    "translation": "I like beans."
+  },
+  "peanuts": {
+    "meaning": "peanuts",
+    "translation": "There are peanuts in this."
+  },
+  "allergy": {
+    "meaning": "allergy",
+    "translation": "I have an allergy."
+  },
+  "there-is-no": {
+    "meaning": "there is no",
+    "translation": "There is no water today."
+  },
+  "bill": {
+    "meaning": "bill",
+    "translation": "Can I pay the bill?"
+  },
+  "delicious": {
+    "meaning": "delicious",
+    "translation": "Your food is delicious."
+  },
+  "full": {
+    "meaning": "full",
+    "translation": "I've eaten well, I'm full."
+  },
+  "hot": {
+    "meaning": "hot",
+    "translation": "The tea is hot."
+  },
+  "yesterday": {
+    "meaning": "yesterday",
+    "translation": "I arrived yesterday."
   }
 }

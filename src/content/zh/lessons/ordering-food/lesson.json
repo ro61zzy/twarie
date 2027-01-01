@@ -1,0 +1,58 @@
+{
+  "id": "ordering-food",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiru", "text": "您想吃什么？", "reading": "Nín xiǎng chī shénme?" },
+    { "id": "2", "speaker": "Mei", "text": "您推荐什么？", "reading": "Nín tuījiàn shénme?" },
+    { "id": "3", "speaker": "Wanjiru", "text": "鱼配乌伽黎很好吃。", "reading": "Yú pèi wūjiālí hěn hǎochī." },
+    { "id": "4", "speaker": "Mei", "text": "我要鱼，谢谢。", "reading": "Wǒ yào yú, xièxie." },
+    { "id": "5", "speaker": "Wanjiru", "text": "您喝什么？", "reading": "Nín hē shénme?" },
+    { "id": "6", "speaker": "Mei", "text": "水，谢谢。", "reading": "Shuǐ, xièxie." },
+    { "id": "7", "speaker": "Wanjiru", "text": "请慢用！", "reading": "Qǐng màn yòng!" }
+  ],
+  "phrases": [
+    { "id": "r1", "text": "您想吃什么？", "reading": "Nín xiǎng chī shénme?" },
+    { "id": "r2", "text": "您推荐什么？", "reading": "Nín tuījiàn shénme?" },
+    { "id": "r4", "text": "我要鱼，谢谢。", "reading": "Wǒ yào yú, xièxie." },
+    { "id": "r5", "text": "您喝什么？", "reading": "Nín hē shénme?" },
+    { "id": "r7", "text": "请慢用！", "reading": "Qǐng màn yòng!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我要鱼。", "reading": "Wǒ yào yú." },
+    { "id": "2", "text": "我要鸡肉。", "reading": "Wǒ yào jīròu." },
+    { "id": "3", "text": "我要米饭。", "reading": "Wǒ yào mǐfàn." },
+    { "id": "4", "text": "我要茶。", "reading": "Wǒ yào chá." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "r5", "options": ["r1", "r5", "r2"] },
+    { "id": "2", "type": "listen", "phrase": "r4", "options": ["r4", "r7", "r2"] },
+    { "id": "3", "type": "order", "words": ["您", "想", "吃", "什么？"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "您想___什么？",
+      "reading": "Nín xiǎng ___ shénme?",
+      "answer": "吃",
+      "options": ["水", "吃", "喝"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "您___什么？",
+      "reading": "Nín ___ shénme?",
+      "answer": "喝",
+      "options": ["喝", "吃", "鱼"]
+    },
+    { "id": "6", "type": "say", "phrase": "r2" }
+  ],
+  "readings": {
+    "您": "nín",
+    "想": "xiǎng",
+    "吃": "chī",
+    "什么？": "shénme?",
+    "喝": "hē",
+    "水": "shuǐ",
+    "鱼": "yú"
+  },
+  "words": ["eat", "drink", "fish", "rice", "chicken"]
+}

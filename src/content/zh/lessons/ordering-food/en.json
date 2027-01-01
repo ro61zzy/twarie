@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "At the restaurant",
+  "setting": "Mei sits down for lunch and can't read the menu. Wanjiru comes to take the order.",
+  "scene": {
+    "1": "What would you like to eat?",
+    "2": "What do you recommend?",
+    "3": "The fish with ugali is very good.",
+    "4": "I'll have the fish, please.",
+    "5": "And what will you drink?",
+    "6": "Water, please.",
+    "7": "Enjoy your meal!"
+  },
+  "phrases": {
+    "r1": { "meaning": "What would you like to eat?" },
+    "r2": { "meaning": "What do you recommend?" },
+    "r4": { "meaning": "I'll have the fish, please." },
+    "r5": { "meaning": "And what will you drink?" },
+    "r7": { "meaning": "Enjoy your meal!", "note": "Word for word, \"please use slowly\": take your time and enjoy it." }
+  },
+  "pattern": {
+    "title": "Wǒ yào…",
+    "explanation": "\"Yào\" is want. In a restaurant \"wǒ yào\" is normal and not rude. The same word works for food and drinks.",
+    "examples": { "1": "I'll have the fish.", "2": "I'll have the chicken.", "3": "I'll have the rice.", "4": "I'll have tea." }
+  },
+  "practice": {
+    "3": "What would you like to eat?",
+    "4": "What would you like to eat?",
+    "5": "And what will you drink?"
+  },
+  "mission": "At your next meal, order it aloud before you eat, as if you were in a restaurant. Order the drink too."
+}

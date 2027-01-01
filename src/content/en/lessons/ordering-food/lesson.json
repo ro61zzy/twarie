@@ -1,0 +1,47 @@
+{
+  "id": "ordering-food",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiru", "text": "What would you like to eat?" },
+    { "id": "2", "speaker": "Mei", "text": "What do you recommend?" },
+    { "id": "3", "speaker": "Wanjiru", "text": "The fish with ugali is very good." },
+    { "id": "4", "speaker": "Mei", "text": "I'll have the fish, please." },
+    { "id": "5", "speaker": "Wanjiru", "text": "And what will you drink?" },
+    { "id": "6", "speaker": "Mei", "text": "Water, please." },
+    { "id": "7", "speaker": "Wanjiru", "text": "Enjoy your meal!" }
+  ],
+  "phrases": [
+    { "id": "r1", "text": "What would you like to eat?" },
+    { "id": "r2", "text": "What do you recommend?" },
+    { "id": "r4", "text": "I'll have the fish, please." },
+    { "id": "r5", "text": "And what will you drink?" },
+    { "id": "r7", "text": "Enjoy your meal!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I'll have the fish." },
+    { "id": "2", "text": "I'll have the chicken." },
+    { "id": "3", "text": "I'll have the rice." },
+    { "id": "4", "text": "I'll have tea." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "r5", "options": ["r1", "r5", "r2"] },
+    { "id": "2", "type": "listen", "phrase": "r4", "options": ["r4", "r7", "r2"] },
+    { "id": "3", "type": "order", "words": ["What", "would", "you", "like", "to", "eat?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "What would you like to ___?",
+      "answer": "eat",
+      "options": ["water", "eat", "drink"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "And what will you ___?",
+      "answer": "drink",
+      "options": ["eat", "drink", "fish"]
+    },
+    { "id": "6", "type": "say", "phrase": "r2" }
+  ],
+  "words": ["eat", "drink", "fish", "rice", "chicken"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "buying-bread",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "你好。有面包吗？", "reading": "Nǐ hǎo. Yǒu miànbāo ma?" },
+    { "id": "2", "speaker": "Juma", "text": "有。白的还是全麦的？", "reading": "Yǒu. Bái de háishi quánmài de?" },
+    { "id": "3", "speaker": "Mei", "text": "请给我全麦的。", "reading": "Qǐng gěi wǒ quánmài de." },
+    { "id": "4", "speaker": "Juma", "text": "还要牛奶吗？", "reading": "Hái yào niúnǎi ma?" },
+    { "id": "5", "speaker": "Mei", "text": "不用，只要面包。", "reading": "Bú yòng, zhǐ yào miànbāo." },
+    { "id": "6", "speaker": "Juma", "text": "给你。祝你今天愉快！", "reading": "Gěi nǐ. Zhù nǐ jīntiān yúkuài!" }
+  ],
+  "phrases": [
+    { "id": "have-bread", "text": "有面包吗？", "reading": "Yǒu miànbāo ma?" },
+    { "id": "white-or-brown", "text": "白的还是全麦的？", "reading": "Bái de háishi quánmài de?" },
+    { "id": "k4", "text": "还要牛奶吗？", "reading": "Hái yào niúnǎi ma?" },
+    { "id": "just-bread", "text": "只要面包", "reading": "zhǐ yào miànbāo" },
+    { "id": "nice-day", "text": "祝你今天愉快！", "reading": "Zhù nǐ jīntiān yúkuài!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "有面包吗？", "reading": "Yǒu miànbāo ma?" },
+    { "id": "2", "text": "有牛奶吗？", "reading": "Yǒu niúnǎi ma?" },
+    { "id": "3", "text": "有水吗？", "reading": "Yǒu shuǐ ma?" },
+    { "id": "4", "text": "有鸡蛋吗？", "reading": "Yǒu jīdàn ma?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "just-bread", "options": ["have-bread", "just-bread", "k4"] },
+    { "id": "2", "type": "listen", "phrase": "nice-day", "options": ["nice-day", "white-or-brown", "k4"] },
+    { "id": "3", "type": "order", "words": ["不用，", "只", "要", "面包。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "___面包吗？",
+      "reading": "___ miànbāo ma?",
+      "answer": "有",
+      "options": ["有", "给", "只"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "不用，___要面包。",
+      "reading": "Bú yòng, ___ yào miànbāo.",
+      "answer": "只",
+      "options": ["只", "还", "吗"]
+    },
+    { "id": "6", "type": "say", "phrase": "have-bread" }
+  ],
+  "readings": {
+    "不用，": "bú yòng,",
+    "只": "zhǐ",
+    "要": "yào",
+    "面包。": "miànbāo.",
+    "有": "yǒu",
+    "给": "gěi",
+    "还": "hái",
+    "吗": "ma"
+  },
+  "words": ["bread", "white", "too", "only", "sugar"]
+}

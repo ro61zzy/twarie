@@ -350,5 +350,105 @@
   "week": {
     "meaning": "semaine",
     "translation": "Je suis ici pour une semaine."
+  },
+  "tomato": {
+    "meaning": "tomate",
+    "translation": "Les tomates sont rouges."
+  },
+  "banana": {
+    "meaning": "banane",
+    "translation": "La banane est sucrée."
+  },
+  "kilo": {
+    "meaning": "kilo",
+    "translation": "Un kilo de riz, s'il vous plaît."
+  },
+  "taste": {
+    "meaning": "goûter",
+    "translation": "Goûtez cette mangue."
+  },
+  "vegetables": {
+    "meaning": "légumes",
+    "translation": "Je mange des légumes tous les jours."
+  },
+  "bread": {
+    "meaning": "pain",
+    "translation": "Le pain est frais."
+  },
+  "white": {
+    "meaning": "blanc",
+    "translation": "Le lait est blanc."
+  },
+  "too": {
+    "meaning": "aussi",
+    "translation": "Je veux du thé aussi."
+  },
+  "only": {
+    "meaning": "seulement",
+    "translation": "J'ai seulement une clé."
+  },
+  "sugar": {
+    "meaning": "sucre",
+    "translation": "Un thé sans sucre, s'il vous plaît."
+  },
+  "eat": {
+    "meaning": "manger",
+    "translation": "Nous mangeons ensemble."
+  },
+  "drink": {
+    "meaning": "boire",
+    "translation": "Je bois de l'eau tous les jours."
+  },
+  "fish": {
+    "meaning": "poisson",
+    "translation": "Le poisson est frais."
+  },
+  "rice": {
+    "meaning": "riz",
+    "translation": "Je mange du riz avec des haricots."
+  },
+  "chicken": {
+    "meaning": "poulet",
+    "translation": "Le poulet est délicieux."
+  },
+  "meat": {
+    "meaning": "viande",
+    "translation": "La viande est chère."
+  },
+  "beans": {
+    "meaning": "haricots",
+    "translation": "J'aime les haricots."
+  },
+  "peanuts": {
+    "meaning": "cacahuètes",
+    "translation": "Il y a des cacahuètes dedans."
+  },
+  "allergy": {
+    "meaning": "allergie",
+    "translation": "J'ai une allergie."
+  },
+  "there-is-no": {
+    "meaning": "il n'y a pas",
+    "translation": "Il n'y a pas d'eau aujourd'hui."
+  },
+  "bill": {
+    "meaning": "addition",
+    "translation": "Je peux payer l'addition ?"
+  },
+  "delicious": {
+    "meaning": "délicieux",
+    "translation": "Votre plat est délicieux."
+  },
+  "full": {
+    "meaning": "ne plus avoir faim",
+    "translation": "J'ai bien mangé, je n'ai plus faim."
+  },
+  "hot": {
+    "meaning": "chaud",
+    "translation": "Le thé est chaud."
+  },
+  "yesterday": {
+    "meaning": "hier",
+    "translation": "Je suis arrivé hier."
   }
 }

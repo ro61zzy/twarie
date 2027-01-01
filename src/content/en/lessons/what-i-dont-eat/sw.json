@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Nisichokula",
+  "setting": "Mei ni mwangalifu kuhusu chakula. Kabla ya kuagiza, anamuuliza Wanjiru kuna nini kwenye mchuzi.",
+  "scene": {
+    "1": "Hii ina nyama?",
+    "2": "Ndiyo, nyama ya ng'ombe.",
+    "3": "Sili nyama.",
+    "4": "Tuna wali na maharagwe.",
+    "5": "Nina mzio wa karanga.",
+    "6": "Usijali, hakuna karanga."
+  },
+  "phrases": {
+    "e1": { "meaning": "Hii ina nyama?" },
+    "e3": { "meaning": "Sili nyama." },
+    "e5": {
+      "meaning": "Nina mzio wa karanga.",
+      "note": "Kama una mzio, andika sentensi hii na uionyeshe. Usitegemee matamshi peke yake."
+    },
+    "no-peanuts": { "meaning": "Hakuna karanga." },
+    "dont-worry": { "meaning": "Usijali." }
+  },
+  "pattern": {
+    "title": "I don't…",
+    "explanation": "Kukanusha, weka \"don't\" kabla ya kitenzi: \"I eat\", \"I don't eat\". Kitenzi chenyewe hakibadiliki.",
+    "examples": { "1": "Sili nyama.", "2": "Sili samaki.", "3": "Sili mayai.", "4": "Sinywi maziwa." }
+  },
+  "practice": {
+    "3": "Nina mzio wa karanga.",
+    "4": "Hii ina nyama?",
+    "5": "Nina mzio wa karanga."
+  },
+  "mission": "Taja vitu vitatu usivyokula au usivyokunywa. Kama una mzio, andika sentensi hiyo na uihifadhi kwenye simu."
+}

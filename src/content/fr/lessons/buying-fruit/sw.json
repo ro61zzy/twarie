@@ -1,0 +1,32 @@
+{
+  "draft": true,
+  "title": "Matunda na mboga",
+  "setting": "Wanjiku yuko sokoni na kikapu kitupu. Nadia anauza matunda na mboga.",
+  "scene": {
+    "1": "Ningependa nyanya, tafadhali.",
+    "2": "Kilo moja?",
+    "3": "Nusu kilo, tafadhali.",
+    "4": "Kitu kingine?",
+    "5": "Ndizi ni tamu?",
+    "6": "Tamu sana. Onja moja!",
+    "7": "Ni hayo tu, asante."
+  },
+  "phrases": {
+    "f1": { "meaning": "Ningependa nyanya, tafadhali." },
+    "f3": { "meaning": "Nusu kilo, tafadhali." },
+    "f4": { "meaning": "Kitu kingine?", "note": "Neno kwa neno: \"na pamoja na hii?\". Utaisikia katika kila duka." },
+    "f5": { "meaning": "Ndizi ni tamu?" },
+    "f7": { "meaning": "Ni hayo tu, asante." }
+  },
+  "pattern": {
+    "title": "Je voudrais des…",
+    "explanation": "\"Je voudrais\" ni ningependa. Kabla ya kitu huja neno dogo: \"des\" kwa vitu vingi, \"du\" au \"de la\" kwa kiasi, \"de l'\" kabla ya irabu.",
+    "examples": { "1": "Ningependa nyanya.", "2": "Ningependa ndizi.", "3": "Ningependa maji." }
+  },
+  "practice": {
+    "3": "Ningependa nyanya, tafadhali.",
+    "4": "Nusu kilo, tafadhali.",
+    "5": "Ndizi ni tamu?"
+  },
+  "mission": "Fungua jiko lako au nenda sokoni. Omba kwa sauti vitu vitatu unavyoviona, ukianza na \"ningependa\"."
+}

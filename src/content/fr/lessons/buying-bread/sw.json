@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "title": "Kununua mkate",
+  "setting": "Ni asubuhi na mapema. Wanjiku anahitaji mkate wa kifungua kinywa na anaingia kwenye duka la mikate la Luc.",
+  "scene": {
+    "1": "Habari. Una mkate?",
+    "2": "Ndiyo. Mweupe au wa kahawia?",
+    "3": "Wa kahawia, tafadhali.",
+    "4": "Unataka krosanti pia?",
+    "5": "Hapana, mkate tu.",
+    "6": "Haya, chukua. Siku njema!"
+  },
+  "phrases": {
+    "have-bread": {
+      "meaning": "Una mkate?",
+      "note": "Sema \"bonjour\" kabla ya kuomba chochote. Kuanza na ombi moja kwa moja huonekana ni kukosa adabu Ufaransa."
+    },
+    "white-or-brown": { "meaning": "Mweupe au wa kahawia?" },
+    "k4": { "meaning": "Unataka krosanti pia?" },
+    "just-bread": { "meaning": "mkate tu" },
+    "nice-day": { "meaning": "Siku njema!" }
+  },
+  "pattern": {
+    "title": "Vous avez du…?",
+    "explanation": "\"Vous avez\" ni una. Kisha \"du\" (pain, lait), \"de l'\" kabla ya irabu (eau), \"des\" kwa vingi (œufs). Jifunze neno dogo pamoja na chakula.",
+    "examples": { "1": "Una mkate?", "2": "Una maziwa?", "3": "Una maji?", "4": "Una mayai?" }
+  },
+  "practice": {
+    "3": "Hapana, mkate tu.",
+    "4": "Una mkate?",
+    "5": "Hapana, mkate tu."
+  },
+  "mission": "Ukienda kununua kitu kidogo, fanya mazoezi njiani: salimia, uliza \"una…?\", na umtakie siku njema."
+}

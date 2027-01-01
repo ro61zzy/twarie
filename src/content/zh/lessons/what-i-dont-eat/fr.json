@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "Ce que je ne mange pas",
+  "setting": "Mei fait attention à ce qu'elle mange. Avant de commander, elle demande à Wanjiru ce qu'il y a dans le ragoût.",
+  "scene": {
+    "1": "Il y a de la viande dedans ?",
+    "2": "Oui, du bœuf.",
+    "3": "Je ne mange pas de viande.",
+    "4": "Nous avons du riz et des haricots.",
+    "5": "Je suis allergique aux cacahuètes.",
+    "6": "Ne vous inquiétez pas, il n'y a pas de cacahuètes."
+  },
+  "phrases": {
+    "e1": { "meaning": "Il y a de la viande dedans ?" },
+    "e3": {
+      "meaning": "Je ne mange pas de viande.",
+      "note": "« Ròu » seul désigne souvent le porc. Précisez : « niúròu » (bœuf), « jīròu » (poulet), « zhūròu » (porc)."
+    },
+    "e5": { "meaning": "Je suis allergique aux cacahuètes." },
+    "no-peanuts": { "meaning": "Il n'y a pas de cacahuètes." },
+    "dont-worry": { "meaning": "Ne vous inquiétez pas." }
+  },
+  "pattern": {
+    "title": "Ajoutez bù",
+    "explanation": "Mettez « bù » devant le verbe : « chī », manger, « bù chī », ne pas manger. Seul « avoir » est spécial : « méiyǒu », jamais « bù yǒu ».",
+    "examples": {
+      "1": "Je ne mange pas de viande.",
+      "2": "Je ne mange pas de poisson.",
+      "3": "Je ne mange pas d'œufs.",
+      "4": "Je ne bois pas de lait."
+    }
+  },
+  "practice": {
+    "3": "Je suis allergique aux cacahuètes.",
+    "4": "Il y a de la viande dedans ?",
+    "5": "Je suis allergique aux cacahuètes."
+  },
+  "mission": "Dites trois choses que vous ne mangez pas ou ne buvez pas. Si vous êtes allergique, gardez la phrase dans votre téléphone."
+}

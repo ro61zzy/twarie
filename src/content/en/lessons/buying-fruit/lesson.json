@@ -1,0 +1,40 @@
+{
+  "id": "buying-fruit",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "I'd like some tomatoes, please." },
+    { "id": "2", "speaker": "Njeri", "text": "One kilo?" },
+    { "id": "3", "speaker": "Mei", "text": "Half a kilo, please." },
+    { "id": "4", "speaker": "Njeri", "text": "Anything else?" },
+    { "id": "5", "speaker": "Mei", "text": "Are the bananas sweet?" },
+    { "id": "6", "speaker": "Njeri", "text": "Very sweet. Taste one!" },
+    { "id": "7", "speaker": "Mei", "text": "That's all, thank you." }
+  ],
+  "phrases": [
+    { "id": "f1", "text": "I'd like some tomatoes, please." },
+    { "id": "f3", "text": "Half a kilo, please." },
+    { "id": "f4", "text": "Anything else?" },
+    { "id": "f5", "text": "Are the bananas sweet?" },
+    { "id": "f7", "text": "That's all, thank you." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "I'd like some tomatoes." },
+    { "id": "2", "text": "I'd like some bananas." },
+    { "id": "3", "text": "I'd like some water." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "f4", "options": ["f4", "f5", "f7"] },
+    { "id": "2", "type": "listen", "phrase": "f3", "options": ["f1", "f3", "f4"] },
+    { "id": "3", "type": "order", "words": ["I'd", "like", "some", "tomatoes,", "please."] },
+    { "id": "4", "type": "fill", "text": "___ a kilo, please.", "answer": "Half", "options": ["Sweet", "Else", "Half"] },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Are the bananas ___?",
+      "answer": "sweet",
+      "options": ["sweet", "half", "else"]
+    },
+    { "id": "6", "type": "say", "phrase": "f1" }
+  ],
+  "words": ["tomato", "banana", "kilo", "taste", "vegetables"]
+}

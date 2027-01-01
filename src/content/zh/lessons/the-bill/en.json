@@ -1,0 +1,39 @@
+{
+  "draft": true,
+  "title": "The bill, please",
+  "setting": "The plates are empty and Mei is happy. It is time to pay.",
+  "scene": {
+    "1": "Excuse me, the bill, please.",
+    "2": "Right away. Was the food good?",
+    "3": "It was delicious.",
+    "4": "Would you like a coffee?",
+    "5": "No, thank you. I'm full.",
+    "6": "Come again!"
+  },
+  "phrases": {
+    "bill": {
+      "meaning": "The bill, please.",
+      "note": "When friends eat together, people often fight to pay the whole bill. Offering is part of the culture."
+    },
+    "l3": { "meaning": "It was delicious." },
+    "l4": { "meaning": "Would you like a coffee?" },
+    "full": { "meaning": "I'm full." },
+    "l6": { "meaning": "Come again!" }
+  },
+  "pattern": {
+    "title": "The time word does the work",
+    "explanation": "Compare the first two sentences: only \"today\" and \"yesterday\" change. Chinese doesn't change the rest for the past. Also, \"hěn\" links the thing and its quality, with no word for \"is\".",
+    "examples": {
+      "1": "The food is good today.",
+      "2": "The food was good yesterday.",
+      "3": "The tea is hot now.",
+      "4": "The tea was hot this morning."
+    }
+  },
+  "practice": {
+    "3": "No, thank you. I'm full.",
+    "4": "The bill, please.",
+    "5": "It was delicious."
+  },
+  "mission": "After your next meal, say how it was. Then ask an imaginary waiter for the bill."
+}

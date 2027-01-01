@@ -1,0 +1,47 @@
+{
+  "id": "ordering-food",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Sophie", "text": "Que voulez-vous manger ?" },
+    { "id": "2", "speaker": "Wanjiku", "text": "Qu'est-ce que vous me conseillez ?" },
+    { "id": "3", "speaker": "Sophie", "text": "Le poisson avec du riz est très bon." },
+    { "id": "4", "speaker": "Wanjiku", "text": "Je vais prendre le poisson, s'il vous plaît." },
+    { "id": "5", "speaker": "Sophie", "text": "Et que voulez-vous boire ?" },
+    { "id": "6", "speaker": "Wanjiku", "text": "De l'eau, s'il vous plaît." },
+    { "id": "7", "speaker": "Sophie", "text": "Bon appétit !" }
+  ],
+  "phrases": [
+    { "id": "r1", "text": "Que voulez-vous manger ?" },
+    { "id": "r2", "text": "Qu'est-ce que vous me conseillez ?" },
+    { "id": "r4", "text": "Je vais prendre le poisson, s'il vous plaît." },
+    { "id": "r5", "text": "Et que voulez-vous boire ?" },
+    { "id": "r7", "text": "Bon appétit !" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Je vais prendre le poisson." },
+    { "id": "2", "text": "Je vais prendre le poulet." },
+    { "id": "3", "text": "Je vais prendre le riz." },
+    { "id": "4", "text": "Je vais prendre un thé." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "r5", "options": ["r1", "r5", "r2"] },
+    { "id": "2", "type": "listen", "phrase": "r4", "options": ["r4", "r7", "r2"] },
+    { "id": "3", "type": "order", "words": ["Que", "voulez-vous", "manger ?"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Que voulez-vous ___ ?",
+      "answer": "manger",
+      "options": ["manger", "poisson", "boire"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Et que voulez-vous ___ ?",
+      "answer": "boire",
+      "options": ["boire", "prendre", "manger"]
+    },
+    { "id": "6", "type": "say", "phrase": "r2" }
+  ],
+  "words": ["manger", "boire", "une-table"]
+}

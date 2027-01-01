@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "Fruits et légumes",
+  "setting": "Mei est au marché avec un panier vide. Njeri vend des fruits et des légumes.",
+  "scene": {
+    "1": "Je voudrais des tomates, s'il vous plaît.",
+    "2": "Un kilo ?",
+    "3": "Un demi-kilo, s'il vous plaît.",
+    "4": "Et avec ceci ?",
+    "5": "Les bananes sont sucrées ?",
+    "6": "Très sucrées. Goûtez !",
+    "7": "Ce sera tout, merci."
+  },
+  "phrases": {
+    "f1": { "meaning": "Je voudrais des tomates, s'il vous plaît." },
+    "f3": {
+      "meaning": "Un demi-kilo, s'il vous plaît.",
+      "note": "Au marché, on vend souvent par petits tas, pas au poids. Montrez et demandez « hii ni ngapi ? » (c'est combien ?)."
+    },
+    "f4": { "meaning": "Et avec ceci ?" },
+    "f5": { "meaning": "Les bananes sont sucrées ?" },
+    "f7": { "meaning": "Ce sera tout, merci." }
+  },
+  "pattern": {
+    "title": "Ningependa : je voudrais",
+    "explanation": "« Ninapenda » : j'aime. Remplacez « -na- » par « -nge- » et vous obtenez « ningependa », je voudrais. Ensuite, nommez la chose : pas besoin de du, de la ou des.",
+    "examples": { "1": "Je voudrais des tomates.", "2": "Je voudrais des bananes.", "3": "Je voudrais de l'eau." }
+  },
+  "practice": {
+    "3": "Je voudrais des tomates, s'il vous plaît.",
+    "4": "Un demi-kilo, s'il vous plaît.",
+    "5": "Les bananes sont sucrées ?"
+  },
+  "mission": "Ouvrez votre cuisine ou allez au marché. Demandez à voix haute trois choses que vous voyez, avec « je voudrais »."
+}

@@ -350,5 +350,105 @@
   "week": {
     "meaning": "星期",
     "translation": "我在这里住一个星期。"
+  },
+  "tomato": {
+    "meaning": "西红柿",
+    "translation": "西红柿是红色的。"
+  },
+  "banana": {
+    "meaning": "香蕉",
+    "translation": "香蕉很甜。"
+  },
+  "kilo": {
+    "meaning": "公斤",
+    "translation": "请给我一公斤米。"
+  },
+  "taste": {
+    "meaning": "尝",
+    "translation": "尝尝这个芒果。"
+  },
+  "vegetables": {
+    "meaning": "蔬菜",
+    "translation": "我每天吃蔬菜。"
+  },
+  "bread": {
+    "meaning": "面包",
+    "translation": "面包很新鲜。"
+  },
+  "white": {
+    "meaning": "白色",
+    "translation": "牛奶是白色的。"
+  },
+  "too": {
+    "meaning": "也",
+    "translation": "我也要茶。"
+  },
+  "only": {
+    "meaning": "只",
+    "translation": "我只有一把钥匙。"
+  },
+  "sugar": {
+    "meaning": "糖",
+    "translation": "请给我不加糖的茶。"
+  },
+  "eat": {
+    "meaning": "吃",
+    "translation": "我们一起吃。"
+  },
+  "drink": {
+    "meaning": "喝",
+    "translation": "我每天喝水。"
+  },
+  "fish": {
+    "meaning": "鱼",
+    "translation": "鱼很新鲜。"
+  },
+  "rice": {
+    "meaning": "米饭",
+    "translation": "我吃米饭和豆子。"
+  },
+  "chicken": {
+    "meaning": "鸡肉",
+    "translation": "鸡肉很好吃。"
+  },
+  "meat": {
+    "meaning": "肉",
+    "translation": "肉很贵。"
+  },
+  "beans": {
+    "meaning": "豆子",
+    "translation": "我喜欢豆子。"
+  },
+  "peanuts": {
+    "meaning": "花生",
+    "translation": "这里面有花生。"
+  },
+  "allergy": {
+    "meaning": "过敏",
+    "translation": "我过敏。"
+  },
+  "there-is-no": {
+    "meaning": "没有",
+    "translation": "今天没有水。"
+  },
+  "bill": {
+    "meaning": "账单",
+    "translation": "我可以付账单吗？"
+  },
+  "delicious": {
+    "meaning": "好吃",
+    "translation": "你做的菜很好吃。"
+  },
+  "full": {
+    "meaning": "吃饱",
+    "translation": "我吃得很好，吃饱了。"
+  },
+  "hot": {
+    "meaning": "热",
+    "translation": "茶很热。"
+  },
+  "yesterday": {
+    "meaning": "昨天",
+    "translation": "我昨天到的。"
   }
 }

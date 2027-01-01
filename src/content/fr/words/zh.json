@@ -230,5 +230,65 @@
   "une-semaine": {
     "meaning": "星期",
     "translation": "祝你一周愉快！"
+  },
+  "le-la-les": {
+    "meaning": "定冠词，用在特定的事物前",
+    "translation": "我有钥匙。"
+  },
+  "de": {
+    "meaning": "的，从",
+    "translation": "来点咖啡吗？"
+  },
+  "manger": {
+    "meaning": "吃",
+    "translation": "您想吃什么？"
+  },
+  "boire": {
+    "meaning": "喝",
+    "translation": "您想喝什么？"
+  },
+  "faire": {
+    "meaning": "做",
+    "translation": "你明天做什么？"
+  },
+  "mauvais": {
+    "meaning": "坏，不好",
+    "translation": "天气不好。"
+  },
+  "nouveau": {
+    "meaning": "新",
+    "translation": "我是新来的。"
+  },
+  "hier": {
+    "meaning": "昨天",
+    "translation": "我昨天在这里。"
+  },
+  "toujours": {
+    "meaning": "总是",
+    "translation": "她总是说不。"
+  },
+  "une-table": {
+    "meaning": "桌子",
+    "translation": "这张桌子很干净。"
+  },
+  "aimer": {
+    "meaning": "爱，喜欢",
+    "translation": "我也爱你。"
+  },
+  "dans": {
+    "meaning": "在……里面",
+    "translation": "待在房子里。"
+  },
+  "fatigue": {
+    "meaning": "累",
+    "translation": "不，我累了。"
+  },
+  "facile": {
+    "meaning": "容易",
+    "translation": "这很容易。"
+  },
+  "difficile": {
+    "meaning": "难",
+    "translation": "生活很难。"
   }
 }

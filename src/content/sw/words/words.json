@@ -438,5 +438,130 @@
     "id": "wiki",
     "word": "wiki",
     "example": "Niko hapa kwa wiki moja."
+  },
+  {
+    "id": "nyanya",
+    "word": "nyanya",
+    "example": "Nyanya ni nyekundu."
+  },
+  {
+    "id": "ndizi",
+    "word": "ndizi",
+    "example": "Ndizi ni tamu."
+  },
+  {
+    "id": "kilo",
+    "word": "kilo",
+    "example": "Kilo moja ya mchele, tafadhali."
+  },
+  {
+    "id": "kuonja",
+    "word": "kuonja",
+    "example": "Onja embe hili."
+  },
+  {
+    "id": "mboga",
+    "word": "mboga",
+    "example": "Ninakula mboga kila siku."
+  },
+  {
+    "id": "mkate",
+    "word": "mkate",
+    "example": "Mkate ni safi."
+  },
+  {
+    "id": "nyeupe",
+    "word": "nyeupe",
+    "example": "Maziwa ni meupe."
+  },
+  {
+    "id": "pia",
+    "word": "pia",
+    "example": "Mimi pia ninataka chai."
+  },
+  {
+    "id": "tu",
+    "word": "tu",
+    "example": "Nina ufunguo mmoja tu."
+  },
+  {
+    "id": "sukari",
+    "word": "sukari",
+    "example": "Chai bila sukari, tafadhali."
+  },
+  {
+    "id": "kula",
+    "word": "kula",
+    "example": "Tunakula pamoja."
+  },
+  {
+    "id": "kunywa",
+    "word": "kunywa",
+    "example": "Ninakunywa maji kila siku."
+  },
+  {
+    "id": "samaki",
+    "word": "samaki",
+    "example": "Samaki ni mbichi."
+  },
+  {
+    "id": "wali",
+    "word": "wali",
+    "example": "Ninakula wali na maharagwe."
+  },
+  {
+    "id": "kuku",
+    "word": "kuku",
+    "example": "Kuku ni mtamu sana."
+  },
+  {
+    "id": "nyama",
+    "word": "nyama",
+    "example": "Nyama ni ghali."
+  },
+  {
+    "id": "maharagwe",
+    "word": "maharagwe",
+    "example": "Ninapenda maharagwe."
+  },
+  {
+    "id": "karanga",
+    "word": "karanga",
+    "example": "Hii ina karanga."
+  },
+  {
+    "id": "mzio",
+    "word": "mzio",
+    "example": "Nina mzio."
+  },
+  {
+    "id": "hakuna",
+    "word": "hakuna",
+    "example": "Hakuna maji leo."
+  },
+  {
+    "id": "bili",
+    "word": "bili",
+    "example": "Ninaweza kulipa bili?"
+  },
+  {
+    "id": "kitamu",
+    "word": "kitamu",
+    "example": "Chakula chako ni kitamu."
+  },
+  {
+    "id": "kushiba",
+    "word": "kushiba",
+    "example": "Nimekula vizuri, nimeshiba."
+  },
+  {
+    "id": "moto",
+    "word": "moto",
+    "example": "Chai ni moto."
+  },
+  {
+    "id": "jana",
+    "word": "jana",
+    "example": "Nilifika jana."
   }
 ]

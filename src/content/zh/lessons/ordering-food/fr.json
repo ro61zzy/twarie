@@ -1,0 +1,40 @@
+{
+  "draft": true,
+  "title": "Au restaurant",
+  "setting": "Mei s'installe pour déjeuner, mais ne comprend pas la carte. Wanjiru vient prendre la commande.",
+  "scene": {
+    "1": "Que voulez-vous manger ?",
+    "2": "Qu'est-ce que vous me conseillez ?",
+    "3": "Le poisson avec de l'ugali est très bon.",
+    "4": "Je vais prendre le poisson, s'il vous plaît.",
+    "5": "Et que voulez-vous boire ?",
+    "6": "De l'eau, s'il vous plaît.",
+    "7": "Bon appétit !"
+  },
+  "phrases": {
+    "r1": { "meaning": "Que voulez-vous manger ?" },
+    "r2": { "meaning": "Qu'est-ce que vous me conseillez ?" },
+    "r4": { "meaning": "Je vais prendre le poisson, s'il vous plaît." },
+    "r5": { "meaning": "Et que voulez-vous boire ?" },
+    "r7": {
+      "meaning": "Bon appétit !",
+      "note": "Mot à mot : « utilisez lentement, s'il vous plaît », donc prenez votre temps."
+    }
+  },
+  "pattern": {
+    "title": "Wǒ yào…",
+    "explanation": "« Yào » : vouloir. Au restaurant, « wǒ yào » est normal, pas impoli. Il sert pour manger et pour boire.",
+    "examples": {
+      "1": "Je vais prendre le poisson.",
+      "2": "Je vais prendre le poulet.",
+      "3": "Je vais prendre le riz.",
+      "4": "Je vais prendre un thé."
+    }
+  },
+  "practice": {
+    "3": "Que voulez-vous manger ?",
+    "4": "Que voulez-vous manger ?",
+    "5": "Et que voulez-vous boire ?"
+  },
+  "mission": "Avant votre prochain repas, commandez-le à voix haute comme au restaurant. Commandez aussi la boisson."
+}

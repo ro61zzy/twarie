@@ -1,0 +1,58 @@
+{
+  "id": "buying-fruit",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "我想要一些西红柿。", "reading": "Wǒ xiǎng yào yìxiē xīhóngshì." },
+    { "id": "2", "speaker": "Njeri", "text": "一公斤吗？", "reading": "Yì gōngjīn ma?" },
+    { "id": "3", "speaker": "Mei", "text": "请给我半公斤。", "reading": "Qǐng gěi wǒ bàn gōngjīn." },
+    { "id": "4", "speaker": "Njeri", "text": "还要别的吗？", "reading": "Hái yào biéde ma?" },
+    { "id": "5", "speaker": "Mei", "text": "香蕉甜吗？", "reading": "Xiāngjiāo tián ma?" },
+    { "id": "6", "speaker": "Njeri", "text": "很甜。尝一个吧！", "reading": "Hěn tián. Cháng yí gè ba!" },
+    { "id": "7", "speaker": "Mei", "text": "就这些，谢谢。", "reading": "Jiù zhèxiē, xièxie." }
+  ],
+  "phrases": [
+    { "id": "f1", "text": "我想要一些西红柿。", "reading": "Wǒ xiǎng yào yìxiē xīhóngshì." },
+    { "id": "f3", "text": "请给我半公斤。", "reading": "Qǐng gěi wǒ bàn gōngjīn." },
+    { "id": "f4", "text": "还要别的吗？", "reading": "Hái yào biéde ma?" },
+    { "id": "f5", "text": "香蕉甜吗？", "reading": "Xiāngjiāo tián ma?" },
+    { "id": "f7", "text": "就这些，谢谢。", "reading": "Jiù zhèxiē, xièxie." }
+  ],
+  "pattern": [
+    { "id": "1", "text": "我想要一些西红柿。", "reading": "Wǒ xiǎng yào yìxiē xīhóngshì." },
+    { "id": "2", "text": "我想要一些香蕉。", "reading": "Wǒ xiǎng yào yìxiē xiāngjiāo." },
+    { "id": "3", "text": "我想要一些水。", "reading": "Wǒ xiǎng yào yìxiē shuǐ." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "f4", "options": ["f4", "f5", "f7"] },
+    { "id": "2", "type": "listen", "phrase": "f3", "options": ["f1", "f3", "f4"] },
+    { "id": "3", "type": "order", "words": ["我", "想要", "一些", "西红柿。"] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "请给我___公斤。",
+      "reading": "Qǐng gěi wǒ ___ gōngjīn.",
+      "answer": "半",
+      "options": ["半", "别的", "甜"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "香蕉___吗？",
+      "reading": "Xiāngjiāo ___ ma?",
+      "answer": "甜",
+      "options": ["公斤", "半", "甜"]
+    },
+    { "id": "6", "type": "say", "phrase": "f1" }
+  ],
+  "readings": {
+    "我": "wǒ",
+    "想要": "xiǎng yào",
+    "一些": "yìxiē",
+    "西红柿。": "xīhóngshì.",
+    "半": "bàn",
+    "甜": "tián",
+    "别的": "biéde",
+    "公斤": "gōngjīn"
+  },
+  "words": ["tomato", "banana", "kilo", "taste", "vegetables"]
+}

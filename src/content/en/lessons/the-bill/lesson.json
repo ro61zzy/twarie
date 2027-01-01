@@ -1,0 +1,34 @@
+{
+  "id": "the-bill",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Mei", "text": "Excuse me, the bill, please." },
+    { "id": "2", "speaker": "Wanjiru", "text": "Right away. Was the food good?" },
+    { "id": "3", "speaker": "Mei", "text": "It was delicious." },
+    { "id": "4", "speaker": "Wanjiru", "text": "Would you like a coffee?" },
+    { "id": "5", "speaker": "Mei", "text": "No, thank you. I'm full." },
+    { "id": "6", "speaker": "Wanjiru", "text": "Come again!" }
+  ],
+  "phrases": [
+    { "id": "bill", "text": "The bill, please." },
+    { "id": "l3", "text": "It was delicious." },
+    { "id": "l4", "text": "Would you like a coffee?" },
+    { "id": "full", "text": "I'm full." },
+    { "id": "l6", "text": "Come again!" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "The food is good today." },
+    { "id": "2", "text": "The food was good yesterday." },
+    { "id": "3", "text": "The tea is hot now." },
+    { "id": "4", "text": "The tea was hot this morning." }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "full", "options": ["full", "bill", "l6"] },
+    { "id": "2", "type": "listen", "phrase": "l3", "options": ["l4", "l3", "full"] },
+    { "id": "3", "type": "order", "words": ["No,", "thank", "you.", "I'm", "full."] },
+    { "id": "4", "type": "fill", "text": "The ___, please.", "answer": "bill", "options": ["food", "coffee", "bill"] },
+    { "id": "5", "type": "fill", "text": "It ___ delicious.", "answer": "was", "options": ["full", "are", "was"] },
+    { "id": "6", "type": "say", "phrase": "bill" }
+  ],
+  "words": ["bill", "delicious", "full", "hot", "yesterday"]
+}

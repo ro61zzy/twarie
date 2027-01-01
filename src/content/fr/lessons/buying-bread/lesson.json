@@ -1,0 +1,46 @@
+{
+  "id": "buying-bread",
+  "draft": true,
+  "scene": [
+    { "id": "1", "speaker": "Wanjiku", "text": "Bonjour. Vous avez du pain ?" },
+    { "id": "2", "speaker": "Luc", "text": "Oui. Blanc ou complet ?" },
+    { "id": "3", "speaker": "Wanjiku", "text": "Complet, s'il vous plaît." },
+    { "id": "4", "speaker": "Luc", "text": "Vous voulez un croissant aussi ?" },
+    { "id": "5", "speaker": "Wanjiku", "text": "Non, juste le pain." },
+    { "id": "6", "speaker": "Luc", "text": "Voilà. Bonne journée !" }
+  ],
+  "phrases": [
+    { "id": "have-bread", "text": "Vous avez du pain ?" },
+    { "id": "white-or-brown", "text": "Blanc ou complet ?" },
+    { "id": "k4", "text": "Vous voulez un croissant aussi ?" },
+    { "id": "just-bread", "text": "juste le pain" },
+    { "id": "nice-day", "text": "Bonne journée !" }
+  ],
+  "pattern": [
+    { "id": "1", "text": "Vous avez du pain ?" },
+    { "id": "2", "text": "Vous avez du lait ?" },
+    { "id": "3", "text": "Vous avez de l'eau ?" },
+    { "id": "4", "text": "Vous avez des œufs ?" }
+  ],
+  "practice": [
+    { "id": "1", "type": "listen", "phrase": "just-bread", "options": ["have-bread", "just-bread", "k4"] },
+    { "id": "2", "type": "listen", "phrase": "nice-day", "options": ["nice-day", "white-or-brown", "k4"] },
+    { "id": "3", "type": "order", "words": ["Non,", "juste", "le", "pain."] },
+    {
+      "id": "4",
+      "type": "fill",
+      "text": "Vous ___ du pain ?",
+      "answer": "avez",
+      "options": ["voulez", "avez", "juste"]
+    },
+    {
+      "id": "5",
+      "type": "fill",
+      "text": "Non, ___ le pain.",
+      "answer": "juste",
+      "options": ["aussi", "juste", "bonne"]
+    },
+    { "id": "6", "type": "say", "phrase": "have-bread" }
+  ],
+  "words": ["de", "nouveau", "toujours"]
+}

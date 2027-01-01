@@ -1,0 +1,35 @@
+{
+  "draft": true,
+  "title": "At the restaurant",
+  "setting": "Wanjiku sits down for lunch and can't read the menu. Sophie comes to take the order.",
+  "scene": {
+    "1": "What would you like to eat?",
+    "2": "What do you recommend?",
+    "3": "The fish with rice is very good.",
+    "4": "I'll have the fish, please.",
+    "5": "And what will you drink?",
+    "6": "Water, please.",
+    "7": "Enjoy your meal!"
+  },
+  "phrases": {
+    "r1": { "meaning": "What would you like to eat?" },
+    "r2": {
+      "meaning": "What do you recommend?",
+      "note": "Ask for \"le plat du jour\", the dish of the day. It is usually cheaper, and fresh."
+    },
+    "r4": { "meaning": "I'll have the fish, please." },
+    "r5": { "meaning": "And what will you drink?" },
+    "r7": { "meaning": "Enjoy your meal!" }
+  },
+  "pattern": {
+    "title": "Je vais + verb",
+    "explanation": "\"Je vais\" is I'm going. Add a verb and you can talk about the future: \"je vais prendre\", I'm going to take. It works with every verb.",
+    "examples": { "1": "I'll have the fish.", "2": "I'll have the chicken.", "3": "I'll have the rice.", "4": "I'll have tea." }
+  },
+  "practice": {
+    "3": "What would you like to eat?",
+    "4": "What would you like to eat?",
+    "5": "And what will you drink?"
+  },
+  "mission": "At your next meal, order it aloud before you eat, as if you were in a restaurant. Order the drink too."
+}

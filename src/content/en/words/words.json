@@ -438,5 +438,130 @@
     "id": "week",
     "word": "week",
     "example": "I am here for a week."
+  },
+  {
+    "id": "tomato",
+    "word": "tomato",
+    "example": "The tomatoes are red."
+  },
+  {
+    "id": "banana",
+    "word": "banana",
+    "example": "The banana is sweet."
+  },
+  {
+    "id": "kilo",
+    "word": "kilo",
+    "example": "One kilo of rice, please."
+  },
+  {
+    "id": "taste",
+    "word": "taste",
+    "example": "Taste this mango."
+  },
+  {
+    "id": "vegetables",
+    "word": "vegetables",
+    "example": "I eat vegetables every day."
+  },
+  {
+    "id": "bread",
+    "word": "bread",
+    "example": "The bread is fresh."
+  },
+  {
+    "id": "white",
+    "word": "white",
+    "example": "The milk is white."
+  },
+  {
+    "id": "too",
+    "word": "too",
+    "example": "I want tea too."
+  },
+  {
+    "id": "only",
+    "word": "only",
+    "example": "I have only one key."
+  },
+  {
+    "id": "sugar",
+    "word": "sugar",
+    "example": "Tea without sugar, please."
+  },
+  {
+    "id": "eat",
+    "word": "eat",
+    "example": "We eat together."
+  },
+  {
+    "id": "drink",
+    "word": "drink",
+    "example": "I drink water every day."
+  },
+  {
+    "id": "fish",
+    "word": "fish",
+    "example": "The fish is fresh."
+  },
+  {
+    "id": "rice",
+    "word": "rice",
+    "example": "I eat rice with beans."
+  },
+  {
+    "id": "chicken",
+    "word": "chicken",
+    "example": "The chicken is delicious."
+  },
+  {
+    "id": "meat",
+    "word": "meat",
+    "example": "The meat is expensive."
+  },
+  {
+    "id": "beans",
+    "word": "beans",
+    "example": "I like beans."
+  },
+  {
+    "id": "peanuts",
+    "word": "peanuts",
+    "example": "There are peanuts in this."
+  },
+  {
+    "id": "allergy",
+    "word": "allergy",
+    "example": "I have an allergy."
+  },
+  {
+    "id": "there-is-no",
+    "word": "there is no",
+    "example": "There is no water today."
+  },
+  {
+    "id": "bill",
+    "word": "bill",
+    "example": "Can I pay the bill?"
+  },
+  {
+    "id": "delicious",
+    "word": "delicious",
+    "example": "Your food is delicious."
+  },
+  {
+    "id": "full",
+    "word": "full",
+    "example": "I've eaten well, I'm full."
+  },
+  {
+    "id": "hot",
+    "word": "hot",
+    "example": "The tea is hot."
+  },
+  {
+    "id": "yesterday",
+    "word": "yesterday",
+    "example": "I arrived yesterday."
   }
 ]
